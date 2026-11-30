@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 14:57",
+ "updated": "2026-11-30 14:59",
  "sets": [
   {
    "key": "aNueNue|MC10",
@@ -1164,7 +1164,7 @@
      "id": "DMAFH3-A900HJH56",
      "url": "https://24h.pchome.com.tw/prod/DMAFH3-A900HJH56",
      "name": "aNueNue L10 原創L系列 36吋 旅行木吉他 原聲款",
-     "newName": "aNueNue L10 原創L系列 36吋 旅行木吉他 原聲款",
+     "newName": "aNueNue L10 原創面單系列 41吋 彩虹人木吉他 原聲款",
      "stock": 10
     },
     {
@@ -1182,6 +1182,110 @@
      "name": "【aNueNue】L10 原創面單系列 41吋 木吉他(原廠保固公司貨 五大配件加贈調音器)",
      "newName": "【aNueNue】L10 原創面單系列 41吋 木吉他(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 9
+    }
+   ]
+  },
+  {
+   "key": "aNueNue|L20",
+   "brand": "aNueNue",
+   "model": "L20",
+   "style": "北歐文青居家",
+   "file": "L20",
+   "main": 6,
+   "images": [
+    {
+     "src": "aNueNue/L20/L20_m01.jpg",
+     "label": "主圖"
+    },
+    {
+     "src": "aNueNue/L20/L20_m02.jpg",
+     "label": "白底"
+    },
+    {
+     "src": "aNueNue/L20/L20_m03.jpg",
+     "label": "三大重點"
+    },
+    {
+     "src": "aNueNue/L20/L20_m04.jpg",
+     "label": "細節"
+    },
+    {
+     "src": "aNueNue/L20/L20_m05.jpg",
+     "label": "內容物"
+    },
+    {
+     "src": "aNueNue/L20/L20_m06.jpg",
+     "label": "規格"
+    },
+    {
+     "src": "aNueNue/L20/L20_i01.jpg",
+     "label": "內文 01"
+    },
+    {
+     "src": "aNueNue/L20/L20_i02.jpg",
+     "label": "內文 02"
+    },
+    {
+     "src": "aNueNue/L20/L20_i03.jpg",
+     "label": "內文 03"
+    },
+    {
+     "src": "aNueNue/L20/L20_i04.jpg",
+     "label": "內文 04"
+    },
+    {
+     "src": "aNueNue/L20/L20_i05.jpg",
+     "label": "內文 05"
+    },
+    {
+     "src": "aNueNue/L20/L20_i06.jpg",
+     "label": "內文 06"
+    },
+    {
+     "src": "aNueNue/L20/L20_i07.jpg",
+     "label": "內文 07"
+    },
+    {
+     "src": "aNueNue/L20/L20_i08.jpg",
+     "label": "內文 08"
+    },
+    {
+     "src": "aNueNue/L20/L20_i09.jpg",
+     "label": "內文 09"
+    },
+    {
+     "src": "aNueNue/L20/L20_i10.jpg",
+     "label": "內文 10"
+    },
+    {
+     "src": "aNueNue/L20/L20_i11.jpg",
+     "label": "內文 11"
+    }
+   ],
+   "listings": [
+    {
+     "pf": "PChome",
+     "id": "DMAFH3-A900HM4YI",
+     "url": "https://24h.pchome.com.tw/prod/DMAFH3-A900HM4YI",
+     "name": "aNueNue L20 原創面單系列 41吋 彩虹人木吉他 原聲款",
+     "newName": "aNueNue L20 原創面單系列 41吋 彩虹人木吉他 原聲款",
+     "stock": 4
+    },
+    {
+     "pf": "MOMO",
+     "id": "11445923",
+     "url": "https://www.momoshop.com.tw/product/11445923",
+     "name": "【aNueNue】L20E 原創面單系列 41吋 木吉他 電聲款(原廠保固公司貨 五大配件加贈調音器)",
+     "newName": "【aNueNue】L20E 原創面單系列 41吋 木吉他 電聲款(原廠保固公司貨 附五大配件＋調音器)",
+     "stock": 6
+    },
+    {
+     "pf": "MOMO",
+     "id": "11395529",
+     "url": "https://www.momoshop.com.tw/product/11395529",
+     "name": "【aNueNue】L20 原創面單系列 41吋 木吉他(原廠保固公司貨 五大配件加贈調音器)",
+     "newName": "【aNueNue】L20 原創面單系列 41吋 木吉他(原廠保固公司貨 附五大配件＋調音器)",
+     "stock": 11
     }
    ]
   }
