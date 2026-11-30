@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 16:02",
+ "updated": "2026-11-30 16:13",
  "sets": [
   {
    "key": "aNueNue|AC60",
@@ -84,6 +84,10 @@
     {
      "src": "aNueNue/AC60/AC60_i13.jpg",
      "label": "內文 13"
+    },
+    {
+     "src": "aNueNue/AC60/AC60_i14.jpg",
+     "label": "內文 14"
     }
    ],
    "listings": [
@@ -94,8 +98,23 @@
      "name": "aNueNue AC60 夏威夷夢系列 23吋 全單烏克麗麗 原聲款",
      "newName": "aNueNue AC60 夏威夷夢系列 23吋 全單烏克麗麗 原聲款",
      "stock": 10,
-     "first": "",
-     "extra": ""
+     "first": "aNueNue/AC60/AC60_f_DMAFG7A900HKUPP.jpg",
+     "extra": "aNueNue/AC60/AC60_x_DMAFG7A900HKUPP.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「原廠琴袋、調音器、配件包」，後台名稱沒寫"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包"
+      ],
+      "suggestBack": "aNueNue AC60 夏威夷夢系列 23吋 全單烏克麗麗 原聲款（附原廠琴袋、調音器、配件包）",
+      "backName": "aNueNue AC60 夏威夷夢系列 23吋 全單烏克麗麗 原聲款",
+      "frontName": "aNueNue AC60 夏威夷夢系列 23吋 全單烏克麗麗 原聲款(贈送原廠琴袋、原廠配件包、調音器)"
+     }
     },
     {
      "pf": "PChome",
@@ -104,8 +123,23 @@
      "name": "aNueNue AC60E 夏威夷夢系列 23吋 全單烏克麗麗 電聲款",
      "newName": "aNueNue AC60E 夏威夷夢系列 23吋 全單烏克麗麗 電聲款",
      "stock": 10,
-     "first": "",
-     "extra": ""
+     "first": "aNueNue/AC60/AC60_f_DMAFG7A900HKUR9.jpg",
+     "extra": "aNueNue/AC60/AC60_x_DMAFG7A900HKUR9.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「原廠琴袋、調音器、配件包」，後台名稱沒寫"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包"
+      ],
+      "suggestBack": "aNueNue AC60E 夏威夷夢系列 23吋 全單烏克麗麗 電聲款（附原廠琴袋、調音器、配件包）",
+      "backName": "aNueNue AC60E 夏威夷夢系列 23吋 全單烏克麗麗 電聲款",
+      "frontName": "aNueNue AC60E 夏威夷夢系列 23吋 全單烏克麗麗 電聲款(贈送原廠琴袋、原廠配件包、調音器)"
+     }
     },
     {
      "pf": "MOMO",
@@ -115,7 +149,23 @@
      "newName": "【aNueNue】AC60E 全單系列 23吋烏克麗麗 電聲款(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 8,
      "first": "aNueNue/AC60/AC60_f_11543698.jpg",
-     "extra": "aNueNue/AC60/AC60_x_11543698.jpg"
+     "extra": "aNueNue/AC60/AC60_x_11543698.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     },
     {
      "pf": "MOMO",
@@ -125,10 +175,30 @@
      "newName": "【aNueNue】AC60 全單系列 23吋烏克麗麗(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 12,
      "first": "aNueNue/AC60/AC60_f_11402232.jpg",
-     "extra": "aNueNue/AC60/AC60_x_11402232.jpg"
+     "extra": "aNueNue/AC60/AC60_x_11402232.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     }
    ],
-   "variants": []
+   "variants": [],
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   },
   {
    "key": "aNueNue|AMM2",
@@ -213,6 +283,10 @@
     {
      "src": "aNueNue/AMM2/AMM2_i13.jpg",
      "label": "內文 13"
+    },
+    {
+     "src": "aNueNue/AMM2/AMM2_i14.jpg",
+     "label": "內文 14"
     }
    ],
    "listings": [
@@ -223,8 +297,23 @@
      "name": "aNueNue AMM2 全單非洲桃花心木系列 23吋 烏克麗麗 原聲款",
      "newName": "aNueNue AMM2 全單非洲桃花心木系列 23吋 烏克麗麗 原聲款",
      "stock": 10,
-     "first": "",
-     "extra": ""
+     "first": "aNueNue/AMM2/AMM2_f_DMAFG7A900HLGTL.jpg",
+     "extra": "aNueNue/AMM2/AMM2_x_DMAFG7A900HLGTL.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「琴袋、調音器、配件包」，後台名稱沒寫"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "配件包"
+      ],
+      "suggestBack": "aNueNue AMM2 全單非洲桃花心木系列 23吋 烏克麗麗 原聲款（附琴袋、調音器、配件包）",
+      "backName": "aNueNue AMM2 全單非洲桃花心木系列 23吋 烏克麗麗 原聲款",
+      "frontName": "aNueNue AMM2 全單非洲桃花心木系列 23吋 烏克麗麗 原聲款(贈送原廠加厚琴袋、原廠配件包、調音器)"
+     }
     },
     {
      "pf": "PChome",
@@ -233,8 +322,23 @@
      "name": "aNueNue AMM2E 全單非洲桃花心木系列 23吋 烏克麗麗 電聲款",
      "newName": "aNueNue AMM2E 全單非洲桃花心木系列 23吋 烏克麗麗 電聲款",
      "stock": 10,
-     "first": "",
-     "extra": ""
+     "first": "aNueNue/AMM2/AMM2_f_DMAFG7A900HLXYK.jpg",
+     "extra": "aNueNue/AMM2/AMM2_x_DMAFG7A900HLXYK.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「琴袋、調音器、配件包」，後台名稱沒寫"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "配件包"
+      ],
+      "suggestBack": "aNueNue AMM2E 全單非洲桃花心木系列 23吋 烏克麗麗 電聲款（附琴袋、調音器、配件包）",
+      "backName": "aNueNue AMM2E 全單非洲桃花心木系列 23吋 烏克麗麗 電聲款",
+      "frontName": "aNueNue AMM2E 全單非洲桃花心木系列 23吋 烏克麗麗 電聲款(贈送原廠加厚琴袋、原廠配件包、調音器)"
+     }
     },
     {
      "pf": "MOMO",
@@ -244,10 +348,30 @@
      "newName": "【aNueNue】AMM2 全單系列 23吋烏克麗麗 電聲款(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 1,
      "first": "aNueNue/AMM2/AMM2_f_12992989.jpg",
-     "extra": "aNueNue/AMM2/AMM2_x_12992989.jpg"
+     "extra": "aNueNue/AMM2/AMM2_x_12992989.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     }
    ],
-   "variants": []
+   "variants": [],
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   },
   {
    "key": "aNueNue|AT30",
@@ -332,6 +456,10 @@
     {
      "src": "aNueNue/AT30/AT30_i13.jpg",
      "label": "內文 13"
+    },
+    {
+     "src": "aNueNue/AT30/AT30_i14.jpg",
+     "label": "內文 14"
     }
    ],
    "listings": [
@@ -343,7 +471,23 @@
      "newName": "【aNueNue】AT30E 全單系列 26吋烏克麗麗 電聲款(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 15,
      "first": "aNueNue/AT30/AT30_f_11543697.jpg",
-     "extra": "aNueNue/AT30/AT30_x_11543697.jpg"
+     "extra": "aNueNue/AT30/AT30_x_11543697.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     },
     {
      "pf": "MOMO",
@@ -353,10 +497,30 @@
      "newName": "【aNueNue】AT30 全單系列 26吋烏克麗麗(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 10,
      "first": "aNueNue/AT30/AT30_f_11402228.jpg",
-     "extra": "aNueNue/AT30/AT30_x_11402228.jpg"
+     "extra": "aNueNue/AT30/AT30_x_11402228.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     }
    ],
-   "variants": []
+   "variants": [],
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   },
   {
    "key": "aNueNue|B1",
@@ -441,6 +605,10 @@
     {
      "src": "aNueNue/B1/B1_i13.jpg",
      "label": "內文 13"
+    },
+    {
+     "src": "aNueNue/B1/B1_i14.jpg",
+     "label": "內文 14"
     }
    ],
    "listings": [
@@ -451,8 +619,23 @@
      "name": "aNueNue B1 Rainbow入門系列 21吋 烏克麗麗 原聲款",
      "newName": "aNueNue B1 Rainbow入門系列 21吋 烏克麗麗 原聲款",
      "stock": 5,
-     "first": "",
-     "extra": ""
+     "first": "aNueNue/B1/B1_f_DMAFG7A900HLGRR.jpg",
+     "extra": "aNueNue/B1/B1_x_DMAFG7A900HLGRR.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「原廠琴袋、調音器、配件包」，後台名稱沒寫"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包"
+      ],
+      "suggestBack": "aNueNue B1 Rainbow入門系列 21吋 烏克麗麗 原聲款（附原廠琴袋、調音器、配件包）",
+      "backName": "aNueNue B1 Rainbow入門系列 21吋 烏克麗麗 原聲款",
+      "frontName": "aNueNue B1 Rainbow入門系列 21吋 烏克麗麗 原聲款(贈送原廠琴袋、原廠配件包、調音器)"
+     }
     },
     {
      "pf": "MOMO",
@@ -462,10 +645,30 @@
      "newName": "【aNueNue】B1 合板系列 21吋烏克麗麗(原廠保固公司貨 附五大配件)",
      "stock": 18,
      "first": "aNueNue/B1/B1_f_11401853.jpg",
-     "extra": "aNueNue/B1/B1_x_11401853.jpg"
+     "extra": "aNueNue/B1/B1_x_11401853.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     }
    ],
-   "variants": []
+   "variants": [],
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   },
   {
    "key": "aNueNue|B2",
@@ -550,6 +753,10 @@
     {
      "src": "aNueNue/B2/B2_i13.jpg",
      "label": "內文 13"
+    },
+    {
+     "src": "aNueNue/B2/B2_i14.jpg",
+     "label": "內文 14"
     }
    ],
    "listings": [
@@ -560,8 +767,25 @@
      "name": "aNueNue B2 Rainbow入門系列 23吋 烏克麗麗 原聲款",
      "newName": "aNueNue B2 Rainbow入門系列 23吋 烏克麗麗 原聲款",
      "stock": 7,
-     "first": "",
-     "extra": ""
+     "first": "aNueNue/B2/B2_f_DMAFG7A900HLGT4.jpg",
+     "extra": "aNueNue/B2/B2_x_DMAFG7A900HLGT4.jpg",
+     "audit": {
+      "text": [
+       "規格是合板，文字寫了面單／單板"
+      ],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「原廠琴袋、調音器、配件包」，後台名稱沒寫"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包"
+      ],
+      "suggestBack": "aNueNue B2 Rainbow入門系列 23吋 烏克麗麗 原聲款（附原廠琴袋、調音器、配件包）",
+      "backName": "aNueNue B2 Rainbow入門系列 23吋 烏克麗麗 原聲款",
+      "frontName": "aNueNue B2 Rainbow入門系列 23吋 烏克麗麗 原聲款(贈送原廠琴袋、原廠配件包、調音器)"
+     }
     },
     {
      "pf": "MOMO",
@@ -571,10 +795,30 @@
      "newName": "【aNueNue】B2 合板系列 23吋烏克麗麗(原廠保固公司貨 附五大配件)",
      "stock": 14,
      "first": "aNueNue/B2/B2_f_11401854.jpg",
-     "extra": "aNueNue/B2/B2_x_11401854.jpg"
+     "extra": "aNueNue/B2/B2_x_11401854.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     }
    ],
-   "variants": []
+   "variants": [],
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   },
   {
    "key": "aNueNue|B3",
@@ -659,6 +903,10 @@
     {
      "src": "aNueNue/B3/B3_i13.jpg",
      "label": "內文 13"
+    },
+    {
+     "src": "aNueNue/B3/B3_i14.jpg",
+     "label": "內文 14"
     }
    ],
    "listings": [
@@ -669,8 +917,23 @@
      "name": "aNueNue B3 Rainbow入門系列 26吋 烏克麗麗 原聲款",
      "newName": "aNueNue B3 Rainbow入門系列 26吋 烏克麗麗 原聲款",
      "stock": 6,
-     "first": "",
-     "extra": ""
+     "first": "aNueNue/B3/B3_f_DMAFG7A900HLGSJ.jpg",
+     "extra": "aNueNue/B3/B3_x_DMAFG7A900HLGSJ.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「原廠琴袋、調音器、配件包」，後台名稱沒寫"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包"
+      ],
+      "suggestBack": "aNueNue B3 Rainbow入門系列 26吋 烏克麗麗 原聲款（附原廠琴袋、調音器、配件包）",
+      "backName": "aNueNue B3 Rainbow入門系列 26吋 烏克麗麗 原聲款",
+      "frontName": "aNueNue B3 Rainbow入門系列 26吋 烏克麗麗 原聲款(贈送原廠琴袋、原廠配件包、調音器)"
+     }
     },
     {
      "pf": "MOMO",
@@ -680,10 +943,30 @@
      "newName": "【aNueNue】B3 合版系列 26吋烏克麗麗(原廠保固公司貨 附五大配件)",
      "stock": 18,
      "first": "aNueNue/B3/B3_f_11401855.jpg",
-     "extra": "aNueNue/B3/B3_x_11401855.jpg"
+     "extra": "aNueNue/B3/B3_x_11401855.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     }
    ],
-   "variants": []
+   "variants": [],
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   },
   {
    "key": "aNueNue|BAG_LUX",
@@ -736,6 +1019,10 @@
     {
      "src": "aNueNue/BAG_LUX/BAG_LUX_i07.jpg",
      "label": "內文 07"
+    },
+    {
+     "src": "aNueNue/BAG_LUX/BAG_LUX_i08.jpg",
+     "label": "內文 08"
     }
    ],
    "listings": [
@@ -747,7 +1034,13 @@
      "newName": "【aNueNue】26吋烏克麗麗 豪華加厚琴袋",
      "stock": 5,
      "first": "",
-     "extra": ""
+     "extra": "",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [],
+      "extras": []
+     }
     },
     {
      "pf": "MOMO",
@@ -757,7 +1050,13 @@
      "newName": "【aNueNue】23吋烏克麗麗 豪華加厚琴袋",
      "stock": 5,
      "first": "",
-     "extra": ""
+     "extra": "",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [],
+      "extras": []
+     }
     },
     {
      "pf": "MOMO",
@@ -767,7 +1066,13 @@
      "newName": "【aNueNue】21吋烏克麗麗 豪華加厚琴袋",
      "stock": 5,
      "first": "",
-     "extra": ""
+     "extra": "",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [],
+      "extras": []
+     }
     },
     {
      "pf": "MOMO",
@@ -777,7 +1082,13 @@
      "newName": "【aNueNue】41吋 木吉他  豪華加厚吉他琴袋",
      "stock": 41,
      "first": "",
-     "extra": ""
+     "extra": "",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [],
+      "extras": []
+     }
     },
     {
      "pf": "MOMO",
@@ -787,10 +1098,20 @@
      "newName": "【aNueNue】36吋 旅行吉他 木吉他  豪華加厚吉他琴袋",
      "stock": 3,
      "first": "",
-     "extra": ""
+     "extra": "",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [],
+      "extras": []
+     }
     }
    ],
-   "variants": []
+   "variants": [],
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   },
   {
    "key": "aNueNue|BAG_STD",
@@ -843,6 +1164,10 @@
     {
      "src": "aNueNue/BAG_STD/BAG_STD_i07.jpg",
      "label": "內文 07"
+    },
+    {
+     "src": "aNueNue/BAG_STD/BAG_STD_i08.jpg",
+     "label": "內文 08"
     }
    ],
    "listings": [
@@ -854,7 +1179,13 @@
      "newName": "【aNueNue】23吋烏克麗麗 加厚琴袋",
      "stock": 1,
      "first": "",
-     "extra": ""
+     "extra": "",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [],
+      "extras": []
+     }
     },
     {
      "pf": "MOMO",
@@ -864,7 +1195,13 @@
      "newName": "【aNueNue】26吋烏克麗麗 加厚琴袋",
      "stock": 2,
      "first": "",
-     "extra": ""
+     "extra": "",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [],
+      "extras": []
+     }
     },
     {
      "pf": "MOMO",
@@ -874,7 +1211,13 @@
      "newName": "【aNueNue】21吋烏克麗麗 加厚琴袋",
      "stock": 7,
      "first": "",
-     "extra": ""
+     "extra": "",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [],
+      "extras": []
+     }
     },
     {
      "pf": "MOMO",
@@ -884,10 +1227,20 @@
      "newName": "【aNueNue】36吋 旅行吉他 木吉他  加厚吉他琴袋",
      "stock": 7,
      "first": "",
-     "extra": ""
+     "extra": "",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [],
+      "extras": []
+     }
     }
    ],
-   "variants": []
+   "variants": [],
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   },
   {
    "key": "aNueNue|C3",
@@ -972,6 +1325,10 @@
     {
      "src": "aNueNue/C3/C3_i13.jpg",
      "label": "內文 13"
+    },
+    {
+     "src": "aNueNue/C3/C3_i14.jpg",
+     "label": "內文 14"
     }
    ],
    "listings": [
@@ -982,8 +1339,23 @@
      "name": "aNueNue C3 夏威夷夢系列 23吋 面單烏克麗麗 原聲款",
      "newName": "aNueNue C3 夏威夷夢系列 23吋 面單烏克麗麗 原聲款",
      "stock": 2,
-     "first": "",
-     "extra": ""
+     "first": "aNueNue/C3/C3_f_DMAFG7A900HKU8H.jpg",
+     "extra": "aNueNue/C3/C3_x_DMAFG7A900HKU8H.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「原廠琴袋、調音器、配件包」，後台名稱沒寫"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包"
+      ],
+      "suggestBack": "aNueNue C3 夏威夷夢系列 23吋 面單烏克麗麗 原聲款（附原廠琴袋、調音器、配件包）",
+      "backName": "aNueNue C3 夏威夷夢系列 23吋 面單烏克麗麗 原聲款",
+      "frontName": "aNueNue C3 夏威夷夢系列 23吋 面單烏克麗麗 原聲款(贈送原廠琴袋、原廠配件包、調音器)"
+     }
     },
     {
      "pf": "PChome",
@@ -992,8 +1364,23 @@
      "name": "aNueNue C3E 夏威夷夢系列 23吋 面單烏克麗麗 電聲款",
      "newName": "aNueNue C3E 夏威夷夢系列 23吋 面單烏克麗麗 電聲款",
      "stock": 6,
-     "first": "",
-     "extra": ""
+     "first": "aNueNue/C3/C3_f_DMAFG7A900HKU8M.jpg",
+     "extra": "aNueNue/C3/C3_x_DMAFG7A900HKU8M.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「原廠琴袋、調音器、配件包」，後台名稱沒寫"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包"
+      ],
+      "suggestBack": "aNueNue C3E 夏威夷夢系列 23吋 面單烏克麗麗 電聲款（附原廠琴袋、調音器、配件包）",
+      "backName": "aNueNue C3E 夏威夷夢系列 23吋 面單烏克麗麗 電聲款",
+      "frontName": "aNueNue C3E 夏威夷夢系列 23吋 面單烏克麗麗 電聲款(贈送原廠琴袋、原廠配件包、調音器)"
+     }
     },
     {
      "pf": "MOMO",
@@ -1003,7 +1390,23 @@
      "newName": "【aNueNue】C3E 面單系列 23吋烏克麗麗 電聲款(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 5,
      "first": "aNueNue/C3/C3_f_11543691.jpg",
-     "extra": "aNueNue/C3/C3_x_11543691.jpg"
+     "extra": "aNueNue/C3/C3_x_11543691.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     },
     {
      "pf": "MOMO",
@@ -1013,10 +1416,30 @@
      "newName": "【aNueNue】C3 面單系列 23吋烏克麗麗(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 9,
      "first": "aNueNue/C3/C3_f_11402216.jpg",
-     "extra": "aNueNue/C3/C3_x_11402216.jpg"
+     "extra": "aNueNue/C3/C3_x_11402216.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     }
    ],
-   "variants": []
+   "variants": [],
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   },
   {
    "key": "aNueNue|C4",
@@ -1101,6 +1524,10 @@
     {
      "src": "aNueNue/C4/C4_i13.jpg",
      "label": "內文 13"
+    },
+    {
+     "src": "aNueNue/C4/C4_i14.jpg",
+     "label": "內文 14"
     }
    ],
    "listings": [
@@ -1111,8 +1538,23 @@
      "name": "aNueNue C4 夏威夷夢系列 23吋 面單烏克麗麗 原聲款",
      "newName": "aNueNue C4 夏威夷夢系列 23吋 面單烏克麗麗 原聲款",
      "stock": 8,
-     "first": "",
-     "extra": ""
+     "first": "aNueNue/C4/C4_f_DMAFG7A900HL9D9.jpg",
+     "extra": "aNueNue/C4/C4_x_DMAFG7A900HL9D9.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「原廠琴袋、調音器、配件包」，後台名稱沒寫"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包"
+      ],
+      "suggestBack": "aNueNue C4 夏威夷夢系列 23吋 面單烏克麗麗 原聲款（附原廠琴袋、調音器、配件包）",
+      "backName": "aNueNue C4 夏威夷夢系列 23吋 面單烏克麗麗 原聲款",
+      "frontName": "aNueNue C4 夏威夷夢系列 23吋 面單烏克麗麗 原聲款(贈送原廠琴袋、原廠配件包、調音器)"
+     }
     },
     {
      "pf": "PChome",
@@ -1121,8 +1563,23 @@
      "name": "aNueNue C4E 夏威夷夢系列 23吋 面單烏克麗麗 電聲款",
      "newName": "aNueNue C4E 夏威夷夢系列 23吋 面單烏克麗麗 電聲款",
      "stock": 10,
-     "first": "",
-     "extra": ""
+     "first": "aNueNue/C4/C4_f_DMAFG7A900HL9DU.jpg",
+     "extra": "aNueNue/C4/C4_x_DMAFG7A900HL9DU.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「原廠琴袋、調音器、配件包」，後台名稱沒寫"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包"
+      ],
+      "suggestBack": "aNueNue C4E 夏威夷夢系列 23吋 面單烏克麗麗 電聲款（附原廠琴袋、調音器、配件包）",
+      "backName": "aNueNue C4E 夏威夷夢系列 23吋 面單烏克麗麗 電聲款",
+      "frontName": "aNueNue C4E 夏威夷夢系列 23吋 面單烏克麗麗 電聲款(贈送原廠琴袋、原廠配件包、調音器)"
+     }
     },
     {
      "pf": "MOMO",
@@ -1132,7 +1589,23 @@
      "newName": "【aNueNue】C4E 面單系列 23吋烏克麗麗 電聲款(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 10,
      "first": "aNueNue/C4/C4_f_11543694.jpg",
-     "extra": "aNueNue/C4/C4_x_11543694.jpg"
+     "extra": "aNueNue/C4/C4_x_11543694.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     },
     {
      "pf": "MOMO",
@@ -1142,10 +1615,30 @@
      "newName": "【aNueNue】C4 面單系列 23吋烏克麗麗(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 8,
      "first": "aNueNue/C4/C4_f_11402218.jpg",
-     "extra": "aNueNue/C4/C4_x_11402218.jpg"
+     "extra": "aNueNue/C4/C4_x_11402218.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     }
    ],
-   "variants": []
+   "variants": [],
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   },
   {
    "key": "aNueNue|FILM",
@@ -1198,6 +1691,10 @@
     {
      "src": "aNueNue/FILM/FILM_i07.jpg",
      "label": "內文 07"
+    },
+    {
+     "src": "aNueNue/FILM/FILM_i08.jpg",
+     "label": "內文 08"
     }
    ],
    "listings": [
@@ -1209,10 +1706,20 @@
      "newName": "【aNueNue】吉他、貝斯 樂器保護貼",
      "stock": 47,
      "first": "",
-     "extra": ""
+     "extra": "",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [],
+      "extras": []
+     }
     }
    ],
-   "variants": []
+   "variants": [],
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   },
   {
    "key": "aNueNue|K1",
@@ -1297,6 +1804,10 @@
     {
      "src": "aNueNue/K1/K1_i13.jpg",
      "label": "內文 13"
+    },
+    {
+     "src": "aNueNue/K1/K1_i14.jpg",
+     "label": "內文 14"
     }
    ],
    "listings": [
@@ -1307,8 +1818,23 @@
      "name": "aNueNue K1 Rainbow入門系列 21吋 烏克麗麗 原聲款",
      "newName": "aNueNue K1 Rainbow入門系列 21吋 烏克麗麗 原聲款",
      "stock": 1,
-     "first": "",
-     "extra": ""
+     "first": "aNueNue/K1/K1_f_DMAFG7A900HLEJV.jpg",
+     "extra": "aNueNue/K1/K1_x_DMAFG7A900HLEJV.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「原廠琴袋、調音器、配件包」，後台名稱沒寫"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包"
+      ],
+      "suggestBack": "aNueNue K1 Rainbow入門系列 21吋 烏克麗麗 原聲款（附原廠琴袋、調音器、配件包）",
+      "backName": "aNueNue K1 Rainbow入門系列 21吋 烏克麗麗 原聲款",
+      "frontName": "aNueNue K1 Rainbow入門系列 21吋 烏克麗麗 原聲款(贈送原廠琴袋、原廠配件包、調音器)"
+     }
     },
     {
      "pf": "PChome",
@@ -1317,8 +1843,23 @@
      "name": "aNueNue K1E Rainbow入門系列 21吋 烏克麗麗 電聲款",
      "newName": "aNueNue K1E Rainbow入門系列 21吋 烏克麗麗 電聲款",
      "stock": 10,
-     "first": "",
-     "extra": ""
+     "first": "aNueNue/K1/K1_f_DMAFG7A900HLEJX.jpg",
+     "extra": "aNueNue/K1/K1_x_DMAFG7A900HLEJX.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「原廠琴袋、調音器、配件包」，後台名稱沒寫"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包"
+      ],
+      "suggestBack": "aNueNue K1E Rainbow入門系列 21吋 烏克麗麗 電聲款（附原廠琴袋、調音器、配件包）",
+      "backName": "aNueNue K1E Rainbow入門系列 21吋 烏克麗麗 電聲款",
+      "frontName": "aNueNue K1E Rainbow入門系列 21吋 烏克麗麗 電聲款(贈送原廠琴袋、原廠配件包、調音器)"
+     }
     },
     {
      "pf": "MOMO",
@@ -1328,7 +1869,23 @@
      "newName": "【aNueNue】K1 合板系列 21吋烏克麗麗(原廠保固公司貨 附五大配件)",
      "stock": 2,
      "first": "aNueNue/K1/K1_f_13935518.jpg",
-     "extra": "aNueNue/K1/K1_x_13935518.jpg"
+     "extra": "aNueNue/K1/K1_x_13935518.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     },
     {
      "pf": "MOMO",
@@ -1338,10 +1895,30 @@
      "newName": "【aNueNue】K1E 合板系列 21吋烏克麗麗 電聲款(原廠保固公司貨 附五大配件)",
      "stock": 5,
      "first": "aNueNue/K1/K1_f_11543687.jpg",
-     "extra": "aNueNue/K1/K1_x_11543687.jpg"
+     "extra": "aNueNue/K1/K1_x_11543687.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     }
    ],
-   "variants": []
+   "variants": [],
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   },
   {
    "key": "aNueNue|K3",
@@ -1426,6 +2003,10 @@
     {
      "src": "aNueNue/K3/K3_i13.jpg",
      "label": "內文 13"
+    },
+    {
+     "src": "aNueNue/K3/K3_i14.jpg",
+     "label": "內文 14"
     }
    ],
    "listings": [
@@ -1436,8 +2017,23 @@
      "name": "aNueNue K3E Rainbow入門系列 26吋 烏克麗麗 電聲款",
      "newName": "aNueNue K3E Rainbow入門系列 26吋 烏克麗麗 電聲款",
      "stock": 10,
-     "first": "",
-     "extra": ""
+     "first": "aNueNue/K3/K3_f_DMAFG7A900HLEKT.jpg",
+     "extra": "aNueNue/K3/K3_x_DMAFG7A900HLEKT.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「原廠琴袋、調音器、配件包」，後台名稱沒寫"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包"
+      ],
+      "suggestBack": "aNueNue K3E Rainbow入門系列 26吋 烏克麗麗 電聲款（附原廠琴袋、調音器、配件包）",
+      "backName": "aNueNue K3E Rainbow入門系列 26吋 烏克麗麗 電聲款",
+      "frontName": "aNueNue K3E Rainbow入門系列 26吋 烏克麗麗 電聲款(贈送原廠琴袋、原廠配件包、調音器)"
+     }
     },
     {
      "pf": "PChome",
@@ -1446,8 +2042,23 @@
      "name": "aNueNue K3 Rainbow入門系列 26吋 烏克麗麗 原聲款",
      "newName": "aNueNue K3 Rainbow入門系列 26吋 烏克麗麗 原聲款",
      "stock": 7,
-     "first": "",
-     "extra": ""
+     "first": "aNueNue/K3/K3_f_DMAFG7A900HLEKU.jpg",
+     "extra": "aNueNue/K3/K3_x_DMAFG7A900HLEKU.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「原廠琴袋、調音器、配件包」，後台名稱沒寫"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包"
+      ],
+      "suggestBack": "aNueNue K3 Rainbow入門系列 26吋 烏克麗麗 原聲款（附原廠琴袋、調音器、配件包）",
+      "backName": "aNueNue K3 Rainbow入門系列 26吋 烏克麗麗 原聲款",
+      "frontName": "aNueNue K3 Rainbow入門系列 26吋 烏克麗麗 原聲款(贈送原廠琴袋、原廠配件包、調音器)"
+     }
     },
     {
      "pf": "MOMO",
@@ -1457,7 +2068,23 @@
      "newName": "【aNueNue】K3 合板系列 26吋烏克麗麗(原廠保固公司貨 附五大配件)",
      "stock": 3,
      "first": "aNueNue/K3/K3_f_12701698.jpg",
-     "extra": "aNueNue/K3/K3_x_12701698.jpg"
+     "extra": "aNueNue/K3/K3_x_12701698.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     },
     {
      "pf": "MOMO",
@@ -1467,10 +2094,30 @@
      "newName": "【aNueNue】K3E 合板系列 26吋烏克麗麗 電聲款(原廠保固公司貨 附五大配件)",
      "stock": 3,
      "first": "aNueNue/K3/K3_f_11543689.jpg",
-     "extra": "aNueNue/K3/K3_x_11543689.jpg"
+     "extra": "aNueNue/K3/K3_x_11543689.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     }
    ],
-   "variants": []
+   "variants": [],
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   },
   {
    "key": "aNueNue|L10",
@@ -1555,6 +2202,10 @@
     {
      "src": "aNueNue/L10/L10_i13.jpg",
      "label": "內文 13"
+    },
+    {
+     "src": "aNueNue/L10/L10_i14.jpg",
+     "label": "內文 14"
     }
    ],
    "listings": [
@@ -1565,8 +2216,24 @@
      "name": "aNueNue L10E 原創面單系列 41吋 彩虹人木吉他 電聲款",
      "newName": "aNueNue L10E 原創面單系列 41吋 彩虹人木吉他 電聲款",
      "stock": 10,
-     "first": "",
-     "extra": ""
+     "first": "aNueNue/L10/L10_f_DMAFH3A900HM4XX.jpg",
+     "extra": "aNueNue/L10/L10_x_DMAFH3A900HM4XX.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「原廠琴袋、調音器、配件包、吉他保護貼」，後台名稱沒寫"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包",
+       "吉他保護貼"
+      ],
+      "suggestBack": "aNueNue L10E 原創面單系列 41吋 彩虹人木吉他 電聲款（附原廠琴袋、調音器、配件包、吉他保護貼）",
+      "backName": "aNueNue L10E 原創面單系列 41吋 彩虹人木吉他 電聲款",
+      "frontName": "aNueNue L10E 原創面單系列 41吋 彩虹人木吉他 電聲款(贈送原廠琴袋、原廠配件包、調音器、吉他保護貼)"
+     }
     },
     {
      "pf": "PChome",
@@ -1575,8 +2242,24 @@
      "name": "aNueNue L10 原創面單系列 41吋 彩虹人木吉他 原聲款",
      "newName": "aNueNue L10 原創面單系列 41吋 彩虹人木吉他 原聲款",
      "stock": 10,
-     "first": "",
-     "extra": ""
+     "first": "aNueNue/L10/L10_f_DMAFH3A900HM4YB.jpg",
+     "extra": "aNueNue/L10/L10_x_DMAFH3A900HM4YB.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「原廠琴袋、調音器、配件包、保護貼」，後台名稱沒寫"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包",
+       "保護貼"
+      ],
+      "suggestBack": "aNueNue L10 原創面單系列 41吋 彩虹人木吉他 原聲款（附原廠琴袋、調音器、配件包、保護貼）",
+      "backName": "aNueNue L10 原創面單系列 41吋 彩虹人木吉他 原聲款",
+      "frontName": "aNueNue L10 原創L系列 雲杉面單 桃花心木側背 41吋木吉他 原聲款(附原廠琴袋、配件包、調音器、保護貼)"
+     }
     },
     {
      "pf": "PChome",
@@ -1585,8 +2268,25 @@
      "name": "aNueNue L10 原創L系列 36吋 旅行木吉他 原聲款",
      "newName": "aNueNue L10 原創面單系列 41吋 彩虹人木吉他 原聲款",
      "stock": 10,
-     "first": "",
-     "extra": ""
+     "first": "aNueNue/L10/L10_f_DMAFH3A900HJH56.jpg",
+     "extra": "aNueNue/L10/L10_x_DMAFH3A900HJH56.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「原廠琴袋、調音器、配件包、吉他保護貼」，後台名稱沒寫",
+       "後台名稱：文字寫 36吋，規格是 41吋"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包",
+       "吉他保護貼"
+      ],
+      "suggestBack": "aNueNue L10 原創L系列 36吋 旅行木吉他 原聲款（附原廠琴袋、調音器、配件包、吉他保護貼）",
+      "backName": "aNueNue L10 原創L系列 36吋 旅行木吉他 原聲款",
+      "frontName": "aNueNue L10 原創L系列 41吋 木吉他 原聲款 附原廠琴袋 原廠配件包 調音器 吉他保護貼"
+     }
     },
     {
      "pf": "MOMO",
@@ -1596,7 +2296,23 @@
      "newName": "【aNueNue】L10E 原創面單系列 41吋 木吉他 電聲款(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 10,
      "first": "aNueNue/L10/L10_f_11445922.jpg",
-     "extra": "aNueNue/L10/L10_x_11445922.jpg"
+     "extra": "aNueNue/L10/L10_x_11445922.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     },
     {
      "pf": "MOMO",
@@ -1606,10 +2322,30 @@
      "newName": "【aNueNue】L10 原創面單系列 41吋 木吉他(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 9,
      "first": "aNueNue/L10/L10_f_11395526.jpg",
-     "extra": "aNueNue/L10/L10_x_11395526.jpg"
+     "extra": "aNueNue/L10/L10_x_11395526.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     }
    ],
-   "variants": []
+   "variants": [],
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   },
   {
    "key": "aNueNue|L100",
@@ -1694,6 +2430,10 @@
     {
      "src": "aNueNue/L100/L100_i13.jpg",
      "label": "內文 13"
+    },
+    {
+     "src": "aNueNue/L100/L100_i14.jpg",
+     "label": "內文 14"
     }
    ],
    "listings": [
@@ -1704,8 +2444,24 @@
      "name": "aNueNue L100E 原創全單系列 41吋 彩虹人木吉他 電聲款",
      "newName": "aNueNue L100E 原創全單系列 41吋 彩虹人木吉他 電聲款",
      "stock": 10,
-     "first": "",
-     "extra": ""
+     "first": "aNueNue/L100/L100_f_DMAFH3A900HM5QK.jpg",
+     "extra": "aNueNue/L100/L100_x_DMAFH3A900HM5QK.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「原廠琴袋、調音器、配件包、吉他保護貼」，後台名稱沒寫"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包",
+       "吉他保護貼"
+      ],
+      "suggestBack": "aNueNue L100E 原創全單系列 41吋 彩虹人木吉他 電聲款（附原廠琴袋、調音器、配件包、吉他保護貼）",
+      "backName": "aNueNue L100E 原創全單系列 41吋 彩虹人木吉他 電聲款",
+      "frontName": "aNueNue L100E 原創全單系列 41吋 彩虹人木吉他 電聲款(贈送原廠琴袋、原廠配件包、調音器、吉他保護貼)"
+     }
     },
     {
      "pf": "PChome",
@@ -1714,8 +2470,24 @@
      "name": "aNueNue L100 原創全單系列 41吋 彩虹人吉他 原聲款",
      "newName": "aNueNue L100 原創全單系列 41吋 彩虹人吉他 原聲款",
      "stock": 10,
-     "first": "",
-     "extra": ""
+     "first": "aNueNue/L100/L100_f_DMAFH3A900HM5QX.jpg",
+     "extra": "aNueNue/L100/L100_x_DMAFH3A900HM5QX.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「原廠琴袋、調音器、配件包、吉他保護貼」，後台名稱沒寫"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包",
+       "吉他保護貼"
+      ],
+      "suggestBack": "aNueNue L100 原創全單系列 41吋 彩虹人吉他 原聲款（附原廠琴袋、調音器、配件包、吉他保護貼）",
+      "backName": "aNueNue L100 原創全單系列 41吋 彩虹人吉他 原聲款",
+      "frontName": "aNueNue L100 原創全單系列 41吋 彩虹人吉他 原聲款(贈送原廠琴袋、原廠配件包、調音器、吉他保護貼)"
+     }
     },
     {
      "pf": "MOMO",
@@ -1725,7 +2497,23 @@
      "newName": "【aNueNue】L100E 原創全單系列 41吋 木吉他 電聲款(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 10,
      "first": "aNueNue/L100/L100_f_12636732.jpg",
-     "extra": "aNueNue/L100/L100_x_12636732.jpg"
+     "extra": "aNueNue/L100/L100_x_12636732.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     },
     {
      "pf": "MOMO",
@@ -1735,10 +2523,30 @@
      "newName": "【aNueNue】L100 原創全單系列 41吋 木吉他(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 10,
      "first": "aNueNue/L100/L100_f_11455976.jpg",
-     "extra": "aNueNue/L100/L100_x_11455976.jpg"
+     "extra": "aNueNue/L100/L100_x_11455976.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     }
    ],
-   "variants": []
+   "variants": [],
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   },
   {
    "key": "aNueNue|L20",
@@ -1823,6 +2631,10 @@
     {
      "src": "aNueNue/L20/L20_i13.jpg",
      "label": "內文 13"
+    },
+    {
+     "src": "aNueNue/L20/L20_i14.jpg",
+     "label": "內文 14"
     }
    ],
    "listings": [
@@ -1834,7 +2646,15 @@
      "newName": "aNueNue L20 原創面單系列 41吋 彩虹人木吉他 原聲款",
      "stock": 4,
      "first": "",
-     "extra": ""
+     "extra": "",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [],
+      "backName": "aNueNue L20 原創面單系列 41吋 彩虹人木吉他 原聲款",
+      "frontName": "aNueNue原創面單系列 彩虹人木吉他 桃花心木面單 桃花心木側背 41吋 原聲款"
+     }
     },
     {
      "pf": "MOMO",
@@ -1844,7 +2664,23 @@
      "newName": "【aNueNue】L20E 原創面單系列 41吋 木吉他 電聲款(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 6,
      "first": "aNueNue/L20/L20_f_11445923.jpg",
-     "extra": "aNueNue/L20/L20_x_11445923.jpg"
+     "extra": "aNueNue/L20/L20_x_11445923.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     },
     {
      "pf": "MOMO",
@@ -1854,10 +2690,30 @@
      "newName": "【aNueNue】L20 原創面單系列 41吋 木吉他(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 11,
      "first": "aNueNue/L20/L20_f_11395529.jpg",
-     "extra": "aNueNue/L20/L20_x_11395529.jpg"
+     "extra": "aNueNue/L20/L20_x_11395529.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     }
    ],
-   "variants": []
+   "variants": [],
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   },
   {
    "key": "aNueNue|L200",
@@ -1942,6 +2798,10 @@
     {
      "src": "aNueNue/L200/L200_i13.jpg",
      "label": "內文 13"
+    },
+    {
+     "src": "aNueNue/L200/L200_i14.jpg",
+     "label": "內文 14"
     }
    ],
    "listings": [
@@ -1952,8 +2812,23 @@
      "name": "aNueNue L200 原創全單系列 41吋 彩虹人木吉他 原聲款",
      "newName": "aNueNue L200 原創全單系列 41吋 彩虹人木吉他 原聲款",
      "stock": 10,
-     "first": "",
-     "extra": ""
+     "first": "aNueNue/L200/L200_f_DMAFH3A900HM5R4.jpg",
+     "extra": "aNueNue/L200/L200_x_DMAFH3A900HM5R4.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「調音器、配件包、吉他保護貼」，後台名稱沒寫"
+      ],
+      "extras": [
+       "調音器",
+       "配件包",
+       "吉他保護貼"
+      ],
+      "suggestBack": "aNueNue L200 原創全單系列 41吋 彩虹人木吉他 原聲款（附調音器、配件包、吉他保護貼）",
+      "backName": "aNueNue L200 原創全單系列 41吋 彩虹人木吉他 原聲款",
+      "frontName": "aNueNue L200 原創全單系列 41吋 彩虹人木吉他 原聲款(贈送原廠琴盒、原廠配件包、調音器、吉他保護貼)"
+     }
     },
     {
      "pf": "PChome",
@@ -1962,8 +2837,23 @@
      "name": "aNueNue L200E 原創全單系列 41吋 彩虹人木吉他 電聲款",
      "newName": "aNueNue L200E 原創全單系列 41吋 彩虹人木吉他 電聲款",
      "stock": 9,
-     "first": "",
-     "extra": ""
+     "first": "aNueNue/L200/L200_f_DMAFH3A900HM5R5.jpg",
+     "extra": "aNueNue/L200/L200_x_DMAFH3A900HM5R5.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「調音器、配件包、吉他保護貼」，後台名稱沒寫"
+      ],
+      "extras": [
+       "調音器",
+       "配件包",
+       "吉他保護貼"
+      ],
+      "suggestBack": "aNueNue L200E 原創全單系列 41吋 彩虹人木吉他 電聲款（附調音器、配件包、吉他保護貼）",
+      "backName": "aNueNue L200E 原創全單系列 41吋 彩虹人木吉他 電聲款",
+      "frontName": "aNueNue L200E 原創全單系列 41吋 彩虹人木吉他 電聲款(贈送原廠琴盒、原廠配件包、調音器、吉他保護貼)"
+     }
     },
     {
      "pf": "MOMO",
@@ -1973,7 +2863,23 @@
      "newName": "【aNueNue】L200E 原創全單系列 41吋 木吉他 電聲款(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 9,
      "first": "aNueNue/L200/L200_f_11455978.jpg",
-     "extra": "aNueNue/L200/L200_x_11455978.jpg"
+     "extra": "aNueNue/L200/L200_x_11455978.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     },
     {
      "pf": "MOMO",
@@ -1983,10 +2889,30 @@
      "newName": "【aNueNue】L200 原創全單系列 41吋 木吉他(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 10,
      "first": "aNueNue/L200/L200_f_11455977.jpg",
-     "extra": "aNueNue/L200/L200_x_11455977.jpg"
+     "extra": "aNueNue/L200/L200_x_11455977.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     }
    ],
-   "variants": []
+   "variants": [],
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   },
   {
    "key": "aNueNue|L30",
@@ -2071,6 +2997,10 @@
     {
      "src": "aNueNue/L30/L30_i13.jpg",
      "label": "內文 13"
+    },
+    {
+     "src": "aNueNue/L30/L30_i14.jpg",
+     "label": "內文 14"
     }
    ],
    "listings": [
@@ -2081,8 +3011,24 @@
      "name": "aNueNue L30E 原創面單系列 41吋 彩虹人木吉他 電聲款",
      "newName": "aNueNue L30E 原創面單系列 41吋 彩虹人木吉他 電聲款",
      "stock": 10,
-     "first": "",
-     "extra": ""
+     "first": "aNueNue/L30/L30_f_DMAFH3A900HM4YQ.jpg",
+     "extra": "aNueNue/L30/L30_x_DMAFH3A900HM4YQ.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「原廠琴袋、調音器、配件包、吉他保護貼」，後台名稱沒寫"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包",
+       "吉他保護貼"
+      ],
+      "suggestBack": "aNueNue L30E 原創面單系列 41吋 彩虹人木吉他 電聲款（附原廠琴袋、調音器、配件包、吉他保護貼）",
+      "backName": "aNueNue L30E 原創面單系列 41吋 彩虹人木吉他 電聲款",
+      "frontName": "aNueNue L30E 原創面單系列 41吋 彩虹人木吉他 電聲款(贈送原廠琴袋、原廠配件包、調音器、吉他保護貼)"
+     }
     },
     {
      "pf": "MOMO",
@@ -2092,7 +3038,23 @@
      "newName": "【aNueNue】L30E 原創面單系列 41吋 木吉他 電聲款(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 10,
      "first": "aNueNue/L30/L30_f_11445924.jpg",
-     "extra": "aNueNue/L30/L30_x_11445924.jpg"
+     "extra": "aNueNue/L30/L30_x_11445924.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     },
     {
      "pf": "MOMO",
@@ -2102,10 +3064,30 @@
      "newName": "【aNueNue】L30 原創面單系列 41吋 木吉他(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 10,
      "first": "aNueNue/L30/L30_f_11395527.jpg",
-     "extra": "aNueNue/L30/L30_x_11395527.jpg"
+     "extra": "aNueNue/L30/L30_x_11395527.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     }
    ],
-   "variants": []
+   "variants": [],
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   },
   {
    "key": "aNueNue|LF23",
@@ -2190,6 +3172,10 @@
     {
      "src": "aNueNue/LF23/LF23_i13.jpg",
      "label": "內文 13"
+    },
+    {
+     "src": "aNueNue/LF23/LF23_i14.jpg",
+     "label": "內文 14"
     }
    ],
    "listings": [
@@ -2201,7 +3187,20 @@
      "newName": "aNueNue LF23(附原廠琴袋 調音器 配件包 保護貼)",
      "stock": 10,
      "first": "aNueNue/LF23/LF23_f_DEBJ3LA900JNLBR.jpg",
-     "extra": "aNueNue/LF23/LF23_x_DEBJ3LA900JNLBR.jpg"
+     "extra": "aNueNue/LF23/LF23_x_DEBJ3LA900JNLBR.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包",
+       "保護貼"
+      ],
+      "backName": "aNueNue LF23(附原廠琴袋 調音器 配件包 保護貼)",
+      "frontName": "aNueNue LF23 41吋 民謠吉他 正音孔面單板吉他 桃花心木背側 (附原廠琴袋 調音器 配件包 保護貼)"
+     }
     },
     {
      "pf": "PChome",
@@ -2211,7 +3210,19 @@
      "newName": "aNueNue LF23  西特卡雲杉面單吉他 原聲款 附原廠琴袋 調音器 配件包 原廠公司貨",
      "stock": 10,
      "first": "aNueNue/LF23/LF23_f_DEBJ3LA900I2HC6.jpg",
-     "extra": "aNueNue/LF23/LF23_x_DEBJ3LA900I2HC6.jpg"
+     "extra": "aNueNue/LF23/LF23_x_DEBJ3LA900I2HC6.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包"
+      ],
+      "backName": "aNueNue LF23  西特卡雲杉面單吉他 原聲款 贈送原廠琴袋 調音器 配件包 原廠公司貨",
+      "frontName": "aNueNue LF23 西特卡雲杉面單吉他 桃花心木側背 原聲款 贈送原廠琴袋 調音器 配件包 原廠公司貨"
+     }
     },
     {
      "pf": "MOMO",
@@ -2221,7 +3232,17 @@
      "newName": "【aNueNue】LF23 41吋 民謠吉他 正音孔面單板吉他 桃花心木背側(附配件包、調音器、吉他保護貼)",
      "stock": 10,
      "first": "aNueNue/LF23/LF23_f_14896021.jpg",
-     "extra": "aNueNue/LF23/LF23_x_14896021.jpg"
+     "extra": "aNueNue/LF23/LF23_x_14896021.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [],
+      "extras": [
+       "調音器",
+       "配件包",
+       "吉他保護貼"
+      ]
+     }
     },
     {
      "pf": "MOMO",
@@ -2231,10 +3252,26 @@
      "newName": "【aNueNue】LF23 西特卡雲杉面單吉他 桃花心木側背 原聲款(附原廠琴袋/調音器/配件包 原廠公司貨)",
      "stock": 9,
      "first": "aNueNue/LF23/LF23_f_13453567.jpg",
-     "extra": "aNueNue/LF23/LF23_x_13453567.jpg"
+     "extra": "aNueNue/LF23/LF23_x_13453567.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包"
+      ]
+     }
     }
    ],
-   "variants": []
+   "variants": [],
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   },
   {
    "key": "aNueNue|LF230",
@@ -2319,6 +3356,10 @@
     {
      "src": "aNueNue/LF230/LF230_i13.jpg",
      "label": "內文 13"
+    },
+    {
+     "src": "aNueNue/LF230/LF230_i14.jpg",
+     "label": "內文 14"
     }
    ],
    "listings": [
@@ -2330,7 +3371,19 @@
      "newName": "aNueNue LF230(附原廠琴袋 調音器 配件包)",
      "stock": 9,
      "first": "aNueNue/LF230/LF230_f_DEBJ3LA900JNLDI.jpg",
-     "extra": "aNueNue/LF230/LF230_x_DEBJ3LA900JNLDI.jpg"
+     "extra": "aNueNue/LF230/LF230_x_DEBJ3LA900JNLDI.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包"
+      ],
+      "backName": "aNueNue LF230(附原廠琴袋 調音器 配件包)",
+      "frontName": "aNueNue LF230 正音孔全單板 民謠吉他 41吋 雲杉木面板 桃花心木背側 (附原廠琴袋 調音器 配件包)"
+     }
     },
     {
      "pf": "MOMO",
@@ -2340,10 +3393,23 @@
      "newName": "【aNueNue】LF230 正音孔全單板 民謠吉他 41吋 雲杉木面板 桃花心木背側(附配件包、調音器)",
      "stock": 10,
      "first": "aNueNue/LF230/LF230_f_14896025.jpg",
-     "extra": "aNueNue/LF230/LF230_x_14896025.jpg"
+     "extra": "aNueNue/LF230/LF230_x_14896025.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [],
+      "extras": [
+       "調音器",
+       "配件包"
+      ]
+     }
     }
    ],
-   "variants": []
+   "variants": [],
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   },
   {
    "key": "aNueNue|LF28",
@@ -2428,6 +3494,10 @@
     {
      "src": "aNueNue/LF28/LF28_i13.jpg",
      "label": "內文 13"
+    },
+    {
+     "src": "aNueNue/LF28/LF28_i14.jpg",
+     "label": "內文 14"
     }
    ],
    "listings": [
@@ -2439,7 +3509,20 @@
      "newName": "aNueNue LF28(附原廠琴袋 調音器 配件包 保護貼)",
      "stock": 10,
      "first": "aNueNue/LF28/LF28_f_DEBJ3LA900JNLBQ.jpg",
-     "extra": "aNueNue/LF28/LF28_x_DEBJ3LA900JNLBQ.jpg"
+     "extra": "aNueNue/LF28/LF28_x_DEBJ3LA900JNLBQ.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包",
+       "保護貼"
+      ],
+      "backName": "aNueNue LF28(附原廠琴袋 調音器 配件包 保護貼)",
+      "frontName": "aNueNue LF28 41吋 民謠吉他 正音孔面單板吉他 玫瑰木背側 (附原廠琴袋 調音器 配件包 保護貼)"
+     }
     },
     {
      "pf": "PChome",
@@ -2449,7 +3532,19 @@
      "newName": "aNueNue LF28  西特卡雲杉面單吉他 原聲款 附原廠琴袋 調音器 配件包 原廠公司貨",
      "stock": 10,
      "first": "aNueNue/LF28/LF28_f_DEBJ3LA900I2HG5.jpg",
-     "extra": "aNueNue/LF28/LF28_x_DEBJ3LA900I2HG5.jpg"
+     "extra": "aNueNue/LF28/LF28_x_DEBJ3LA900I2HG5.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包"
+      ],
+      "backName": "aNueNue LF28  西特卡雲杉面單吉他 原聲款 贈送原廠琴袋 調音器 配件包 原廠公司貨",
+      "frontName": "aNueNue LF28 西特卡雲杉面單吉他 玫瑰木背側原聲款 贈送原廠琴袋 調音器 配件包 原廠公司貨"
+     }
     },
     {
      "pf": "MOMO",
@@ -2459,7 +3554,17 @@
      "newName": "【aNueNue】LF28 41吋 民謠吉他 正音孔面單板吉他 玫瑰木背側(附配件包、調音器、吉他保護貼)",
      "stock": 10,
      "first": "aNueNue/LF28/LF28_f_14896024.jpg",
-     "extra": "aNueNue/LF28/LF28_x_14896024.jpg"
+     "extra": "aNueNue/LF28/LF28_x_14896024.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [],
+      "extras": [
+       "調音器",
+       "配件包",
+       "吉他保護貼"
+      ]
+     }
     },
     {
      "pf": "MOMO",
@@ -2469,10 +3574,26 @@
      "newName": "【aNueNue】LF28 西特卡雲杉面單吉他 玫瑰木背側 原聲款(附原廠琴袋/調音器/配件包 原廠公司貨)",
      "stock": 9,
      "first": "aNueNue/LF28/LF28_f_13453568.jpg",
-     "extra": "aNueNue/LF28/LF28_x_13453568.jpg"
+     "extra": "aNueNue/LF28/LF28_x_13453568.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包"
+      ]
+     }
     }
    ],
-   "variants": []
+   "variants": [],
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   },
   {
    "key": "aNueNue|LF280",
@@ -2557,6 +3678,10 @@
     {
      "src": "aNueNue/LF280/LF280_i13.jpg",
      "label": "內文 13"
+    },
+    {
+     "src": "aNueNue/LF280/LF280_i14.jpg",
+     "label": "內文 14"
     }
    ],
    "listings": [
@@ -2568,7 +3693,23 @@
      "newName": "aNueNue LF280(附原廠琴袋 調音器 配件包)",
      "stock": 9,
      "first": "aNueNue/LF280/LF280_f_DEBJ3LA900JNLDK.jpg",
-     "extra": "aNueNue/LF280/LF280_x_DEBJ3LA900JNLDK.jpg"
+     "extra": "aNueNue/LF280/LF280_x_DEBJ3LA900JNLDK.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「保護貼」，後台名稱沒寫"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包",
+       "保護貼"
+      ],
+      "suggestBack": "aNueNue LF280（附原廠琴袋、調音器、配件包、保護貼）",
+      "backName": "aNueNue LF280(附原廠琴袋 調音器 配件包)",
+      "frontName": "aNueNue LF280 正音孔全單板 民謠吉他 41吋 雲杉木面板 玫瑰木背側 (附原廠琴袋 調音器 配件包 保護貼)"
+     }
     },
     {
      "pf": "MOMO",
@@ -2578,10 +3719,23 @@
      "newName": "【aNueNue】LF280 正音孔全單板 民謠吉他 41吋 雲杉木面板 玫瑰木背側(附配件包、調音器)",
      "stock": 9,
      "first": "aNueNue/LF280/LF280_f_14896022.jpg",
-     "extra": "aNueNue/LF280/LF280_x_14896022.jpg"
+     "extra": "aNueNue/LF280/LF280_x_14896022.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [],
+      "extras": [
+       "調音器",
+       "配件包"
+      ]
+     }
     }
    ],
-   "variants": []
+   "variants": [],
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   },
   {
    "key": "aNueNue|LYRA",
@@ -2666,6 +3820,10 @@
     {
      "src": "aNueNue/LYRA/LYRA_i13.jpg",
      "label": "內文 13"
+    },
+    {
+     "src": "aNueNue/LYRA/LYRA_i14.jpg",
+     "label": "內文 14"
     }
    ],
    "listings": [
@@ -2677,7 +3835,15 @@
      "newName": "aNueNue Lyra + 調音器",
      "stock": 0,
      "first": "",
-     "extra": ""
+     "extra": "",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [],
+      "backName": "aNueNue Lyra + 調音器",
+      "frontName": "aNueNue Lyra + 調音器"
+     }
     },
     {
      "pf": "PChome",
@@ -2687,7 +3853,15 @@
      "newName": "aNueNue Lyra + 調音器",
      "stock": 5,
      "first": "",
-     "extra": ""
+     "extra": "",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [],
+      "backName": "aNueNue Lyra + 調音器",
+      "frontName": "aNueNue Lyra + 調音器"
+     }
     },
     {
      "pf": "PChome",
@@ -2697,7 +3871,15 @@
      "newName": "aNueNue Lyra + 調音器",
      "stock": 2,
      "first": "",
-     "extra": ""
+     "extra": "",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [],
+      "backName": "aNueNue Lyra + 調音器",
+      "frontName": "aNueNue Lyra + 調音器"
+     }
     },
     {
      "pf": "PChome",
@@ -2707,7 +3889,15 @@
      "newName": "aNueNue Lyra + 調音器",
      "stock": 5,
      "first": "",
-     "extra": ""
+     "extra": "",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [],
+      "backName": "aNueNue Lyra + 調音器",
+      "frontName": "aNueNue Lyra + 調音器"
+     }
     },
     {
      "pf": "PChome",
@@ -2717,7 +3907,15 @@
      "newName": "aNueNue Lyra + 調音器",
      "stock": 2,
      "first": "",
-     "extra": ""
+     "extra": "",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [],
+      "backName": "aNueNue Lyra + 調音器",
+      "frontName": "aNueNue Lyra + 調音器"
+     }
     },
     {
      "pf": "MOMO",
@@ -2727,10 +3925,23 @@
      "newName": "【aNueNue】Lyra 複合玻璃纖維烏克麗麗 (附六大配件好禮 含琴袋)",
      "stock": 24,
      "first": "aNueNue/LYRA/LYRA_f_14579555.jpg",
-     "extra": "aNueNue/LYRA/LYRA_x_14579555.jpg"
+     "extra": "aNueNue/LYRA/LYRA_x_14579555.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [],
+      "extras": [
+       "六大配件",
+       "琴袋"
+      ]
+     }
     }
    ],
-   "variants": []
+   "variants": [],
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   },
   {
    "key": "aNueNue|M1",
@@ -2815,6 +4026,10 @@
     {
      "src": "aNueNue/M1/M1_i13.jpg",
      "label": "內文 13"
+    },
+    {
+     "src": "aNueNue/M1/M1_i14.jpg",
+     "label": "內文 14"
     }
    ],
    "listings": [
@@ -2826,7 +4041,18 @@
      "newName": "Anuenue M1E (配件包調音器保護貼)",
      "stock": 10,
      "first": "aNueNue/M1/M1_f_DEBJ3LA900JYX39.jpg",
-     "extra": "aNueNue/M1/M1_x_DEBJ3LA900JYX39.jpg"
+     "extra": "aNueNue/M1/M1_x_DEBJ3LA900JYX39.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "調音器",
+       "配件包"
+      ],
+      "backName": "Anuenue M1E (配件包調音器保護貼)",
+      "frontName": "Anuenue M1 (配件包調音器)"
+     }
     },
     {
      "pf": "PChome",
@@ -2836,7 +4062,18 @@
      "newName": "Anuenue M1 (配件包調音器保護貼)",
      "stock": 8,
      "first": "aNueNue/M1/M1_f_DEBJ3LA900JYX3A.jpg",
-     "extra": "aNueNue/M1/M1_x_DEBJ3LA900JYX3A.jpg"
+     "extra": "aNueNue/M1/M1_x_DEBJ3LA900JYX3A.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "調音器",
+       "配件包"
+      ],
+      "backName": "Anuenue M1 (配件包調音器保護貼)",
+      "frontName": "Anuenue M1 (配件包調音器)"
+     }
     },
     {
      "pf": "MOMO",
@@ -2846,10 +4083,30 @@
      "newName": "【aNueNue】M1 原創合板系列 36吋 旅行木吉他(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 1,
      "first": "aNueNue/M1/M1_f_11378781.jpg",
-     "extra": "aNueNue/M1/M1_x_11378781.jpg"
+     "extra": "aNueNue/M1/M1_x_11378781.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     }
    ],
-   "variants": []
+   "variants": [],
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   },
   {
    "key": "aNueNue|M100",
@@ -2934,6 +4191,10 @@
     {
      "src": "aNueNue/M100/M100_i13.jpg",
      "label": "內文 13"
+    },
+    {
+     "src": "aNueNue/M100/M100_i14.jpg",
+     "label": "內文 14"
     }
    ],
    "listings": [
@@ -2944,8 +4205,24 @@
      "name": "aNueNue M100E 原創全單系列 36吋 旅行木吉他 電聲款",
      "newName": "aNueNue M100E 原創全單系列 36吋 旅行木吉他 電聲款",
      "stock": 10,
-     "first": "",
-     "extra": ""
+     "first": "aNueNue/M100/M100_f_DMAFH3A900HJ4K0.jpg",
+     "extra": "aNueNue/M100/M100_x_DMAFH3A900HJ4K0.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「原廠琴袋、調音器、配件包、吉他保護貼」，後台名稱沒寫"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包",
+       "吉他保護貼"
+      ],
+      "suggestBack": "aNueNue M100E 原創全單系列 36吋 旅行木吉他 電聲款（附原廠琴袋、調音器、配件包、吉他保護貼）",
+      "backName": "aNueNue M100E 原創全單系列 36吋 旅行木吉他 電聲款",
+      "frontName": "aNueNue M100E 原創全單系列 36吋 旅行木吉他 電聲款(贈送原廠琴袋、原廠配件包、調音器、吉他保護貼)"
+     }
     },
     {
      "pf": "MOMO",
@@ -2955,7 +4232,23 @@
      "newName": "【aNueNue】M100E 原創全單系列 36吋 旅行木吉他 電聲款(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 9,
      "first": "aNueNue/M100/M100_f_11445920.jpg",
-     "extra": "aNueNue/M100/M100_x_11445920.jpg"
+     "extra": "aNueNue/M100/M100_x_11445920.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     },
     {
      "pf": "MOMO",
@@ -2965,10 +4258,30 @@
      "newName": "【aNueNue】M100 原創全單系列 36吋 旅行木吉他(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 11,
      "first": "aNueNue/M100/M100_f_11394756.jpg",
-     "extra": "aNueNue/M100/M100_x_11394756.jpg"
+     "extra": "aNueNue/M100/M100_x_11394756.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     }
    ],
-   "variants": []
+   "variants": [],
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   },
   {
    "key": "aNueNue|M15",
@@ -3053,6 +4366,10 @@
     {
      "src": "aNueNue/M15/M15_i13.jpg",
      "label": "內文 13"
+    },
+    {
+     "src": "aNueNue/M15/M15_i14.jpg",
+     "label": "內文 14"
     }
    ],
    "listings": [
@@ -3064,7 +4381,15 @@
      "newName": "aNueNue M15 原創面單系列 36吋 旅行木吉他 原聲款",
      "stock": 3,
      "first": "",
-     "extra": ""
+     "extra": "",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [],
+      "backName": "aNueNue M15 原創面單系列 36吋 旅行木吉他 原聲款",
+      "frontName": "aNueNue M15  雲杉面單 桃花心木側背 原創面單系列 36吋 旅行木吉他 原聲款"
+     }
     },
     {
      "pf": "PChome",
@@ -3073,8 +4398,24 @@
      "name": "aNueNue M15E 原創面單系列 36吋 旅行木吉他 電聲款",
      "newName": "aNueNue M15E 原創面單系列 36吋 旅行木吉他 電聲款",
      "stock": 9,
-     "first": "",
-     "extra": ""
+     "first": "aNueNue/M15/M15_f_DMAFH3A900HIQ2W.jpg",
+     "extra": "aNueNue/M15/M15_x_DMAFH3A900HIQ2W.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「原廠琴袋、調音器、配件包、吉他保護貼」，後台名稱沒寫"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包",
+       "吉他保護貼"
+      ],
+      "suggestBack": "aNueNue M15E 原創面單系列 36吋 旅行木吉他 電聲款（附原廠琴袋、調音器、配件包、吉他保護貼）",
+      "backName": "aNueNue M15E 原創面單系列 36吋 旅行木吉他 電聲款",
+      "frontName": "aNueNue M15E 原創面單系列 36吋 旅行木吉他 電聲款(贈送原廠琴袋、原廠配件包、調音器、吉他保護貼)"
+     }
     },
     {
      "pf": "MOMO",
@@ -3084,7 +4425,23 @@
      "newName": "【aNueNue】M15E 吉他旅行系列  36吋 旅行木吉他(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 9,
      "first": "aNueNue/M15/M15_f_12559977.jpg",
-     "extra": "aNueNue/M15/M15_x_12559977.jpg"
+     "extra": "aNueNue/M15/M15_x_12559977.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     },
     {
      "pf": "MOMO",
@@ -3094,10 +4451,30 @@
      "newName": "【aNueNue】M15 吉他旅行系列  36吋 旅行木吉他(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 10,
      "first": "aNueNue/M15/M15_f_12559976.jpg",
-     "extra": "aNueNue/M15/M15_x_12559976.jpg"
+     "extra": "aNueNue/M15/M15_x_12559976.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     }
    ],
-   "variants": []
+   "variants": [],
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   },
   {
    "key": "aNueNue|M2",
@@ -3182,6 +4559,10 @@
     {
      "src": "aNueNue/M2/M2_i13.jpg",
      "label": "內文 13"
+    },
+    {
+     "src": "aNueNue/M2/M2_i14.jpg",
+     "label": "內文 14"
     }
    ],
    "listings": [
@@ -3192,8 +4573,16 @@
      "name": "Anuenue M2 (配件包調音器保護貼)",
      "newName": "Anuenue M2 (配件包調音器保護貼)",
      "stock": 9,
-     "first": "aNueNue/M2/M2_f_DEBJ3LA900JYX2R.jpg",
-     "extra": "aNueNue/M2/M2_x_DEBJ3LA900JYX2R.jpg"
+     "first": "",
+     "extra": "",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [],
+      "backName": "Anuenue M2 (配件包調音器保護貼)",
+      "frontName": "Anuenue M系列原創合板"
+     }
     },
     {
      "pf": "PChome",
@@ -3202,11 +4591,23 @@
      "name": "Anuenue M2E (配件包調音器保護貼)",
      "newName": "Anuenue M2E (配件包調音器保護貼)",
      "stock": 10,
-     "first": "aNueNue/M2/M2_f_DEBJ3LA900JYX2Z.jpg",
-     "extra": "aNueNue/M2/M2_x_DEBJ3LA900JYX2Z.jpg"
+     "first": "",
+     "extra": "",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [],
+      "backName": "Anuenue M2E (配件包調音器保護貼)",
+      "frontName": "Anuenue M系列原創合板"
+     }
     }
    ],
-   "variants": []
+   "variants": [],
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   },
   {
    "key": "aNueNue|M20",
@@ -3291,6 +4692,10 @@
     {
      "src": "aNueNue/M20/M20_i13.jpg",
      "label": "內文 13"
+    },
+    {
+     "src": "aNueNue/M20/M20_i14.jpg",
+     "label": "內文 14"
     }
    ],
    "listings": [
@@ -3302,10 +4707,30 @@
      "newName": "【aNueNue】M20 原創面單系列 36吋 旅行木吉他(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 2,
      "first": "aNueNue/M20/M20_f_11372396.jpg",
-     "extra": "aNueNue/M20/M20_x_11372396.jpg"
+     "extra": "aNueNue/M20/M20_x_11372396.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     }
    ],
-   "variants": []
+   "variants": [],
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   },
   {
    "key": "aNueNue|M200",
@@ -3390,6 +4815,10 @@
     {
      "src": "aNueNue/M200/M200_i13.jpg",
      "label": "內文 13"
+    },
+    {
+     "src": "aNueNue/M200/M200_i14.jpg",
+     "label": "內文 14"
     }
    ],
    "listings": [
@@ -3400,8 +4829,23 @@
      "name": "aNueNue M200 原創全單系列 36吋 旅行木吉他 原聲款",
      "newName": "aNueNue M200 原創全單系列 36吋 旅行木吉他 原聲款",
      "stock": 10,
-     "first": "",
-     "extra": ""
+     "first": "aNueNue/M200/M200_f_DMAFH3A900HJ4LI.jpg",
+     "extra": "aNueNue/M200/M200_x_DMAFH3A900HJ4LI.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「調音器、配件包、吉他保護貼」，後台名稱沒寫"
+      ],
+      "extras": [
+       "調音器",
+       "配件包",
+       "吉他保護貼"
+      ],
+      "suggestBack": "aNueNue M200 原創全單系列 36吋 旅行木吉他 原聲款（附調音器、配件包、吉他保護貼）",
+      "backName": "aNueNue M200 原創全單系列 36吋 旅行木吉他 原聲款",
+      "frontName": "aNueNue M200 原創全單系列 36吋 旅行木吉他 原聲款款(贈送原廠琴盒、原廠配件包、調音器、吉他保護貼)"
+     }
     },
     {
      "pf": "PChome",
@@ -3410,8 +4854,23 @@
      "name": "aNueNue M200E 原創全單系列 36吋 旅行木吉他 電聲款",
      "newName": "aNueNue M200E 原創全單系列 36吋 旅行木吉他 電聲款",
      "stock": 9,
-     "first": "",
-     "extra": ""
+     "first": "aNueNue/M200/M200_f_DMAFH3A900HJ4LK.jpg",
+     "extra": "aNueNue/M200/M200_x_DMAFH3A900HJ4LK.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「調音器、配件包、吉他保護貼」，後台名稱沒寫"
+      ],
+      "extras": [
+       "調音器",
+       "配件包",
+       "吉他保護貼"
+      ],
+      "suggestBack": "aNueNue M200E 原創全單系列 36吋 旅行木吉他 電聲款（附調音器、配件包、吉他保護貼）",
+      "backName": "aNueNue M200E 原創全單系列 36吋 旅行木吉他 電聲款",
+      "frontName": "aNueNue M200E 原創全單系列 36吋 旅行木吉他 電聲款(贈送原廠琴盒、原廠配件包、調音器、吉他保護貼)"
+     }
     },
     {
      "pf": "MOMO",
@@ -3421,7 +4880,23 @@
      "newName": "【aNueNue】M200E 原創全單系列 36吋 旅行木吉他 電聲款(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 9,
      "first": "aNueNue/M200/M200_f_11445921.jpg",
-     "extra": "aNueNue/M200/M200_x_11445921.jpg"
+     "extra": "aNueNue/M200/M200_x_11445921.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     },
     {
      "pf": "MOMO",
@@ -3431,10 +4906,30 @@
      "newName": "【aNueNue】M200 原創全單系列 36吋 旅行木吉他(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 10,
      "first": "aNueNue/M200/M200_f_11395525.jpg",
-     "extra": "aNueNue/M200/M200_x_11395525.jpg"
+     "extra": "aNueNue/M200/M200_x_11395525.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     }
    ],
-   "variants": []
+   "variants": [],
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   },
   {
    "key": "aNueNue|M25",
@@ -3519,6 +5014,10 @@
     {
      "src": "aNueNue/M25/M25_i13.jpg",
      "label": "內文 13"
+    },
+    {
+     "src": "aNueNue/M25/M25_i14.jpg",
+     "label": "內文 14"
     }
    ],
    "listings": [
@@ -3529,8 +5028,24 @@
      "name": "aNueNue M25E 原創面單系列 36吋 旅行木吉他 電聲款",
      "newName": "aNueNue M25E 原創面單系列 36吋 旅行木吉他 電聲款",
      "stock": 9,
-     "first": "",
-     "extra": ""
+     "first": "aNueNue/M25/M25_f_DMAFH3A900HIQ2Z.jpg",
+     "extra": "aNueNue/M25/M25_x_DMAFH3A900HIQ2Z.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「原廠琴袋、調音器、配件包、吉他保護貼」，後台名稱沒寫"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包",
+       "吉他保護貼"
+      ],
+      "suggestBack": "aNueNue M25E 原創面單系列 36吋 旅行木吉他 電聲款（附原廠琴袋、調音器、配件包、吉他保護貼）",
+      "backName": "aNueNue M25E 原創面單系列 36吋 旅行木吉他 電聲款",
+      "frontName": "aNueNue M25E 原創面單系列 36吋 旅行木吉他 電聲款(贈送原廠琴袋、原廠配件包、調音器、吉他保護貼)"
+     }
     },
     {
      "pf": "PChome",
@@ -3539,8 +5054,24 @@
      "name": "aNueNue M25 原創面單系列 36吋 旅行木吉他 原聲款",
      "newName": "aNueNue M25 原創面單系列 36吋 旅行木吉他 原聲款",
      "stock": 7,
-     "first": "",
-     "extra": ""
+     "first": "aNueNue/M25/M25_f_DMAFH3A900HIQ38.jpg",
+     "extra": "aNueNue/M25/M25_x_DMAFH3A900HIQ38.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「原廠琴袋、調音器、配件包、保護貼」，後台名稱沒寫"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包",
+       "保護貼"
+      ],
+      "suggestBack": "aNueNue M25 原創面單系列 36吋 旅行木吉他 原聲款（附原廠琴袋、調音器、配件包、保護貼）",
+      "backName": "aNueNue M25 原創面單系列 36吋 旅行木吉他 原聲款",
+      "frontName": "aNueNue M25 原創面單系列 36吋 旅行木吉他 原聲款(附原廠琴袋、配件包、調音器、保護貼)"
+     }
     },
     {
      "pf": "MOMO",
@@ -3550,7 +5081,23 @@
      "newName": "【aNueNue】M25E 吉他旅行系列  36吋 旅行木吉他(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 9,
      "first": "aNueNue/M25/M25_f_12559979.jpg",
-     "extra": "aNueNue/M25/M25_x_12559979.jpg"
+     "extra": "aNueNue/M25/M25_x_12559979.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     },
     {
      "pf": "MOMO",
@@ -3560,10 +5107,30 @@
      "newName": "【aNueNue】M25 吉他旅行系列  36吋 旅行木吉他(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 9,
      "first": "aNueNue/M25/M25_f_12559978.jpg",
-     "extra": "aNueNue/M25/M25_x_12559978.jpg"
+     "extra": "aNueNue/M25/M25_x_12559978.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     }
    ],
-   "variants": []
+   "variants": [],
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   },
   {
    "key": "aNueNue|M3",
@@ -3648,6 +5215,10 @@
     {
      "src": "aNueNue/M3/M3_i13.jpg",
      "label": "內文 13"
+    },
+    {
+     "src": "aNueNue/M3/M3_i14.jpg",
+     "label": "內文 14"
     }
    ],
    "listings": [
@@ -3658,8 +5229,24 @@
      "name": "aNueNue M3 原創合板系列 36吋 旅行木吉他 原聲款",
      "newName": "aNueNue M3 原創合板系列 36吋 旅行木吉他 原聲款",
      "stock": 7,
-     "first": "",
-     "extra": ""
+     "first": "aNueNue/M3/M3_f_DMAFJFA900HI6IJ.jpg",
+     "extra": "aNueNue/M3/M3_x_DMAFJFA900HI6IJ.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「原廠琴袋、調音器、配件包、吉他保護貼」，後台名稱沒寫"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包",
+       "吉他保護貼"
+      ],
+      "suggestBack": "aNueNue M3 原創合板系列 36吋 旅行木吉他 原聲款（附原廠琴袋、調音器、配件包、吉他保護貼）",
+      "backName": "aNueNue M3 原創合板系列 36吋 旅行木吉他 原聲款",
+      "frontName": "aNueNue M3 原創合板系列 36吋 旅行木吉他(贈送原廠琴袋、原廠配件包、調音器、吉他保護貼)"
+     }
     },
     {
      "pf": "PChome",
@@ -3668,8 +5255,24 @@
      "name": "aNueNue M3E 原創合板系列 36吋 旅行木吉他 電聲款",
      "newName": "aNueNue M3E 原創合板系列 36吋 旅行木吉他 電聲款",
      "stock": 10,
-     "first": "",
-     "extra": ""
+     "first": "aNueNue/M3/M3_f_DMAFJFA900HI6IK.jpg",
+     "extra": "aNueNue/M3/M3_x_DMAFJFA900HI6IK.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「原廠琴袋、調音器、配件包、吉他保護貼」，後台名稱沒寫"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包",
+       "吉他保護貼"
+      ],
+      "suggestBack": "aNueNue M3E 原創合板系列 36吋 旅行木吉他 電聲款（附原廠琴袋、調音器、配件包、吉他保護貼）",
+      "backName": "aNueNue M3E 原創合板系列 36吋 旅行木吉他 電聲款",
+      "frontName": "aNueNue M3E 原創合板系列 36吋 旅行木吉他 電聲款(贈送原廠琴袋、原廠配件包、調音器、吉他保護貼)"
+     }
     },
     {
      "pf": "MOMO",
@@ -3679,10 +5282,30 @@
      "newName": "【aNueNue】M3E 原創合板系列 36吋 旅行木吉他 電聲款(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 10,
      "first": "aNueNue/M3/M3_f_11445911.jpg",
-     "extra": "aNueNue/M3/M3_x_11445911.jpg"
+     "extra": "aNueNue/M3/M3_x_11445911.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     }
    ],
-   "variants": []
+   "variants": [],
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   },
   {
    "key": "aNueNue|M30",
@@ -3767,6 +5390,10 @@
     {
      "src": "aNueNue/M30/M30_i13.jpg",
      "label": "內文 13"
+    },
+    {
+     "src": "aNueNue/M30/M30_i14.jpg",
+     "label": "內文 14"
     }
    ],
    "listings": [
@@ -3777,8 +5404,24 @@
      "name": "aNueNue M30 原創面單系列 36吋 旅行木吉他 原聲款",
      "newName": "aNueNue M30 原創面單系列 36吋 旅行木吉他 原聲款",
      "stock": 8,
-     "first": "",
-     "extra": ""
+     "first": "aNueNue/M30/M30_f_DMAFH3A900HLNQR.jpg",
+     "extra": "aNueNue/M30/M30_x_DMAFH3A900HLNQR.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「原廠琴袋、調音器、配件包、吉他保護貼」，後台名稱沒寫"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包",
+       "吉他保護貼"
+      ],
+      "suggestBack": "aNueNue M30 原創面單系列 36吋 旅行木吉他 原聲款（附原廠琴袋、調音器、配件包、吉他保護貼）",
+      "backName": "aNueNue M30 原創面單系列 36吋 旅行木吉他 原聲款",
+      "frontName": "aNueNue M30 原創面單系列 36吋 旅行木吉他 原聲款(贈送原廠琴袋、原廠配件包、調音器、吉他保護貼)"
+     }
     },
     {
      "pf": "PChome",
@@ -3787,8 +5430,24 @@
      "name": "aNueNue M30E 原創面單系列 36吋 旅行木吉他 電聲款",
      "newName": "aNueNue M30E 原創面單系列 36吋 旅行木吉他 電聲款",
      "stock": 10,
-     "first": "",
-     "extra": ""
+     "first": "aNueNue/M30/M30_f_DMAFH3A900HLNRA.jpg",
+     "extra": "aNueNue/M30/M30_x_DMAFH3A900HLNRA.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「原廠琴袋、調音器、配件包、吉他保護貼」，後台名稱沒寫"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包",
+       "吉他保護貼"
+      ],
+      "suggestBack": "aNueNue M30E 原創面單系列 36吋 旅行木吉他 電聲款（附原廠琴袋、調音器、配件包、吉他保護貼）",
+      "backName": "aNueNue M30E 原創面單系列 36吋 旅行木吉他 電聲款",
+      "frontName": "aNueNue M30E 原創面單系列 36吋 旅行木吉他 電聲款(贈送原廠琴袋、原廠配件包、調音器、吉他保護貼)"
+     }
     },
     {
      "pf": "MOMO",
@@ -3798,7 +5457,23 @@
      "newName": "【aNueNue】M30 原創面單系列 36吋 旅行木吉他(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 10,
      "first": "aNueNue/M30/M30_f_12464791.jpg",
-     "extra": "aNueNue/M30/M30_x_12464791.jpg"
+     "extra": "aNueNue/M30/M30_x_12464791.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     },
     {
      "pf": "MOMO",
@@ -3808,11 +5483,30 @@
      "newName": "【aNueNue】M30E 原創面單系列 36吋 旅行木吉他 電聲款(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 9,
      "first": "aNueNue/M30/M30_f_11445914.jpg",
-     "extra": "aNueNue/M30/M30_x_11445914.jpg"
+     "extra": "aNueNue/M30/M30_x_11445914.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     }
    ],
    "variants": [],
-   "checks": null
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   },
   {
    "key": "aNueNue|M60E",
@@ -3897,6 +5591,10 @@
     {
      "src": "aNueNue/M60E/M60E_i13.jpg",
      "label": "內文 13"
+    },
+    {
+     "src": "aNueNue/M60E/M60E_i14.jpg",
+     "label": "內文 14"
     }
    ],
    "listings": [
@@ -3907,8 +5605,24 @@
      "name": "aNueNue M60E 吉他旅行系列 36吋 旅行木吉他 電聲款",
      "newName": "aNueNue M60E 吉他旅行系列 36吋 旅行木吉他 電聲款",
      "stock": 10,
-     "first": "",
-     "extra": ""
+     "first": "aNueNue/M60E/M60E_f_DMAFH3A900HIUTZ.jpg",
+     "extra": "aNueNue/M60E/M60E_x_DMAFH3A900HIUTZ.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「原廠琴袋、調音器、配件包、吉他保護貼」，後台名稱沒寫"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包",
+       "吉他保護貼"
+      ],
+      "suggestBack": "aNueNue M60E 吉他旅行系列 36吋 旅行木吉他 電聲款（附原廠琴袋、調音器、配件包、吉他保護貼）",
+      "backName": "aNueNue M60E 吉他旅行系列 36吋 旅行木吉他 電聲款",
+      "frontName": "aNueNue M60E 吉他旅行系列 36吋 旅行木吉他 電聲款(贈送原廠琴袋、原廠配件包、調音器、吉他保護貼)"
+     }
     },
     {
      "pf": "MOMO",
@@ -3918,11 +5632,30 @@
      "newName": "【aNueNue】M60E 吉他旅行系列 36吋 旅行木吉他 電聲款(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 1,
      "first": "aNueNue/M60E/M60E_f_11445916.jpg",
-     "extra": "aNueNue/M60E/M60E_x_11445916.jpg"
+     "extra": "aNueNue/M60E/M60E_x_11445916.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     }
    ],
    "variants": [],
-   "checks": null
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   },
   {
    "key": "aNueNue|M88",
@@ -4007,6 +5740,10 @@
     {
      "src": "aNueNue/M88/M88_i13.jpg",
      "label": "內文 13"
+    },
+    {
+     "src": "aNueNue/M88/M88_i14.jpg",
+     "label": "內文 14"
     }
    ],
    "listings": [
@@ -4017,8 +5754,24 @@
      "name": "aNueNue M88 ITE 吉他旅行系列 36吋 旅行木吉他 電聲款",
      "newName": "aNueNue M88 ITE 吉他旅行系列 36吋 旅行木吉他 電聲款",
      "stock": 10,
-     "first": "",
-     "extra": ""
+     "first": "aNueNue/M88/M88_f_DMAFH3A900HLNQ9.jpg",
+     "extra": "aNueNue/M88/M88_x_DMAFH3A900HLNQ9.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「原廠琴袋、調音器、配件包、吉他保護貼」，後台名稱沒寫"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包",
+       "吉他保護貼"
+      ],
+      "suggestBack": "aNueNue M88 ITE 吉他旅行系列 36吋 旅行木吉他 電聲款（附原廠琴袋、調音器、配件包、吉他保護貼）",
+      "backName": "aNueNue M88 ITE 吉他旅行系列 36吋 旅行木吉他 電聲款",
+      "frontName": "aNueNue M88 ITE 吉他旅行系列 36吋 旅行木吉他 電聲款(贈送原廠琴袋、原廠配件包、調音器、吉他保護貼)"
+     }
     },
     {
      "pf": "PChome",
@@ -4027,8 +5780,24 @@
      "name": "aNueNue M88 IT 吉他旅行系列 36吋 旅行木吉他 原聲款",
      "newName": "aNueNue M88 IT 吉他旅行系列 36吋 旅行木吉他 原聲款",
      "stock": 10,
-     "first": "",
-     "extra": ""
+     "first": "aNueNue/M88/M88_f_DMAFH3A900HLNQE.jpg",
+     "extra": "aNueNue/M88/M88_x_DMAFH3A900HLNQE.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「原廠琴袋、調音器、配件包、吉他保護貼」，後台名稱沒寫"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包",
+       "吉他保護貼"
+      ],
+      "suggestBack": "aNueNue M88 IT 吉他旅行系列 36吋 旅行木吉他 原聲款（附原廠琴袋、調音器、配件包、吉他保護貼）",
+      "backName": "aNueNue M88 IT 吉他旅行系列 36吋 旅行木吉他 原聲款",
+      "frontName": "aNueNue M88 IT 吉他旅行系列 36吋 旅行木吉他 原聲款(贈送原廠琴袋、原廠配件包、調音器、吉他保護貼)"
+     }
     },
     {
      "pf": "PChome",
@@ -4037,8 +5806,24 @@
      "name": "aNueNue M88 吉他旅行系列 36吋 旅行木吉他 原聲款",
      "newName": "aNueNue M88 吉他旅行系列 36吋 旅行木吉他 原聲款",
      "stock": 10,
-     "first": "",
-     "extra": ""
+     "first": "aNueNue/M88/M88_f_DMAFH3A900HIUVN.jpg",
+     "extra": "aNueNue/M88/M88_x_DMAFH3A900HIUVN.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「原廠琴袋、調音器、配件包、吉他保護貼」，後台名稱沒寫"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包",
+       "吉他保護貼"
+      ],
+      "suggestBack": "aNueNue M88 吉他旅行系列 36吋 旅行木吉他 原聲款（附原廠琴袋、調音器、配件包、吉他保護貼）",
+      "backName": "aNueNue M88 吉他旅行系列 36吋 旅行木吉他 原聲款",
+      "frontName": "aNueNue M88 吉他旅行系列 36吋 旅行木吉他 原聲款(贈送原廠琴袋、原廠配件包、調音器、吉他保護貼)"
+     }
     },
     {
      "pf": "PChome",
@@ -4047,8 +5832,24 @@
      "name": "aNueNue M88E 吉他旅行系列 36吋 旅行木吉他 電聲款",
      "newName": "aNueNue M88E 吉他旅行系列 36吋 旅行木吉他 電聲款",
      "stock": 10,
-     "first": "",
-     "extra": ""
+     "first": "aNueNue/M88/M88_f_DMAFH3A900HIUVV.jpg",
+     "extra": "aNueNue/M88/M88_x_DMAFH3A900HIUVV.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「原廠琴袋、調音器、配件包、吉他保護貼」，後台名稱沒寫"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包",
+       "吉他保護貼"
+      ],
+      "suggestBack": "aNueNue M88E 吉他旅行系列 36吋 旅行木吉他 電聲款（附原廠琴袋、調音器、配件包、吉他保護貼）",
+      "backName": "aNueNue M88E 吉他旅行系列 36吋 旅行木吉他 電聲款",
+      "frontName": "aNueNue M88E 吉他旅行系列 36吋 旅行木吉他 電聲款(贈送原廠琴袋、原廠配件包、調音器、吉他保護貼)"
+     }
     },
     {
      "pf": "MOMO",
@@ -4058,7 +5859,23 @@
      "newName": "【aNueNue】M88E ITE 吉他旅行系列 36吋 旅行木吉他 電聲款(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 10,
      "first": "aNueNue/M88/M88_f_11445919.jpg",
-     "extra": "aNueNue/M88/M88_x_11445919.jpg"
+     "extra": "aNueNue/M88/M88_x_11445919.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     },
     {
      "pf": "MOMO",
@@ -4068,7 +5885,23 @@
      "newName": "【aNueNue】M88E 吉他旅行系列 36吋 旅行木吉他 電聲款(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 10,
      "first": "aNueNue/M88/M88_f_11445918.jpg",
-     "extra": "aNueNue/M88/M88_x_11445918.jpg"
+     "extra": "aNueNue/M88/M88_x_11445918.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     },
     {
      "pf": "MOMO",
@@ -4078,11 +5911,30 @@
      "newName": "【aNueNue】M88 吉他旅行系列 36吋 旅行木吉他(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 10,
      "first": "aNueNue/M88/M88_f_11381001.jpg",
-     "extra": "aNueNue/M88/M88_x_11381001.jpg"
+     "extra": "aNueNue/M88/M88_x_11381001.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     }
    ],
    "variants": [],
-   "checks": null
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   },
   {
    "key": "aNueNue|MC10",
@@ -4167,6 +6019,10 @@
     {
      "src": "aNueNue/MC10/MC10_i13.jpg",
      "label": "內文 13"
+    },
+    {
+     "src": "aNueNue/MC10/MC10_i14.jpg",
+     "label": "內文 14"
     }
    ],
    "listings": [
@@ -4177,8 +6033,27 @@
      "name": "aNueNue MC-10E BA 阿羅納藍 色彩旅行吉他系列 電聲款",
      "newName": "aNueNue MC-10E BA 阿羅納藍 色彩旅行吉他系列 電聲款",
      "stock": 10,
-     "first": "aNueNue/MC10/MC10_v_BA.jpg",
-     "extra": ""
+     "first": "aNueNue/MC10/MC10_f_DMAFH3A900HIEN9.jpg",
+     "extra": "aNueNue/MC10/MC10_x_DMAFH3A900HIEN9.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「琴袋、調音器、彈片、束口袋、擦琴布、磁鐵、貼紙」，後台名稱沒寫"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ],
+      "suggestBack": "aNueNue MC-10E BA 阿羅納藍 色彩旅行吉他系列 電聲款（附琴袋、調音器、彈片、束口袋、擦琴布、磁鐵、貼紙）",
+      "backName": "aNueNue MC-10E BA 阿羅納藍 色彩旅行吉他系列 電聲款",
+      "frontName": "aNueNue MC-10 BAE 阿羅納藍 色彩旅行吉他系列 電聲款 (贈送五大配件)"
+     }
     },
     {
      "pf": "PChome",
@@ -4187,8 +6062,27 @@
      "name": "aNueNue MC-10E BB 暗夜黑 色彩旅行吉他系列 電聲款",
      "newName": "aNueNue MC-10E BB 暗夜黑 色彩旅行吉他系列 電聲款",
      "stock": 9,
-     "first": "aNueNue/MC10/MC10_v_BB.jpg",
-     "extra": ""
+     "first": "aNueNue/MC10/MC10_f_DMAFH3A900HIENG.jpg",
+     "extra": "aNueNue/MC10/MC10_x_DMAFH3A900HIENG.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「琴袋、調音器、彈片、束口袋、擦琴布、磁鐵、貼紙」，後台名稱沒寫"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ],
+      "suggestBack": "aNueNue MC-10E BB 暗夜黑 色彩旅行吉他系列 電聲款（附琴袋、調音器、彈片、束口袋、擦琴布、磁鐵、貼紙）",
+      "backName": "aNueNue MC-10E BB 暗夜黑 色彩旅行吉他系列 電聲款",
+      "frontName": "aNueNue MC-10 BBE 暗夜黑 色彩旅行吉他系列 原聲款 (贈送五大配件)"
+     }
     },
     {
      "pf": "PChome",
@@ -4197,8 +6091,23 @@
      "name": "aNueNue MC-10 BA 阿羅納藍 色彩旅行吉他系列 原聲款",
      "newName": "aNueNue MC-10 BA 阿羅納藍 色彩旅行吉他系列 原聲款",
      "stock": 4,
-     "first": "aNueNue/MC10/MC10_v_BA.jpg",
-     "extra": ""
+     "first": "aNueNue/MC10/MC10_f_DMAFJFA900HI6K4.jpg",
+     "extra": "aNueNue/MC10/MC10_x_DMAFJFA900HI6K4.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「原廠琴袋、調音器、配件包」，後台名稱沒寫"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包"
+      ],
+      "suggestBack": "aNueNue MC-10 BA 阿羅納藍 色彩旅行吉他系列 原聲款（附原廠琴袋、調音器、配件包）",
+      "backName": "aNueNue MC-10 BA 阿羅納藍 色彩旅行吉他系列 原聲款",
+      "frontName": "aNueNue MC-10 BA 阿羅納藍 色彩旅行吉他系列 原聲款(贈送原廠琴袋、原廠配件包、調音器)"
+     }
     },
     {
      "pf": "PChome",
@@ -4207,8 +6116,23 @@
      "name": "aNueNue MC-10 AM 杏奶白 色彩旅行吉他系列 原聲款",
      "newName": "aNueNue MC-10 AM 杏奶白 色彩旅行吉他系列 原聲款",
      "stock": 2,
-     "first": "aNueNue/MC10/MC10_v_AM.jpg",
-     "extra": ""
+     "first": "aNueNue/MC10/MC10_f_DMAFJFA900HI6K5.jpg",
+     "extra": "aNueNue/MC10/MC10_x_DMAFJFA900HI6K5.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「原廠琴袋、調音器、配件包」，後台名稱沒寫"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包"
+      ],
+      "suggestBack": "aNueNue MC-10 AM 杏奶白 色彩旅行吉他系列 原聲款（附原廠琴袋、調音器、配件包）",
+      "backName": "aNueNue MC-10 AM 杏奶白 色彩旅行吉他系列 原聲款",
+      "frontName": "aNueNue MC-10 AM 杏奶白 色彩旅行吉他系列 原聲款(贈送原廠琴袋、原廠配件包、調音器)"
+     }
     },
     {
      "pf": "PChome",
@@ -4217,8 +6141,23 @@
      "name": "aNueNue MC-10 IG 冰湖綠 色彩旅行吉他系列 原聲款",
      "newName": "aNueNue MC-10 IG 冰湖綠 色彩旅行吉他系列 原聲款",
      "stock": 10,
-     "first": "aNueNue/MC10/MC10_v_IG.jpg",
-     "extra": ""
+     "first": "aNueNue/MC10/MC10_f_DMAFJFA900HI6L9.jpg",
+     "extra": "aNueNue/MC10/MC10_x_DMAFJFA900HI6L9.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「原廠琴袋、調音器、配件包」，後台名稱沒寫"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包"
+      ],
+      "suggestBack": "aNueNue MC-10 IG 冰湖綠 色彩旅行吉他系列 原聲款（附原廠琴袋、調音器、配件包）",
+      "backName": "aNueNue MC-10 IG 冰湖綠 色彩旅行吉他系列 原聲款",
+      "frontName": "aNueNue MC-10 IG 冰湖綠 色彩旅行吉他系列 原聲款(贈送原廠琴袋、原廠配件包、調音器)"
+     }
     },
     {
      "pf": "PChome",
@@ -4227,8 +6166,23 @@
      "name": "aNueNue MC-10 LC 活珊瑚橘 色彩旅行吉他系列 原聲款",
      "newName": "aNueNue MC-10 LC 活珊瑚橘 色彩旅行吉他系列 原聲款",
      "stock": 8,
-     "first": "aNueNue/MC10/MC10_v_LC.jpg",
-     "extra": ""
+     "first": "aNueNue/MC10/MC10_f_DMAFJFA900HI6LP.jpg",
+     "extra": "aNueNue/MC10/MC10_x_DMAFJFA900HI6LP.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「原廠琴袋、調音器、配件包」，後台名稱沒寫"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包"
+      ],
+      "suggestBack": "aNueNue MC-10 LC 活珊瑚橘 色彩旅行吉他系列 原聲款（附原廠琴袋、調音器、配件包）",
+      "backName": "aNueNue MC-10 LC 活珊瑚橘 色彩旅行吉他系列 原聲款",
+      "frontName": "aNueNue MC-10 LC 活珊瑚橘 色彩旅行吉他系列 原聲款(贈送原廠琴袋、原廠配件包、調音器)"
+     }
     },
     {
      "pf": "PChome",
@@ -4237,8 +6191,23 @@
      "name": "aNueNue MC-10 BB 暗夜黑 色彩旅行吉他系列 原聲款",
      "newName": "aNueNue MC-10 BB 暗夜黑 色彩旅行吉他系列 原聲款",
      "stock": 7,
-     "first": "aNueNue/MC10/MC10_v_BB.jpg",
-     "extra": ""
+     "first": "aNueNue/MC10/MC10_f_DMAFJFA900HI6LU.jpg",
+     "extra": "aNueNue/MC10/MC10_x_DMAFJFA900HI6LU.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「原廠琴袋、調音器、配件包」，後台名稱沒寫"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包"
+      ],
+      "suggestBack": "aNueNue MC-10 BB 暗夜黑 色彩旅行吉他系列 原聲款（附原廠琴袋、調音器、配件包）",
+      "backName": "aNueNue MC-10 BB 暗夜黑 色彩旅行吉他系列 原聲款",
+      "frontName": "aNueNue MC10-BB 暗夜黑 色彩旅行吉他系列 原聲款(贈送原廠琴袋、原廠配件包、調音器)"
+     }
     },
     {
      "pf": "PChome",
@@ -4247,8 +6216,23 @@
      "name": "aNueNue MC-10 BF 森林綠 色彩旅行吉他系列 原聲款",
      "newName": "aNueNue MC-10 BF 森林綠 色彩旅行吉他系列 原聲款",
      "stock": 8,
-     "first": "aNueNue/MC10/MC10_v_BF.jpg",
-     "extra": ""
+     "first": "aNueNue/MC10/MC10_f_DMAFJFA900HI6M8.jpg",
+     "extra": "aNueNue/MC10/MC10_x_DMAFJFA900HI6M8.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「原廠琴袋、調音器、配件包」，後台名稱沒寫"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包"
+      ],
+      "suggestBack": "aNueNue MC-10 BF 森林綠 色彩旅行吉他系列 原聲款（附原廠琴袋、調音器、配件包）",
+      "backName": "aNueNue MC-10 BF 森林綠 色彩旅行吉他系列 原聲款",
+      "frontName": "aNueNue MC10-BF 森林綠 色彩旅行吉他系列 原聲款(贈送原廠琴袋、原廠配件包、調音器)"
+     }
     },
     {
      "pf": "PChome",
@@ -4257,8 +6241,27 @@
      "name": "aNueNue MC-10E BF 森林綠 色彩旅行吉他系列 電聲款",
      "newName": "aNueNue MC-10E BF 森林綠 色彩旅行吉他系列 電聲款",
      "stock": 10,
-     "first": "aNueNue/MC10/MC10_v_BF.jpg",
-     "extra": ""
+     "first": "aNueNue/MC10/MC10_f_DMAFJFA900HIENF.jpg",
+     "extra": "aNueNue/MC10/MC10_x_DMAFJFA900HIENF.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「琴袋、調音器、彈片、束口袋、擦琴布、磁鐵、貼紙」，後台名稱沒寫"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ],
+      "suggestBack": "aNueNue MC-10E BF 森林綠 色彩旅行吉他系列 電聲款（附琴袋、調音器、彈片、束口袋、擦琴布、磁鐵、貼紙）",
+      "backName": "aNueNue MC-10E BF 森林綠 色彩旅行吉他系列 電聲款",
+      "frontName": "aNueNue MC-10 BFE 森林綠 色彩旅行吉他系列 電聲款 (贈送五大配件)"
+     }
     },
     {
      "pf": "PChome",
@@ -4267,8 +6270,27 @@
      "name": "aNueNue MC-10E AM 杏奶白 色彩旅行吉他系列 電聲款",
      "newName": "aNueNue MC-10E AM 杏奶白 色彩旅行吉他系列 電聲款",
      "stock": 7,
-     "first": "aNueNue/MC10/MC10_v_AM.jpg",
-     "extra": ""
+     "first": "aNueNue/MC10/MC10_f_DMAFJFA900HIENU.jpg",
+     "extra": "aNueNue/MC10/MC10_x_DMAFJFA900HIENU.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「琴袋、調音器、彈片、束口袋、擦琴布、磁鐵、貼紙」，後台名稱沒寫"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ],
+      "suggestBack": "aNueNue MC-10E AM 杏奶白 色彩旅行吉他系列 電聲款（附琴袋、調音器、彈片、束口袋、擦琴布、磁鐵、貼紙）",
+      "backName": "aNueNue MC-10E AM 杏奶白 色彩旅行吉他系列 電聲款",
+      "frontName": "aNueNue MC-10 AME 杏奶白 色彩旅行吉他系列 原聲款 (贈送五大配件)"
+     }
     },
     {
      "pf": "PChome",
@@ -4277,8 +6299,27 @@
      "name": "aNueNue MC-10E LC 活珊瑚橘 色彩旅行吉他系列 電聲款",
      "newName": "aNueNue MC-10E LC 活珊瑚橘 色彩旅行吉他系列 電聲款",
      "stock": 10,
-     "first": "aNueNue/MC10/MC10_v_LC.jpg",
-     "extra": ""
+     "first": "aNueNue/MC10/MC10_f_DMAFJFA900HIENY.jpg",
+     "extra": "aNueNue/MC10/MC10_x_DMAFJFA900HIENY.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「琴袋、調音器、彈片、束口袋、擦琴布、磁鐵、貼紙」，後台名稱沒寫"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ],
+      "suggestBack": "aNueNue MC-10E LC 活珊瑚橘 色彩旅行吉他系列 電聲款（附琴袋、調音器、彈片、束口袋、擦琴布、磁鐵、貼紙）",
+      "backName": "aNueNue MC-10E LC 活珊瑚橘 色彩旅行吉他系列 電聲款",
+      "frontName": "aNueNue MC-10 LCE 活珊瑚橘 色彩旅行吉他系列 原聲款 (贈送五大配件)"
+     }
     },
     {
      "pf": "PChome",
@@ -4287,8 +6328,27 @@
      "name": "aNueNue MC-10E IG 冰湖綠 色彩旅行吉他系列 電聲款",
      "newName": "aNueNue MC-10E IG 冰湖綠 色彩旅行吉他系列 電聲款",
      "stock": 10,
-     "first": "aNueNue/MC10/MC10_v_IG.jpg",
-     "extra": ""
+     "first": "aNueNue/MC10/MC10_f_DMAFJFA900HIEOX.jpg",
+     "extra": "aNueNue/MC10/MC10_x_DMAFJFA900HIEOX.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「琴袋、調音器、彈片、束口袋、擦琴布、磁鐵、貼紙」，後台名稱沒寫"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ],
+      "suggestBack": "aNueNue MC-10E IG 冰湖綠 色彩旅行吉他系列 電聲款（附琴袋、調音器、彈片、束口袋、擦琴布、磁鐵、貼紙）",
+      "backName": "aNueNue MC-10E IG 冰湖綠 色彩旅行吉他系列 電聲款",
+      "frontName": "aNueNue MC-10 IGE 冰湖綠 色彩旅行吉他系列 電聲款 (贈送五大配件)"
+     }
     },
     {
      "pf": "MOMO",
@@ -4298,7 +6358,23 @@
      "newName": "【aNueNue】MC-10E 色彩旅行吉他系列 2023新版 電聲款(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 19,
      "first": "aNueNue/MC10/MC10_f_11445926.jpg",
-     "extra": "aNueNue/MC10/MC10_x_11445926.jpg"
+     "extra": "aNueNue/MC10/MC10_x_11445926.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     },
     {
      "pf": "MOMO",
@@ -4308,7 +6384,23 @@
      "newName": "【aNueNue】MC-10E 色彩旅行吉他系列 電聲款(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 48,
      "first": "aNueNue/MC10/MC10_f_11445925.jpg",
-     "extra": "aNueNue/MC10/MC10_x_11445925.jpg"
+     "extra": "aNueNue/MC10/MC10_x_11445925.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     },
     {
      "pf": "MOMO",
@@ -4318,7 +6410,13 @@
      "newName": "【aNueNue】MC10 色彩旅行吉他系列(原廠公司貨 商品皆有保固一年)",
      "stock": 39,
      "first": "",
-     "extra": ""
+     "extra": "",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [],
+      "extras": []
+     }
     },
     {
      "pf": "MOMO",
@@ -4328,7 +6426,23 @@
      "newName": "【aNueNue】MC-10 色彩旅行吉他系列 2023新版 原聲款(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 45,
      "first": "aNueNue/MC10/MC10_f_11327319.jpg",
-     "extra": "aNueNue/MC10/MC10_x_11327319.jpg"
+     "extra": "aNueNue/MC10/MC10_x_11327319.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     },
     {
      "pf": "MOMO",
@@ -4338,7 +6452,23 @@
      "newName": "【aNueNue】MC-10 色彩旅行吉他系列 原聲款(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 5,
      "first": "aNueNue/MC10/MC10_f_11327318.jpg",
-     "extra": "aNueNue/MC10/MC10_x_11327318.jpg"
+     "extra": "aNueNue/MC10/MC10_x_11327318.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     }
    ],
    "variants": [
@@ -4373,7 +6503,10 @@
      "src": "aNueNue/MC10/MC10_v_BF.jpg"
     }
    ],
-   "checks": null
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   },
   {
    "key": "aNueNue|MN14",
@@ -4458,6 +6591,10 @@
     {
      "src": "aNueNue/MN14/MN14_i13.jpg",
      "label": "內文 13"
+    },
+    {
+     "src": "aNueNue/MN14/MN14_i14.jpg",
+     "label": "內文 14"
     }
    ],
    "listings": [
@@ -4469,7 +6606,23 @@
      "newName": "【aNueNue】MN14E 原創面單系列 36吋 尼龍吉他 電聲款(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 7,
      "first": "aNueNue/MN14/MN14_f_11445927.jpg",
-     "extra": "aNueNue/MN14/MN14_x_11445927.jpg"
+     "extra": "aNueNue/MN14/MN14_x_11445927.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     },
     {
      "pf": "MOMO",
@@ -4479,11 +6632,30 @@
      "newName": "【aNueNue】MN14 原創面單系列 36吋 尼龍吉他(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 9,
      "first": "aNueNue/MN14/MN14_f_11395507.jpg",
-     "extra": "aNueNue/MN14/MN14_x_11395507.jpg"
+     "extra": "aNueNue/MN14/MN14_x_11395507.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     }
    ],
    "variants": [],
-   "checks": null
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   },
   {
    "key": "aNueNue|MN214",
@@ -4568,6 +6740,10 @@
     {
      "src": "aNueNue/MN214/MN214_i13.jpg",
      "label": "內文 13"
+    },
+    {
+     "src": "aNueNue/MN214/MN214_i14.jpg",
+     "label": "內文 14"
     }
    ],
    "listings": [
@@ -4579,7 +6755,23 @@
      "newName": "【aNueNue】MN214E 原創全單系列 36吋 尼龍吉他 電聲款(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 10,
      "first": "aNueNue/MN214/MN214_f_11445928.jpg",
-     "extra": "aNueNue/MN214/MN214_x_11445928.jpg"
+     "extra": "aNueNue/MN214/MN214_x_11445928.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     },
     {
      "pf": "MOMO",
@@ -4589,11 +6781,30 @@
      "newName": "【aNueNue】MN214 原創全單系列 36吋 尼龍吉他(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 10,
      "first": "aNueNue/MN214/MN214_f_11395528.jpg",
-     "extra": "aNueNue/MN214/MN214_x_11395528.jpg"
+     "extra": "aNueNue/MN214/MN214_x_11395528.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     }
    ],
    "variants": [],
-   "checks": null
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   },
   {
    "key": "aNueNue|MTK",
@@ -4678,6 +6889,10 @@
     {
      "src": "aNueNue/MTK/MTK_i13.jpg",
      "label": "內文 13"
+    },
+    {
+     "src": "aNueNue/MTK/MTK_i14.jpg",
+     "label": "內文 14"
     }
    ],
    "listings": [
@@ -4689,11 +6904,30 @@
      "newName": "【aNueNue】MTK Morelos Blue 36吋旅行吉他 原聲款(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 49,
      "first": "aNueNue/MTK/MTK_f_13008196.jpg",
-     "extra": "aNueNue/MTK/MTK_x_13008196.jpg"
+     "extra": "aNueNue/MTK/MTK_x_13008196.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     }
    ],
    "variants": [],
-   "checks": null
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   },
   {
    "key": "aNueNue|MTKU",
@@ -4778,6 +7012,10 @@
     {
      "src": "aNueNue/MTKU/MTKU_i13.jpg",
      "label": "內文 13"
+    },
+    {
+     "src": "aNueNue/MTKU/MTKU_i14.jpg",
+     "label": "內文 14"
     }
    ],
    "listings": [
@@ -4789,11 +7027,30 @@
      "newName": "【aNueNue】MTK Kona Sky 23吋烏克麗麗 原聲款(原廠保固公司貨 附五大配件)",
      "stock": 41,
      "first": "aNueNue/MTKU/MTKU_f_12992990.jpg",
-     "extra": "aNueNue/MTKU/MTKU_x_12992990.jpg"
+     "extra": "aNueNue/MTKU/MTKU_x_12992990.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     }
    ],
    "variants": [],
-   "checks": null
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   },
   {
    "key": "aNueNue|MY10",
@@ -4878,6 +7135,10 @@
     {
      "src": "aNueNue/MY10/MY10_i13.jpg",
      "label": "內文 13"
+    },
+    {
+     "src": "aNueNue/MY10/MY10_i14.jpg",
+     "label": "內文 14"
     }
    ],
    "listings": [
@@ -4888,8 +7149,24 @@
      "name": "aNueNue MY10E 原創面單民謠吉他 36吋 旅行木吉他 插電款",
      "newName": "aNueNue MY10E 原創面單民謠吉他 36吋 旅行木吉他 插電款",
      "stock": 10,
-     "first": "",
-     "extra": ""
+     "first": "aNueNue/MY10/MY10_f_DEBJ3LA900HXHYD.jpg",
+     "extra": "aNueNue/MY10/MY10_x_DEBJ3LA900HXHYD.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「原廠琴袋、調音器、配件包、吉他保護貼」，後台名稱沒寫"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包",
+       "吉他保護貼"
+      ],
+      "suggestBack": "aNueNue MY10E 原創面單民謠吉他 36吋 旅行木吉他 插電款（附原廠琴袋、調音器、配件包、吉他保護貼）",
+      "backName": "aNueNue MY10E 原創面單民謠吉他 36吋 旅行木吉他 插電款",
+      "frontName": "aNueNue MY10E 原創面單民謠吉他 36吋 旅行木吉他 電聲款(贈送原廠琴袋、原廠配件包、調音器、吉他保護貼)"
+     }
     },
     {
      "pf": "PChome",
@@ -4898,8 +7175,24 @@
      "name": "aNueNue MY10 原創面單民謠吉他 36吋 旅行木吉他 原聲款",
      "newName": "aNueNue MY10 原創面單民謠吉他 36吋 旅行木吉他 原聲款",
      "stock": 8,
-     "first": "",
-     "extra": ""
+     "first": "aNueNue/MY10/MY10_f_DMAFH3A900HXDG3.jpg",
+     "extra": "aNueNue/MY10/MY10_x_DMAFH3A900HXDG3.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「原廠琴袋、調音器、配件包、吉他保護貼」，後台名稱沒寫"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包",
+       "吉他保護貼"
+      ],
+      "suggestBack": "aNueNue MY10 原創面單民謠吉他 36吋 旅行木吉他 原聲款（附原廠琴袋、調音器、配件包、吉他保護貼）",
+      "backName": "aNueNue MY10 原創面單民謠吉他 36吋 旅行木吉他 原聲款",
+      "frontName": "aNueNue MY10 原創面單民謠吉他 36吋 旅行木吉他 原聲款(贈送原廠琴袋、原廠配件包、調音器、吉他保護貼)"
+     }
     },
     {
      "pf": "MOMO",
@@ -4909,7 +7202,13 @@
      "newName": "【aNueNue】MY10E 原創面單民謠吉他 36吋 旅行木吉他 電聲款(原廠保固公司貨 附超值好禮)",
      "stock": 49,
      "first": "",
-     "extra": ""
+     "extra": "",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [],
+      "extras": []
+     }
     },
     {
      "pf": "MOMO",
@@ -4919,11 +7218,20 @@
      "newName": "【aNueNue】MY10 原創面單民謠吉他 36吋 旅行木吉他 原聲款(原廠保固公司貨 附超值好禮)",
      "stock": 38,
      "first": "",
-     "extra": ""
+     "extra": "",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [],
+      "extras": []
+     }
     }
    ],
    "variants": [],
-   "checks": null
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   },
   {
    "key": "aNueNue|NINO520",
@@ -5008,6 +7316,10 @@
     {
      "src": "aNueNue/NINO520/NINO520_i13.jpg",
      "label": "內文 13"
+    },
+    {
+     "src": "aNueNue/NINO520/NINO520_i14.jpg",
+     "label": "內文 14"
     }
    ],
    "listings": [
@@ -5019,7 +7331,19 @@
      "newName": "【aNueNue】Nino 520 小尼龍吉他 古典吉他(附原廠琴袋/調音器/配件包 原廠公司貨)",
      "stock": 27,
      "first": "aNueNue/NINO520/NINO520_f_14869742.jpg",
-     "extra": "aNueNue/NINO520/NINO520_x_14869742.jpg"
+     "extra": "aNueNue/NINO520/NINO520_x_14869742.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包"
+      ]
+     }
     },
     {
      "pf": "PChome",
@@ -5029,7 +7353,15 @@
      "newName": "aNueNue N520 AC+調音器",
      "stock": 0,
      "first": "aNueNue/NINO520/NINO520_v_AC.jpg",
-     "extra": ""
+     "extra": "",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [],
+      "backName": "aNueNue N520 AC+調音器",
+      "frontName": "Nino 520 秋色松 原木色 小尼龍吉他"
+     }
     },
     {
      "pf": "PChome",
@@ -5039,7 +7371,15 @@
      "newName": "aNueNue N520+調音器",
      "stock": 0,
      "first": "",
-     "extra": ""
+     "extra": "",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [],
+      "backName": "aNueNue N520+調音器",
+      "frontName": "小尼龍吉他 古典吉他"
+     }
     },
     {
      "pf": "PChome",
@@ -5049,7 +7389,15 @@
      "newName": "aNueNue N520+調音器",
      "stock": 5,
      "first": "",
-     "extra": ""
+     "extra": "",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [],
+      "backName": "aNueNue N520+調音器",
+      "frontName": "小尼龍吉他 古典吉他"
+     }
     },
     {
      "pf": "PChome",
@@ -5059,7 +7407,15 @@
      "newName": "aNueNue N520+調音器",
      "stock": 5,
      "first": "",
-     "extra": ""
+     "extra": "",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [],
+      "backName": "aNueNue N520+調音器",
+      "frontName": "小尼龍吉他 古典吉他"
+     }
     },
     {
      "pf": "PChome",
@@ -5069,7 +7425,15 @@
      "newName": "aNueNue N520+調音器",
      "stock": 4,
      "first": "",
-     "extra": ""
+     "extra": "",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [],
+      "backName": "aNueNue N520+調音器",
+      "frontName": "小尼龍吉他 古典吉他"
+     }
     }
    ],
    "variants": [
@@ -5094,7 +7458,10 @@
      "src": "aNueNue/NINO520/NINO520_v_WW.jpg"
     }
    ],
-   "checks": null
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   },
   {
    "key": "aNueNue|S3",
@@ -5179,6 +7546,10 @@
     {
      "src": "aNueNue/S3/S3_i13.jpg",
      "label": "內文 13"
+    },
+    {
+     "src": "aNueNue/S3/S3_i14.jpg",
+     "label": "內文 14"
     }
    ],
    "listings": [
@@ -5189,8 +7560,23 @@
      "name": "aNueNue S3 夏威夷夢系列 21吋 面單烏克麗麗 原聲款",
      "newName": "aNueNue S3 夏威夷夢系列 21吋 面單烏克麗麗 原聲款",
      "stock": 9,
-     "first": "",
-     "extra": ""
+     "first": "aNueNue/S3/S3_f_DMAFG7A900HKU6K.jpg",
+     "extra": "aNueNue/S3/S3_x_DMAFG7A900HKU6K.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「原廠琴袋、調音器、配件包」，後台名稱沒寫"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包"
+      ],
+      "suggestBack": "aNueNue S3 夏威夷夢系列 21吋 面單烏克麗麗 原聲款（附原廠琴袋、調音器、配件包）",
+      "backName": "aNueNue S3 夏威夷夢系列 21吋 面單烏克麗麗 原聲款",
+      "frontName": "aNueNue S3 夏威夷夢系列 21吋 面單烏克麗麗 原聲款(贈送原廠琴袋、原廠配件包、調音器)"
+     }
     },
     {
      "pf": "PChome",
@@ -5199,8 +7585,23 @@
      "name": "aNueNue S3E 夏威夷夢系列 21吋 面單烏克麗麗 電聲款",
      "newName": "aNueNue S3E 夏威夷夢系列 21吋 面單烏克麗麗 電聲款",
      "stock": 10,
-     "first": "",
-     "extra": ""
+     "first": "aNueNue/S3/S3_f_DMAFG7A900HKU8A.jpg",
+     "extra": "aNueNue/S3/S3_x_DMAFG7A900HKU8A.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「原廠琴袋、調音器、配件包」，後台名稱沒寫"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包"
+      ],
+      "suggestBack": "aNueNue S3E 夏威夷夢系列 21吋 面單烏克麗麗 電聲款（附原廠琴袋、調音器、配件包）",
+      "backName": "aNueNue S3E 夏威夷夢系列 21吋 面單烏克麗麗 電聲款",
+      "frontName": "aNueNue S3E 夏威夷夢系列 21吋 面單烏克麗麗 電聲款(贈送原廠琴袋、原廠配件包、調音器)"
+     }
     },
     {
      "pf": "MOMO",
@@ -5210,7 +7611,23 @@
      "newName": "【aNueNue】S3E 面單系列 21吋烏克麗麗 電聲款(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 32,
      "first": "aNueNue/S3/S3_f_11543690.jpg",
-     "extra": "aNueNue/S3/S3_x_11543690.jpg"
+     "extra": "aNueNue/S3/S3_x_11543690.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     },
     {
      "pf": "MOMO",
@@ -5220,11 +7637,30 @@
      "newName": "【aNueNue】S3 面單系列 21吋烏克麗麗(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 27,
      "first": "aNueNue/S3/S3_f_11402215.jpg",
-     "extra": "aNueNue/S3/S3_x_11402215.jpg"
+     "extra": "aNueNue/S3/S3_x_11402215.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     }
    ],
    "variants": [],
-   "checks": null
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   },
   {
    "key": "aNueNue|S4",
@@ -5309,6 +7745,10 @@
     {
      "src": "aNueNue/S4/S4_i13.jpg",
      "label": "內文 13"
+    },
+    {
+     "src": "aNueNue/S4/S4_i14.jpg",
+     "label": "內文 14"
     }
    ],
    "listings": [
@@ -5319,8 +7759,23 @@
      "name": "aNueNue S4 夏威夷夢系列 21吋 面單烏克麗麗 原聲款",
      "newName": "aNueNue S4 夏威夷夢系列 21吋 面單烏克麗麗 原聲款",
      "stock": 9,
-     "first": "",
-     "extra": ""
+     "first": "aNueNue/S4/S4_f_DMAFG7A900HL9DD.jpg",
+     "extra": "aNueNue/S4/S4_x_DMAFG7A900HL9DD.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「原廠琴袋、調音器、配件包」，後台名稱沒寫"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包"
+      ],
+      "suggestBack": "aNueNue S4 夏威夷夢系列 21吋 面單烏克麗麗 原聲款（附原廠琴袋、調音器、配件包）",
+      "backName": "aNueNue S4 夏威夷夢系列 21吋 面單烏克麗麗 原聲款",
+      "frontName": "aNueNue S4 夏威夷夢系列 21吋 面單烏克麗麗 原聲款(贈送原廠琴袋、原廠配件包、調音器)"
+     }
     },
     {
      "pf": "PChome",
@@ -5329,8 +7784,23 @@
      "name": "aNueNue S4E 夏威夷夢系列 21吋 面單烏克麗麗 電聲款",
      "newName": "aNueNue S4E 夏威夷夢系列 21吋 面單烏克麗麗 電聲款",
      "stock": 10,
-     "first": "",
-     "extra": ""
+     "first": "aNueNue/S4/S4_f_DMAFG7A900HL9DE.jpg",
+     "extra": "aNueNue/S4/S4_x_DMAFG7A900HL9DE.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「原廠琴袋、調音器、配件包」，後台名稱沒寫"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包"
+      ],
+      "suggestBack": "aNueNue S4E 夏威夷夢系列 21吋 面單烏克麗麗 電聲款（附原廠琴袋、調音器、配件包）",
+      "backName": "aNueNue S4E 夏威夷夢系列 21吋 面單烏克麗麗 電聲款",
+      "frontName": "aNueNue S4E 夏威夷夢系列 21吋 面單烏克麗麗 電聲款(贈送原廠琴袋、原廠配件包、調音器)"
+     }
     },
     {
      "pf": "MOMO",
@@ -5340,7 +7810,23 @@
      "newName": "【aNueNue】S4E 面單系列 21吋烏克麗麗 電聲款(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 10,
      "first": "aNueNue/S4/S4_f_11543693.jpg",
-     "extra": "aNueNue/S4/S4_x_11543693.jpg"
+     "extra": "aNueNue/S4/S4_x_11543693.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     },
     {
      "pf": "MOMO",
@@ -5350,11 +7836,30 @@
      "newName": "【aNueNue】S4 面單系列 21吋烏克麗麗(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 7,
      "first": "aNueNue/S4/S4_f_11402217.jpg",
-     "extra": "aNueNue/S4/S4_x_11402217.jpg"
+     "extra": "aNueNue/S4/S4_x_11402217.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     }
    ],
    "variants": [],
-   "checks": null
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   },
   {
    "key": "aNueNue|SC",
@@ -5407,6 +7912,10 @@
     {
      "src": "aNueNue/SC/SC_i07.jpg",
      "label": "內文 07"
+    },
+    {
+     "src": "aNueNue/SC/SC_i08.jpg",
+     "label": "內文 08"
     }
    ],
    "listings": [
@@ -5418,7 +7927,15 @@
      "newName": "Anuenue SC84 響孔蓋",
      "stock": 4,
      "first": "",
-     "extra": ""
+     "extra": "",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [],
+      "backName": "Anuenue SC84 響孔蓋",
+      "frontName": "Anuenue SC84 響孔蓋"
+     }
     },
     {
      "pf": "PChome",
@@ -5428,7 +7945,15 @@
      "newName": "Anuenue SC94 響孔蓋",
      "stock": 10,
      "first": "",
-     "extra": ""
+     "extra": "",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [],
+      "backName": "Anuenue SC94 響孔蓋",
+      "frontName": "Anuenue SC94 響孔蓋"
+     }
     },
     {
      "pf": "MOMO",
@@ -5438,7 +7963,13 @@
      "newName": "【aNueNue】旅行吉他音孔蓋 響孔蓋 SC84(原廠公司貨)",
      "stock": 2,
      "first": "",
-     "extra": ""
+     "extra": "",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [],
+      "extras": []
+     }
     },
     {
      "pf": "MOMO",
@@ -5448,11 +7979,20 @@
      "newName": "【aNueNue】木吉他音孔蓋 響孔蓋 SC94(原廠公司貨)",
      "stock": 4,
      "first": "",
-     "extra": ""
+     "extra": "",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [],
+      "extras": []
+     }
     }
    ],
    "variants": [],
-   "checks": null
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   },
   {
    "key": "aNueNue|SS1",
@@ -5537,6 +8077,10 @@
     {
      "src": "aNueNue/SS1/SS1_i13.jpg",
      "label": "內文 13"
+    },
+    {
+     "src": "aNueNue/SS1/SS1_i14.jpg",
+     "label": "內文 14"
     }
    ],
    "listings": [
@@ -5547,8 +8091,23 @@
      "name": "aNueNue SS1 Rainbow入門系列 21吋 烏克麗麗 原聲款",
      "newName": "aNueNue SS1 Rainbow入門系列 21吋 烏克麗麗 原聲款",
      "stock": 10,
-     "first": "",
-     "extra": ""
+     "first": "aNueNue/SS1/SS1_f_DMAFG7A900HKNTZ.jpg",
+     "extra": "aNueNue/SS1/SS1_x_DMAFG7A900HKNTZ.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「原廠琴袋、調音器、配件包」，後台名稱沒寫"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包"
+      ],
+      "suggestBack": "aNueNue SS1 Rainbow入門系列 21吋 烏克麗麗 原聲款（附原廠琴袋、調音器、配件包）",
+      "backName": "aNueNue SS1 Rainbow入門系列 21吋 烏克麗麗 原聲款",
+      "frontName": "aNueNue SS1 Rainbow入門系列 21吋 烏克麗麗 原聲款(贈送原廠拾音器、原廠琴袋、原廠配件包、調音器)"
+     }
     },
     {
      "pf": "PChome",
@@ -5557,8 +8116,23 @@
      "name": "aNueNue SS1E Rainbow入門系列 21吋 烏克麗麗 電聲款",
      "newName": "aNueNue SS1E Rainbow入門系列 21吋 烏克麗麗 電聲款",
      "stock": 9,
-     "first": "",
-     "extra": ""
+     "first": "aNueNue/SS1/SS1_f_DMAFG7A900HKNUE.jpg",
+     "extra": "aNueNue/SS1/SS1_x_DMAFG7A900HKNUE.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「原廠琴袋、調音器、配件包」，後台名稱沒寫"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包"
+      ],
+      "suggestBack": "aNueNue SS1E Rainbow入門系列 21吋 烏克麗麗 電聲款（附原廠琴袋、調音器、配件包）",
+      "backName": "aNueNue SS1E Rainbow入門系列 21吋 烏克麗麗 電聲款",
+      "frontName": "aNueNue SS1E Rainbow入門系列 21吋 烏克麗麗 電聲款(贈送原廠琴袋、原廠配件包、調音器)"
+     }
     },
     {
      "pf": "MOMO",
@@ -5568,7 +8142,23 @@
      "newName": "【aNueNue】SS1E 面單系列 21吋烏克麗麗 電聲款(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 10,
      "first": "aNueNue/SS1/SS1_f_11543684.jpg",
-     "extra": "aNueNue/SS1/SS1_x_11543684.jpg"
+     "extra": "aNueNue/SS1/SS1_x_11543684.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     },
     {
      "pf": "MOMO",
@@ -5578,11 +8168,30 @@
      "newName": "【aNueNue】SS1 面單系列 21吋烏克麗麗(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 9,
      "first": "aNueNue/SS1/SS1_f_11402207.jpg",
-     "extra": "aNueNue/SS1/SS1_x_11402207.jpg"
+     "extra": "aNueNue/SS1/SS1_x_11402207.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     }
    ],
    "variants": [],
-   "checks": null
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   },
   {
    "key": "aNueNue|SS2",
@@ -5667,6 +8276,10 @@
     {
      "src": "aNueNue/SS2/SS2_i13.jpg",
      "label": "內文 13"
+    },
+    {
+     "src": "aNueNue/SS2/SS2_i14.jpg",
+     "label": "內文 14"
     }
    ],
    "listings": [
@@ -5677,8 +8290,23 @@
      "name": "aNueNue SS2 Rainbow入門系列 23吋 烏克麗麗 原聲款",
      "newName": "aNueNue SS2 Rainbow入門系列 23吋 烏克麗麗 原聲款",
      "stock": 9,
-     "first": "",
-     "extra": ""
+     "first": "aNueNue/SS2/SS2_f_DMAFG7A900HKNU7.jpg",
+     "extra": "aNueNue/SS2/SS2_x_DMAFG7A900HKNU7.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「原廠琴袋、調音器、配件包」，後台名稱沒寫"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包"
+      ],
+      "suggestBack": "aNueNue SS2 Rainbow入門系列 23吋 烏克麗麗 原聲款（附原廠琴袋、調音器、配件包）",
+      "backName": "aNueNue SS2 Rainbow入門系列 23吋 烏克麗麗 原聲款",
+      "frontName": "aNueNue SS2 Rainbow入門系列 23吋 烏克麗麗 原聲款(贈送原廠琴袋、原廠配件包、調音器)"
+     }
     },
     {
      "pf": "PChome",
@@ -5687,8 +8315,23 @@
      "name": "aNueNue SS2E Rainbow入門系列 23吋 烏克麗麗 電聲款",
      "newName": "aNueNue SS2E Rainbow入門系列 23吋 烏克麗麗 電聲款",
      "stock": 9,
-     "first": "",
-     "extra": ""
+     "first": "aNueNue/SS2/SS2_f_DMAFG7A900HKNU8.jpg",
+     "extra": "aNueNue/SS2/SS2_x_DMAFG7A900HKNU8.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「原廠琴袋、調音器、配件包」，後台名稱沒寫"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包"
+      ],
+      "suggestBack": "aNueNue SS2E Rainbow入門系列 23吋 烏克麗麗 電聲款（附原廠琴袋、調音器、配件包）",
+      "backName": "aNueNue SS2E Rainbow入門系列 23吋 烏克麗麗 電聲款",
+      "frontName": "aNueNue SS2E Rainbow入門系列 23吋 烏克麗麗 電聲款(贈送原廠琴袋、原廠配件包、調音器)"
+     }
     },
     {
      "pf": "MOMO",
@@ -5698,7 +8341,23 @@
      "newName": "【aNueNue】SS2E 面單系列 23吋烏克麗麗 電聲款(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 19,
      "first": "aNueNue/SS2/SS2_f_11543685.jpg",
-     "extra": "aNueNue/SS2/SS2_x_11543685.jpg"
+     "extra": "aNueNue/SS2/SS2_x_11543685.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     },
     {
      "pf": "MOMO",
@@ -5708,11 +8367,30 @@
      "newName": "【aNueNue】SS2 面單系列 23吋烏克麗麗(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 13,
      "first": "aNueNue/SS2/SS2_f_11402208.jpg",
-     "extra": "aNueNue/SS2/SS2_x_11402208.jpg"
+     "extra": "aNueNue/SS2/SS2_x_11402208.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     }
    ],
    "variants": [],
-   "checks": null
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   },
   {
    "key": "aNueNue|STRAP_BIRD",
@@ -5765,6 +8443,10 @@
     {
      "src": "aNueNue/STRAP_BIRD/STRAP_BIRD_i07.jpg",
      "label": "內文 07"
+    },
+    {
+     "src": "aNueNue/STRAP_BIRD/STRAP_BIRD_i08.jpg",
+     "label": "內文 08"
     }
    ],
    "listings": [
@@ -5776,7 +8458,13 @@
      "newName": "【aNueNue】細版鳥背帶 烏克麗麗背帶(原廠公司貨)",
      "stock": 87,
      "first": "",
-     "extra": ""
+     "extra": "",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [],
+      "extras": []
+     }
     },
     {
      "pf": "MOMO",
@@ -5786,11 +8474,20 @@
      "newName": "【aNueNue】寬版鳥背帶 木吉他背帶(原廠公司貨)",
      "stock": 75,
      "first": "",
-     "extra": ""
+     "extra": "",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [],
+      "extras": []
+     }
     }
    ],
    "variants": [],
-   "checks": null
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   },
   {
    "key": "aNueNue|STRAP_RAINBOW",
@@ -5843,6 +8540,10 @@
     {
      "src": "aNueNue/STRAP_RAINBOW/STRAP_RAINBOW_i07.jpg",
      "label": "內文 07"
+    },
+    {
+     "src": "aNueNue/STRAP_RAINBOW/STRAP_RAINBOW_i08.jpg",
+     "label": "內文 08"
     }
    ],
    "listings": [
@@ -5854,11 +8555,20 @@
      "newName": "【aNueNue】烏克麗麗 彩虹掛勾式背帶 多色款",
      "stock": 335,
      "first": "",
-     "extra": ""
+     "extra": "",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [],
+      "extras": []
+     }
     }
    ],
    "variants": [],
-   "checks": null
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   },
   {
    "key": "aNueNue|STR_BLACK",
@@ -5911,6 +8621,10 @@
     {
      "src": "aNueNue/STR_BLACK/STR_BLACK_i07.jpg",
      "label": "內文 07"
+    },
+    {
+     "src": "aNueNue/STR_BLACK/STR_BLACK_i08.jpg",
+     "label": "內文 08"
     }
    ],
    "listings": [
@@ -5922,7 +8636,13 @@
      "newName": "【aNueNue】烏克麗麗弦 黑水弦 21&23吋",
      "stock": 12,
      "first": "",
-     "extra": ""
+     "extra": "",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [],
+      "extras": []
+     }
     },
     {
      "pf": "MOMO",
@@ -5932,11 +8652,20 @@
      "newName": "【aNueNue】烏克麗麗弦 黑水弦 26吋",
      "stock": 14,
      "first": "",
-     "extra": ""
+     "extra": "",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [],
+      "extras": []
+     }
     }
    ],
    "variants": [],
-   "checks": null
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   },
   {
    "key": "aNueNue|STR_BLUE",
@@ -5989,6 +8718,10 @@
     {
      "src": "aNueNue/STR_BLUE/STR_BLUE_i07.jpg",
      "label": "內文 07"
+    },
+    {
+     "src": "aNueNue/STR_BLUE/STR_BLUE_i08.jpg",
+     "label": "內文 08"
     }
    ],
    "listings": [
@@ -6000,7 +8733,13 @@
      "newName": "【aNueNue】aNueNue 烏克麗麗弦 藍月亮弦 26吋Low G",
      "stock": 92,
      "first": "",
-     "extra": ""
+     "extra": "",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [],
+      "extras": []
+     }
     },
     {
      "pf": "MOMO",
@@ -6010,7 +8749,13 @@
      "newName": "【aNueNue】aNueNue 烏克麗麗弦 藍月亮弦 26吋",
      "stock": 90,
      "first": "",
-     "extra": ""
+     "extra": "",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [],
+      "extras": []
+     }
     },
     {
      "pf": "MOMO",
@@ -6020,11 +8765,20 @@
      "newName": "【aNueNue】aNueNue 烏克麗麗弦 藍月亮弦 21/23吋",
      "stock": 90,
      "first": "",
-     "extra": ""
+     "extra": "",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [],
+      "extras": []
+     }
     }
    ],
    "variants": [],
-   "checks": null
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   },
   {
    "key": "aNueNue|STR_CLEAR",
@@ -6077,6 +8831,10 @@
     {
      "src": "aNueNue/STR_CLEAR/STR_CLEAR_i07.jpg",
      "label": "內文 07"
+    },
+    {
+     "src": "aNueNue/STR_CLEAR/STR_CLEAR_i08.jpg",
+     "label": "內文 08"
     }
    ],
    "listings": [
@@ -6088,7 +8846,13 @@
      "newName": "【aNueNue】烏克麗麗弦 清水弦 21&23吋",
      "stock": 19,
      "first": "",
-     "extra": ""
+     "extra": "",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [],
+      "extras": []
+     }
     },
     {
      "pf": "MOMO",
@@ -6098,11 +8862,20 @@
      "newName": "【aNueNue】烏克麗麗弦 清水弦 26吋",
      "stock": 9,
      "first": "",
-     "extra": ""
+     "extra": "",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [],
+      "extras": []
+     }
     }
    ],
    "variants": [],
-   "checks": null
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   },
   {
    "key": "aNueNue|STR_GREEN",
@@ -6155,6 +8928,10 @@
     {
      "src": "aNueNue/STR_GREEN/STR_GREEN_i07.jpg",
      "label": "內文 07"
+    },
+    {
+     "src": "aNueNue/STR_GREEN/STR_GREEN_i08.jpg",
+     "label": "內文 08"
     }
    ],
    "listings": [
@@ -6166,7 +8943,13 @@
      "newName": "【aNueNue】aNueNue 烏克麗麗弦 綠星球弦 21/23吋適用",
      "stock": 93,
      "first": "",
-     "extra": ""
+     "extra": "",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [],
+      "extras": []
+     }
     },
     {
      "pf": "MOMO",
@@ -6176,11 +8959,20 @@
      "newName": "【aNueNue】aNueNue 烏克麗麗弦 綠星球弦 26吋",
      "stock": 97,
      "first": "",
-     "extra": ""
+     "extra": "",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [],
+      "extras": []
+     }
     }
    ],
    "variants": [],
-   "checks": null
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   },
   {
    "key": "aNueNue|STR_PURPLE",
@@ -6233,6 +9025,10 @@
     {
      "src": "aNueNue/STR_PURPLE/STR_PURPLE_i07.jpg",
      "label": "內文 07"
+    },
+    {
+     "src": "aNueNue/STR_PURPLE/STR_PURPLE_i08.jpg",
+     "label": "內文 08"
     }
    ],
    "listings": [
@@ -6244,11 +9040,20 @@
      "newName": "【aNueNue】烏克麗麗弦 紫光弦 23&26吋",
      "stock": 14,
      "first": "",
-     "extra": ""
+     "extra": "",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [],
+      "extras": []
+     }
     }
    ],
    "variants": [],
-   "checks": null
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   },
   {
    "key": "aNueNue|T4",
@@ -6333,6 +9138,10 @@
     {
      "src": "aNueNue/T4/T4_i13.jpg",
      "label": "內文 13"
+    },
+    {
+     "src": "aNueNue/T4/T4_i14.jpg",
+     "label": "內文 14"
     }
    ],
    "listings": [
@@ -6343,8 +9152,25 @@
      "name": "aNueNue T4E 夏威夷夢系列 26吋 面單烏克麗麗 電聲款",
      "newName": "aNueNue T4E 夏威夷夢系列 26吋 面單烏克麗麗 電聲款",
      "stock": 10,
-     "first": "",
-     "extra": ""
+     "first": "aNueNue/T4/T4_f_DMAFG7A900HL9DR.jpg",
+     "extra": "aNueNue/T4/T4_x_DMAFG7A900HL9DR.jpg",
+     "audit": {
+      "text": [
+       "文字寫 21吋，規格是 26吋"
+      ],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「原廠琴袋、調音器、配件包」，後台名稱沒寫"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包"
+      ],
+      "suggestBack": "aNueNue T4E 夏威夷夢系列 26吋 面單烏克麗麗 電聲款（附原廠琴袋、調音器、配件包）",
+      "backName": "aNueNue T4E 夏威夷夢系列 26吋 面單烏克麗麗 電聲款",
+      "frontName": "aNueNue S4 夏威夷夢系列 21吋 面單烏克麗麗 原聲款(贈送原廠琴袋、原廠配件包、調音器)"
+     }
     },
     {
      "pf": "PChome",
@@ -6353,8 +9179,23 @@
      "name": "aNueNue T4 夏威夷夢系列 26吋 面單烏克麗麗 原聲款",
      "newName": "aNueNue T4 夏威夷夢系列 26吋 面單烏克麗麗 原聲款",
      "stock": 10,
-     "first": "",
-     "extra": ""
+     "first": "aNueNue/T4/T4_f_DMAFG7A900HL9DY.jpg",
+     "extra": "aNueNue/T4/T4_x_DMAFG7A900HL9DY.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「原廠琴袋、調音器、配件包」，後台名稱沒寫"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包"
+      ],
+      "suggestBack": "aNueNue T4 夏威夷夢系列 26吋 面單烏克麗麗 原聲款（附原廠琴袋、調音器、配件包）",
+      "backName": "aNueNue T4 夏威夷夢系列 26吋 面單烏克麗麗 原聲款",
+      "frontName": "aNueNue T4 夏威夷夢系列 26吋 面單烏克麗麗 原聲款(贈送原廠琴袋、原廠配件包、調音器)"
+     }
     },
     {
      "pf": "MOMO",
@@ -6364,7 +9205,23 @@
      "newName": "【aNueNue】T4E 面單系列 26吋烏克麗麗 電聲款(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 14,
      "first": "aNueNue/T4/T4_f_11543695.jpg",
-     "extra": "aNueNue/T4/T4_x_11543695.jpg"
+     "extra": "aNueNue/T4/T4_x_11543695.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     },
     {
      "pf": "MOMO",
@@ -6374,11 +9231,30 @@
      "newName": "【aNueNue】T4 面單系列 26吋烏克麗麗(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 28,
      "first": "aNueNue/T4/T4_f_11402220.jpg",
-     "extra": "aNueNue/T4/T4_x_11402220.jpg"
+     "extra": "aNueNue/T4/T4_x_11402220.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     }
    ],
    "variants": [],
-   "checks": null
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   },
   {
    "key": "aNueNue|TM2",
@@ -6463,6 +9339,10 @@
     {
      "src": "aNueNue/TM2/TM2_i13.jpg",
      "label": "內文 13"
+    },
+    {
+     "src": "aNueNue/TM2/TM2_i14.jpg",
+     "label": "內文 14"
     }
    ],
    "listings": [
@@ -6473,8 +9353,23 @@
      "name": "aNueNue TM2E Rainbow入門系列 23吋 烏克麗麗 電聲款",
      "newName": "aNueNue TM2E Rainbow入門系列 23吋 烏克麗麗 電聲款",
      "stock": 9,
-     "first": "",
-     "extra": ""
+     "first": "aNueNue/TM2/TM2_f_DMAFG7A900HKNVD.jpg",
+     "extra": "aNueNue/TM2/TM2_x_DMAFG7A900HKNVD.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「原廠琴袋、調音器、配件包」，後台名稱沒寫"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包"
+      ],
+      "suggestBack": "aNueNue TM2E Rainbow入門系列 23吋 烏克麗麗 電聲款（附原廠琴袋、調音器、配件包）",
+      "backName": "aNueNue TM2E Rainbow入門系列 23吋 烏克麗麗 電聲款",
+      "frontName": "aNueNue TM2E Rainbow入門系列 23吋 烏克麗麗 電聲款(贈送原廠琴袋、原廠配件包、調音器)"
+     }
     },
     {
      "pf": "MOMO",
@@ -6484,7 +9379,23 @@
      "newName": "【aNueNue】TM2E 面單系列 23吋烏克麗麗 電聲款(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 22,
      "first": "aNueNue/TM2/TM2_f_11716995.jpg",
-     "extra": "aNueNue/TM2/TM2_x_11716995.jpg"
+     "extra": "aNueNue/TM2/TM2_x_11716995.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     },
     {
      "pf": "MOMO",
@@ -6494,11 +9405,30 @@
      "newName": "【aNueNue】TM2 面單系列 23吋烏克麗麗(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 13,
      "first": "aNueNue/TM2/TM2_f_11716994.jpg",
-     "extra": "aNueNue/TM2/TM2_x_11716994.jpg"
+     "extra": "aNueNue/TM2/TM2_x_11716994.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     }
    ],
    "variants": [],
-   "checks": null
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   },
   {
    "key": "aNueNue|U1",
@@ -6583,6 +9513,10 @@
     {
      "src": "aNueNue/U1/U1_i13.jpg",
      "label": "內文 13"
+    },
+    {
+     "src": "aNueNue/U1/U1_i14.jpg",
+     "label": "內文 14"
     }
    ],
    "listings": [
@@ -6594,11 +9528,30 @@
      "newName": "【aNueNue】U1 合板系列 21吋烏克麗麗(原廠保固公司貨 附五大配件)",
      "stock": 21,
      "first": "aNueNue/U1/U1_f_11402212.jpg",
-     "extra": "aNueNue/U1/U1_x_11402212.jpg"
+     "extra": "aNueNue/U1/U1_x_11402212.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     }
    ],
    "variants": [],
-   "checks": null
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   },
   {
    "key": "aNueNue|U2",
@@ -6683,6 +9636,10 @@
     {
      "src": "aNueNue/U2/U2_i13.jpg",
      "label": "內文 13"
+    },
+    {
+     "src": "aNueNue/U2/U2_i14.jpg",
+     "label": "內文 14"
     }
    ],
    "listings": [
@@ -6693,12 +9650,30 @@
      "name": "aNueNue U2 夏威夷夢系列 23吋 烏克麗麗 原聲款",
      "newName": "aNueNue U2 夏威夷夢系列 23吋 烏克麗麗 原聲款",
      "stock": 10,
-     "first": "",
-     "extra": ""
+     "first": "aNueNue/U2/U2_f_DMAFG7A900HKU3J.jpg",
+     "extra": "aNueNue/U2/U2_x_DMAFG7A900HKU3J.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「原廠琴袋、調音器、配件包」，後台名稱沒寫"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包"
+      ],
+      "suggestBack": "aNueNue U2 夏威夷夢系列 23吋 烏克麗麗 原聲款（附原廠琴袋、調音器、配件包）",
+      "backName": "aNueNue U2 夏威夷夢系列 23吋 烏克麗麗 原聲款",
+      "frontName": "aNueNue  U2 夏威夷夢系列 23吋 烏克麗麗 原聲款(贈送原廠琴袋、原廠配件包、調音器)"
+     }
     }
    ],
    "variants": [],
-   "checks": null
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   },
   {
    "key": "aNueNue|U3",
@@ -6783,6 +9758,10 @@
     {
      "src": "aNueNue/U3/U3_i13.jpg",
      "label": "內文 13"
+    },
+    {
+     "src": "aNueNue/U3/U3_i14.jpg",
+     "label": "內文 14"
     }
    ],
    "listings": [
@@ -6793,8 +9772,23 @@
      "name": "aNueNue U3 夏威夷夢系列 26吋 烏克麗麗 原聲款",
      "newName": "aNueNue U3 夏威夷夢系列 26吋 烏克麗麗 原聲款",
      "stock": 2,
-     "first": "",
-     "extra": ""
+     "first": "aNueNue/U3/U3_f_DMAFG7A900HKU3P.jpg",
+     "extra": "aNueNue/U3/U3_x_DMAFG7A900HKU3P.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「原廠琴袋、調音器、配件包」，後台名稱沒寫"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包"
+      ],
+      "suggestBack": "aNueNue U3 夏威夷夢系列 26吋 烏克麗麗 原聲款（附原廠琴袋、調音器、配件包）",
+      "backName": "aNueNue U3 夏威夷夢系列 26吋 烏克麗麗 原聲款",
+      "frontName": "aNueNue  U3 夏威夷夢系列 26吋 烏克麗麗 原聲款(贈送原廠琴袋、原廠配件包、調音器)"
+     }
     },
     {
      "pf": "MOMO",
@@ -6804,11 +9798,30 @@
      "newName": "【aNueNue】U3 合板系列 26吋烏克麗麗(原廠保固公司貨 附五大配件)",
      "stock": 29,
      "first": "aNueNue/U3/U3_f_11402214.jpg",
-     "extra": "aNueNue/U3/U3_x_11402214.jpg"
+     "extra": "aNueNue/U3/U3_x_11402214.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     }
    ],
    "variants": [],
-   "checks": null
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   },
   {
    "key": "aNueNue|UC10",
@@ -6893,6 +9906,10 @@
     {
      "src": "aNueNue/UC10/UC10_i13.jpg",
      "label": "內文 13"
+    },
+    {
+     "src": "aNueNue/UC10/UC10_i14.jpg",
+     "label": "內文 14"
     }
    ],
    "listings": [
@@ -6903,8 +9920,27 @@
      "name": "aNueNue UC-10E AM 杏奶白 色彩系列 23吋 面單烏克麗麗 電聲款",
      "newName": "aNueNue UC-10E AM 杏奶白 色彩系列 23吋 面單烏克麗麗 電聲款",
      "stock": 8,
-     "first": "aNueNue/UC10/UC10_v_AM.jpg",
-     "extra": ""
+     "first": "aNueNue/UC10/UC10_f_DEBJ3GA900HZCE8.jpg",
+     "extra": "aNueNue/UC10/UC10_x_DEBJ3GA900HZCE8.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「琴袋、調音器、彈片、束口袋、擦琴布、磁鐵、貼紙」，後台名稱沒寫"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ],
+      "suggestBack": "aNueNue UC-10E AM 杏奶白 色彩系列 23吋 面單烏克麗麗 電聲款（附琴袋、調音器、彈片、束口袋、擦琴布、磁鐵、貼紙）",
+      "backName": "aNueNue UC-10E AM 杏奶白 色彩系列 23吋 面單烏克麗麗 電聲款",
+      "frontName": "aNueNue UC-10 AME 杏奶白 色彩系列 23吋 面單烏克麗麗 電聲款 (贈送五大配件)"
+     }
     },
     {
      "pf": "PChome",
@@ -6913,8 +9949,27 @@
      "name": "aNueNue UC-10 LCE 珊瑚橘 色彩系列 23吋 面單烏克麗麗 電聲款",
      "newName": "aNueNue UC-10 LCE 珊瑚橘 色彩系列 23吋 面單烏克麗麗 電聲款",
      "stock": 10,
-     "first": "aNueNue/UC10/UC10_v_LC.jpg",
-     "extra": ""
+     "first": "aNueNue/UC10/UC10_f_DEBJ3GA900HZCGD.jpg",
+     "extra": "aNueNue/UC10/UC10_x_DEBJ3GA900HZCGD.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「琴袋、調音器、彈片、束口袋、擦琴布、磁鐵、貼紙」，後台名稱沒寫"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ],
+      "suggestBack": "aNueNue UC-10 LCE 珊瑚橘 色彩系列 23吋 面單烏克麗麗 電聲款（附琴袋、調音器、彈片、束口袋、擦琴布、磁鐵、貼紙）",
+      "backName": "aNueNue UC-10 LCE 珊瑚橘 色彩系列 23吋 面單烏克麗麗 電聲款",
+      "frontName": "aNueNue UC-10 LCE 珊瑚橘 色彩系列 23吋 面單烏克麗麗 電聲款(贈送五大配件)"
+     }
     },
     {
      "pf": "PChome",
@@ -6923,8 +9978,27 @@
      "name": "aNueNue UC-10 BFE 森林綠 色彩系列 23吋 面單烏克麗麗 電聲款",
      "newName": "aNueNue UC-10 BFE 森林綠 色彩系列 23吋 面單烏克麗麗 電聲款",
      "stock": 10,
-     "first": "aNueNue/UC10/UC10_v_BF.jpg",
-     "extra": ""
+     "first": "aNueNue/UC10/UC10_f_DEBJ3GA900HZCI7.jpg",
+     "extra": "aNueNue/UC10/UC10_x_DEBJ3GA900HZCI7.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「琴袋、調音器、彈片、束口袋、擦琴布、磁鐵、貼紙」，後台名稱沒寫"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ],
+      "suggestBack": "aNueNue UC-10 BFE 森林綠 色彩系列 23吋 面單烏克麗麗 電聲款（附琴袋、調音器、彈片、束口袋、擦琴布、磁鐵、貼紙）",
+      "backName": "aNueNue UC-10 BFE 森林綠 色彩系列 23吋 面單烏克麗麗 電聲款",
+      "frontName": "aNueNue UC-10 BFE 森林綠 色彩系列 23吋 面單烏克麗麗 電聲款 (贈送五大配件)"
+     }
     },
     {
      "pf": "PChome",
@@ -6933,8 +10007,27 @@
      "name": "aNueNue UC-10 BAE 阿羅納藍 色彩系列 23吋 面單烏克麗麗 電聲款",
      "newName": "aNueNue UC-10 BAE 阿羅納藍 色彩系列 23吋 面單烏克麗麗 電聲款",
      "stock": 10,
-     "first": "aNueNue/UC10/UC10_v_BA.jpg",
-     "extra": ""
+     "first": "aNueNue/UC10/UC10_f_DEBJ3GA900HZCID.jpg",
+     "extra": "aNueNue/UC10/UC10_x_DEBJ3GA900HZCID.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「琴袋、調音器、彈片、束口袋、擦琴布、磁鐵、貼紙」，後台名稱沒寫"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ],
+      "suggestBack": "aNueNue UC-10 BAE 阿羅納藍 色彩系列 23吋 面單烏克麗麗 電聲款（附琴袋、調音器、彈片、束口袋、擦琴布、磁鐵、貼紙）",
+      "backName": "aNueNue UC-10 BAE 阿羅納藍 色彩系列 23吋 面單烏克麗麗 電聲款",
+      "frontName": "aNueNue UC-10 BAE 阿羅納藍 色彩系列 23吋 面單烏克麗麗 原聲款 (贈送五大配件)"
+     }
     },
     {
      "pf": "PChome",
@@ -6943,8 +10036,27 @@
      "name": "aNueNue UC-10 QSE 寧靜灰 色彩系列 23吋 面單烏克麗麗 電聲款",
      "newName": "aNueNue UC-10 QSE 寧靜灰 色彩系列 23吋 面單烏克麗麗 電聲款",
      "stock": 10,
-     "first": "aNueNue/UC10/UC10_v_QS.jpg",
-     "extra": ""
+     "first": "aNueNue/UC10/UC10_f_DEBJ3GA900HZCIJ.jpg",
+     "extra": "aNueNue/UC10/UC10_x_DEBJ3GA900HZCIJ.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「琴袋、調音器、彈片、束口袋、擦琴布、磁鐵、貼紙」，後台名稱沒寫"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ],
+      "suggestBack": "aNueNue UC-10 QSE 寧靜灰 色彩系列 23吋 面單烏克麗麗 電聲款（附琴袋、調音器、彈片、束口袋、擦琴布、磁鐵、貼紙）",
+      "backName": "aNueNue UC-10 QSE 寧靜灰 色彩系列 23吋 面單烏克麗麗 電聲款",
+      "frontName": "aNueNue UC-10 QSE 寧靜灰 色彩系列 23吋 面單烏克麗麗 電聲款 (贈送五大配件)"
+     }
     },
     {
      "pf": "PChome",
@@ -6953,8 +10065,27 @@
      "name": "aNueNue UC-10 BBE 暗夜黑 色彩系列 23吋 面單烏克麗麗 電聲款",
      "newName": "aNueNue UC-10 BBE 暗夜黑 色彩系列 23吋 面單烏克麗麗 電聲款",
      "stock": 10,
-     "first": "aNueNue/UC10/UC10_v_BB.jpg",
-     "extra": ""
+     "first": "aNueNue/UC10/UC10_f_DEBJ3GA900HZCJ3.jpg",
+     "extra": "aNueNue/UC10/UC10_x_DEBJ3GA900HZCJ3.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「琴袋、調音器、彈片、束口袋、擦琴布、磁鐵、貼紙」，後台名稱沒寫"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ],
+      "suggestBack": "aNueNue UC-10 BBE 暗夜黑 色彩系列 23吋 面單烏克麗麗 電聲款（附琴袋、調音器、彈片、束口袋、擦琴布、磁鐵、貼紙）",
+      "backName": "aNueNue UC-10 BBE 暗夜黑 色彩系列 23吋 面單烏克麗麗 電聲款",
+      "frontName": "aNueNue UC-10 BBE 暗夜黑 色彩系列 23吋 面單烏克麗麗 電聲款 (贈送五大配件)"
+     }
     },
     {
      "pf": "PChome",
@@ -6963,8 +10094,27 @@
      "name": "aNueNue UC-10 IGE 冰湖綠 色彩系列 23吋 面單烏克麗麗 電聲款",
      "newName": "aNueNue UC-10 IGE 冰湖綠 色彩系列 23吋 面單烏克麗麗 電聲款",
      "stock": 10,
-     "first": "aNueNue/UC10/UC10_v_IG.jpg",
-     "extra": ""
+     "first": "aNueNue/UC10/UC10_f_DEBJ3GA900HZCJ7.jpg",
+     "extra": "aNueNue/UC10/UC10_x_DEBJ3GA900HZCJ7.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「琴袋、調音器、彈片、束口袋、擦琴布、磁鐵、貼紙」，後台名稱沒寫"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ],
+      "suggestBack": "aNueNue UC-10 IGE 冰湖綠 色彩系列 23吋 面單烏克麗麗 電聲款（附琴袋、調音器、彈片、束口袋、擦琴布、磁鐵、貼紙）",
+      "backName": "aNueNue UC-10 IGE 冰湖綠 色彩系列 23吋 面單烏克麗麗 電聲款",
+      "frontName": "aNueNue UC-10 IGE 冰湖綠 色彩系列 23吋 面單烏克麗麗 電聲款 (贈送五大配件)"
+     }
     },
     {
      "pf": "MOMO",
@@ -6974,7 +10124,23 @@
      "newName": "【aNueNue】UC 10 色彩烏克麗麗系列(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 55,
      "first": "aNueNue/UC10/UC10_f_11327317.jpg",
-     "extra": "aNueNue/UC10/UC10_x_11327317.jpg"
+     "extra": "aNueNue/UC10/UC10_x_11327317.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     },
     {
      "pf": "MOMO",
@@ -6984,7 +10150,23 @@
      "newName": "【aNueNue】UC 10 色彩烏克麗麗系列 2023新版(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 32,
      "first": "aNueNue/UC10/UC10_f_11327201.jpg",
-     "extra": "aNueNue/UC10/UC10_x_11327201.jpg"
+     "extra": "aNueNue/UC10/UC10_x_11327201.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ]
+     }
     }
    ],
    "variants": [
@@ -7024,7 +10206,10 @@
      "src": "aNueNue/UC10/UC10_v_QS.jpg"
     }
    ],
-   "checks": null
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
   }
  ]
 }
