@@ -77,7 +77,8 @@ function card(s){
   const r=ST[fkey(s.key)]||{},g=stage(s);
   const bd={wait:'<span class="badge b-wait">待檢查</span>',back:'<span class="badge b-back">退回</span>',ok:'<span class="badge b-ok">檢查過</span>',staff:'<span class="badge b-done">PChome 已換</span>',done:'<span class="badge b-done">完成</span>'}[g];
   const gal=s.images.map((im,i)=>`<figure><img loading="lazy" src="${esc(im.src)}" alt=""><figcaption>${i+1}. ${esc(im.label||'')}</figcaption></figure>`).join('');
-  const lst=(s.listings||[]).map(l=>`<div><span class="pf ${l.pf}">${l.pf}</span> <a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.id)}</a> ${esc(l.name)}${l.newName&&l.newName!==l.name?`<br><span class="sub">新品名：${esc(l.newName)}</span>`:''}</div>`).join('');
+  const lst=(s.listings||[]).map(l=>`<div style="display:flex;gap:8px;align-items:center">${l.first?`<img src="${esc(l.first)}" alt="" title="此賣場第 1 張（該顏色主圖）" style="width:56px;height:56px;border-radius:6px;border:1px solid var(--line);cursor:zoom-in;flex:none" class="vimg">`:''}<div><span class="pf ${l.pf}">${l.pf}</span> <a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.id)}</a> ${esc(l.name)}${l.first?' <span class="sub">（第 1 張用左邊顏色主圖）</span>':''}${l.newName&&l.newName!==l.name?`<br><span class="sub">新品名：${esc(l.newName)}</span>`:''}</div></div>`).join('');
+  const vg=(s.variants||[]).filter(v=>v.src).map(v=>`<figure><img loading="lazy" src="${esc(v.src)}" alt=""><figcaption>顏色主圖 ${esc(v.name)}</figcaption></figure>`).join('');
   let ctl='';
   if(g==='wait'||g==='back'){
     ctl=`<div class="ctl"><textarea placeholder="有問題寫在這（退回時必填）">${esc(r.note||'')}</textarea><button class="okb" data-a="ok">檢查過，可以換</button><button class="backb" data-a="back">退回重做</button>${r.at?`<span class="who">上次：${esc(r.at)}</span>`:''}</div>`;
@@ -97,7 +98,7 @@ function card(s){
 <li>存檔送審 → 回這頁在該賣場打勾。</li></ol>
 ${mm.map(l=>`<div class="lst"><label><input type="checkbox" data-staff="${esc(l.id)}" ${(r.staff||{})[l.id]?'checked':''}> 換好了</label>　<span class="pf MOMO">MOMO</span> <b>${esc(l.id)}</b><button class="copy" data-c="${esc(l.id)}">複製編號</button>${l.newName&&l.newName!==l.name?`<br>新品名：${esc(l.newName)}<button class="copy" data-c="${esc(l.newName)}">複製品名</button>`:''}</div>`).join('')}</div>`;
   }
-  return `<section class="card" data-k="${esc(s.key)}"><header><div><h3>${esc(s.brand)} ${esc(s.model)}${bd}</h3><span class="sub">${esc(s.style)}・${s.images.length} 張・${(s.listings||[]).length} 個賣場</span></div></header><div class="gal">${gal}</div><div class="lst">${lst}</div>${ctl}${steps}</section>`;
+  return `<section class="card" data-k="${esc(s.key)}"><header><div><h3>${esc(s.brand)} ${esc(s.model)}${bd}</h3><span class="sub">${esc(s.style)}・${s.images.length} 張・${(s.listings||[]).length} 個賣場</span></div></header><div class="gal">${gal}${vg}</div><div class="lst">${lst}</div>${ctl}${steps}</section>`;
 }
 function bind(){
   document.querySelectorAll('.card').forEach(el=>{
@@ -116,7 +117,7 @@ function bind(){
     el.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{try{navigator.clipboard.writeText(b.dataset.c);b.textContent='已複製'}catch(e){}});
   });
 }
-document.addEventListener('click',e=>{if(e.target.matches('.gal img')){const z=document.getElementById('zoom');z.querySelector('img').src=e.target.src;z.classList.add('on')}else if(e.target.closest('#zoom'))document.getElementById('zoom').classList.remove('on')});
+document.addEventListener('click',e=>{if(e.target.matches('.gal img,.vimg')){const z=document.getElementById('zoom');z.querySelector('img').src=e.target.src;z.classList.add('on')}else if(e.target.closest('#zoom'))document.getElementById('zoom').classList.remove('on')});
 (async()=>{
   const d=await (await fetch('sets.json?'+Date.now())).json();SETS=d.sets||[];
   document.getElementById('upd').textContent=d.updated?'（圖片更新：'+d.updated+'）':'';
