@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 04:38",
+ "updated": "2026-12-01 04:49",
  "sets": [
   {
    "key": "aNueNue|AC60",
@@ -21080,6 +21080,886 @@
       "slogan": {
        "now": "吉他、貝斯、烏克麗麗皆適用",
        "suggest": "六色可選 吉他貝斯烏克都能用"
+      }
+     }
+    }
+   ],
+   "variants": [],
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
+  },
+  {
+   "key": "Yamaha|STORIA1",
+   "brand": "Yamaha",
+   "model": "STORIA I",
+   "style": "北歐文青居家",
+   "file": "STORIA1",
+   "main": 6,
+   "images": [
+    {
+     "src": "Yamaha/STORIA1/STORIA1_m01.jpg",
+     "label": "主圖"
+    },
+    {
+     "src": "Yamaha/STORIA1/STORIA1_m02.jpg",
+     "label": "白底"
+    },
+    {
+     "src": "Yamaha/STORIA1/STORIA1_m03.jpg",
+     "label": "三大重點"
+    },
+    {
+     "src": "Yamaha/STORIA1/STORIA1_m04.jpg",
+     "label": "細節"
+    },
+    {
+     "src": "Yamaha/STORIA1/STORIA1_m05.jpg",
+     "label": "內容物"
+    },
+    {
+     "src": "Yamaha/STORIA1/STORIA1_m06.jpg",
+     "label": "規格"
+    },
+    {
+     "src": "Yamaha/STORIA1/STORIA1_i01.jpg",
+     "label": "內文 01"
+    },
+    {
+     "src": "Yamaha/STORIA1/STORIA1_i02.jpg",
+     "label": "內文 02"
+    },
+    {
+     "src": "Yamaha/STORIA1/STORIA1_i03.jpg",
+     "label": "內文 03"
+    },
+    {
+     "src": "Yamaha/STORIA1/STORIA1_i04.jpg",
+     "label": "內文 04"
+    },
+    {
+     "src": "Yamaha/STORIA1/STORIA1_i05.jpg",
+     "label": "內文 05"
+    },
+    {
+     "src": "Yamaha/STORIA1/STORIA1_i06.jpg",
+     "label": "內文 06"
+    },
+    {
+     "src": "Yamaha/STORIA1/STORIA1_i07.jpg",
+     "label": "內文 07"
+    },
+    {
+     "src": "Yamaha/STORIA1/STORIA1_i08.jpg",
+     "label": "內文 08"
+    },
+    {
+     "src": "Yamaha/STORIA1/STORIA1_i09.jpg",
+     "label": "內文 09"
+    },
+    {
+     "src": "Yamaha/STORIA1/STORIA1_i10.jpg",
+     "label": "內文 10"
+    },
+    {
+     "src": "Yamaha/STORIA1/STORIA1_i11.jpg",
+     "label": "內文 11"
+    },
+    {
+     "src": "Yamaha/STORIA1/STORIA1_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "Yamaha/STORIA1/STORIA1_i13.jpg",
+     "label": "內文 13"
+    },
+    {
+     "src": "Yamaha/STORIA1/STORIA1_i14.jpg",
+     "label": "內文 14"
+    }
+   ],
+   "listings": [
+    {
+     "pf": "PChome",
+     "id": "DEBJ3L-A900ILMKA",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900ILMKA",
+     "name": "Yamaha 山葉 STORIA I 電木吉 雲杉面單 琴架豪華組(原廠公司貨 皆有保固一年)",
+     "newName": "【Yamaha】STORIA I 40吋 附琴袋・移調夾・彈片・琴架 面單 雲杉 電木吉他",
+     "stock": 3,
+     "first": "Yamaha/STORIA1/STORIA1_f_DEBJ3LA900ILMKA.jpg",
+     "extra": "Yamaha/STORIA1/STORIA1_x_DEBJ3LA900ILMKA.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [],
+      "backName": "Yamaha 山葉 STORIA I 電木吉 雲杉面單 琴架豪華組(原廠公司貨 皆有保固一年)",
+      "frontName": "Yamaha 山葉 STORIA I 電木吉 雲杉面單 琴架豪華組(原廠公司貨 皆有保固一年)",
+      "order": [
+       "品名沒寫 40吋"
+      ],
+      "suggestName": "【Yamaha】STORIA I 40吋 附琴袋・移調夾・彈片・琴架 面單 雲杉 電木吉他",
+      "slogan": {
+       "now": "Yamaha STORIA 系列",
+       "suggest": "附琴袋＋移調夾 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ3L-A900ILMKM",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900ILMKM",
+     "name": "Yamaha 山葉 STORIA I 電木吉 雲杉面單 附琴袋＆彈片&調音器/移調夾(原廠公司貨 皆有保固一年)",
+     "newName": "【Yamaha】STORIA I 40吋 附琴袋・調音器・移調夾・彈片 面單 雲杉 電木吉他",
+     "stock": 0,
+     "first": "Yamaha/STORIA1/STORIA1_f_DEBJ3LA900ILMKM.jpg",
+     "extra": "Yamaha/STORIA1/STORIA1_x_DEBJ3LA900ILMKM.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "移調夾",
+       "彈片"
+      ],
+      "backName": "Yamaha 山葉 STORIA I 電木吉 雲杉面單 附琴袋＆彈片&調音器/移調夾(原廠公司貨 皆有保固一年)",
+      "frontName": "Yamaha 山葉 STORIA I 電木吉 雲杉面單 附琴袋＆彈片&調音器/移調夾(原廠公司貨 皆有保固一年)",
+      "order": [
+       "品名沒寫 40吋",
+       "「附XXX」要放在材質前面"
+      ],
+      "suggestName": "【Yamaha】STORIA I 40吋 附琴袋・調音器・移調夾・彈片 面單 雲杉 電木吉他",
+      "slogan": {
+       "now": "Yamaha STORIA 系列",
+       "suggest": "附琴袋＋調音器 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "MOMO",
+     "id": "13928212",
+     "url": "https://www.momoshop.com.tw/product/13928212",
+     "name": "【Yamaha 山葉音樂】STORIA I 電木吉 雲杉面單 琴架豪華組(原廠公司貨 皆有保固一年)",
+     "newName": "【Yamaha】STORIA I 40吋 附琴袋・移調夾・彈片・琴架 面單 雲杉 電木吉他",
+     "stock": 10,
+     "first": "Yamaha/STORIA1/STORIA1_f_13928212.jpg",
+     "extra": "Yamaha/STORIA1/STORIA1_x_13928212.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [],
+      "extras": [],
+      "order": [
+       "品名沒寫 40吋"
+      ],
+      "suggestName": "【Yamaha】STORIA I 40吋 附琴袋・移調夾・彈片・琴架 面單 雲杉 電木吉他",
+      "slogan": {
+       "now": "YAMAHA STORIA系列",
+       "suggest": "附琴袋＋移調夾 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "MOMO",
+     "id": "13928210",
+     "url": "https://www.momoshop.com.tw/product/13928210",
+     "name": "【Yamaha 山葉音樂】STORIA I 電木吉 雲杉面單 附琴袋＆彈片&調音器/移調夾(原廠公司貨 皆有保固一年)",
+     "newName": "【Yamaha】STORIA I 40吋 附琴袋・調音器・移調夾・彈片 面單 雲杉 電木吉他",
+     "stock": 15,
+     "first": "Yamaha/STORIA1/STORIA1_f_13928210.jpg",
+     "extra": "Yamaha/STORIA1/STORIA1_x_13928210.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "移調夾",
+       "彈片"
+      ],
+      "order": [
+       "品名沒寫 40吋",
+       "「附XXX」要放在材質前面"
+      ],
+      "suggestName": "【Yamaha】STORIA I 40吋 附琴袋・調音器・移調夾・彈片 面單 雲杉 電木吉他",
+      "slogan": {
+       "now": "YAMAHA STORIA系列",
+       "suggest": "附琴袋＋調音器 開箱就能彈"
+      }
+     }
+    }
+   ],
+   "variants": [],
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
+  },
+  {
+   "key": "Yamaha|STORIA2",
+   "brand": "Yamaha",
+   "model": "STORIA II",
+   "style": "晨光咖啡館",
+   "file": "STORIA2",
+   "main": 6,
+   "images": [
+    {
+     "src": "Yamaha/STORIA2/STORIA2_m01.jpg",
+     "label": "主圖"
+    },
+    {
+     "src": "Yamaha/STORIA2/STORIA2_m02.jpg",
+     "label": "白底"
+    },
+    {
+     "src": "Yamaha/STORIA2/STORIA2_m03.jpg",
+     "label": "三大重點"
+    },
+    {
+     "src": "Yamaha/STORIA2/STORIA2_m04.jpg",
+     "label": "細節"
+    },
+    {
+     "src": "Yamaha/STORIA2/STORIA2_m05.jpg",
+     "label": "內容物"
+    },
+    {
+     "src": "Yamaha/STORIA2/STORIA2_m06.jpg",
+     "label": "規格"
+    },
+    {
+     "src": "Yamaha/STORIA2/STORIA2_i01.jpg",
+     "label": "內文 01"
+    },
+    {
+     "src": "Yamaha/STORIA2/STORIA2_i02.jpg",
+     "label": "內文 02"
+    },
+    {
+     "src": "Yamaha/STORIA2/STORIA2_i03.jpg",
+     "label": "內文 03"
+    },
+    {
+     "src": "Yamaha/STORIA2/STORIA2_i04.jpg",
+     "label": "內文 04"
+    },
+    {
+     "src": "Yamaha/STORIA2/STORIA2_i05.jpg",
+     "label": "內文 05"
+    },
+    {
+     "src": "Yamaha/STORIA2/STORIA2_i06.jpg",
+     "label": "內文 06"
+    },
+    {
+     "src": "Yamaha/STORIA2/STORIA2_i07.jpg",
+     "label": "內文 07"
+    },
+    {
+     "src": "Yamaha/STORIA2/STORIA2_i08.jpg",
+     "label": "內文 08"
+    },
+    {
+     "src": "Yamaha/STORIA2/STORIA2_i09.jpg",
+     "label": "內文 09"
+    },
+    {
+     "src": "Yamaha/STORIA2/STORIA2_i10.jpg",
+     "label": "內文 10"
+    },
+    {
+     "src": "Yamaha/STORIA2/STORIA2_i11.jpg",
+     "label": "內文 11"
+    },
+    {
+     "src": "Yamaha/STORIA2/STORIA2_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "Yamaha/STORIA2/STORIA2_i13.jpg",
+     "label": "內文 13"
+    },
+    {
+     "src": "Yamaha/STORIA2/STORIA2_i14.jpg",
+     "label": "內文 14"
+    }
+   ],
+   "listings": [
+    {
+     "pf": "PChome",
+     "id": "DEBJ3L-A900ILMKW",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900ILMKW",
+     "name": "Yamaha 山葉 STORIA  II 電木吉 桃花心面單 琴架豪華組(原廠公司貨 皆有保固一年)",
+     "newName": "【Yamaha】STORIA II 40吋 附琴袋・移調夾・彈片・琴架 面單 桃花心木 電木吉他",
+     "stock": 9,
+     "first": "Yamaha/STORIA2/STORIA2_f_DEBJ3LA900ILMKW.jpg",
+     "extra": "Yamaha/STORIA2/STORIA2_x_DEBJ3LA900ILMKW.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [],
+      "backName": "Yamaha 山葉 STORIA II 電木吉 桃花心面單 琴架豪華組(原廠公司貨 皆有保固一年)",
+      "frontName": "Yamaha 山葉 STORIA  II 電木吉 桃花心面單 琴架豪華組(原廠公司貨 皆有保固一年)",
+      "order": [
+       "品名沒寫 40吋"
+      ],
+      "suggestName": "【Yamaha】STORIA II 40吋 附琴袋・移調夾・彈片・琴架 面單 桃花心木 電木吉他",
+      "slogan": {
+       "now": "Yamaha STORIA 系列",
+       "suggest": "附琴袋＋移調夾 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ3L-A900ILML6",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900ILML6",
+     "name": "Yamaha 山葉 STORIA II 電木吉 桃花心面單 附琴袋＆彈片&調音器/移調夾(原廠公司貨 皆有保固一年)",
+     "newName": "【Yamaha】STORIA II 40吋 附琴袋・調音器・移調夾・彈片 面單 桃花心木 電木吉他",
+     "stock": 0,
+     "first": "Yamaha/STORIA2/STORIA2_f_DEBJ3LA900ILML6.jpg",
+     "extra": "Yamaha/STORIA2/STORIA2_x_DEBJ3LA900ILML6.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "移調夾",
+       "彈片"
+      ],
+      "backName": "Yamaha 山葉 STORIA II 電木吉 桃花心面單 附琴袋＆彈片&調音器/移調夾(原廠公司貨 皆有保固一年)",
+      "frontName": "Yamaha 山葉 STORIA II 電木吉 桃花心面單 附琴袋＆彈片&調音器/移調夾(原廠公司貨 皆有保固一年)",
+      "order": [
+       "品名沒寫 40吋",
+       "「附XXX」要放在材質前面"
+      ],
+      "suggestName": "【Yamaha】STORIA II 40吋 附琴袋・調音器・移調夾・彈片 面單 桃花心木 電木吉他",
+      "slogan": {
+       "now": "Yamaha STORIA 系列",
+       "suggest": "附琴袋＋調音器 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "MOMO",
+     "id": "13928216",
+     "url": "https://www.momoshop.com.tw/product/13928216",
+     "name": "【Yamaha 山葉音樂】STORIA II 電木吉 桃花心面單 琴架豪華組(原廠公司貨 皆有保固一年)",
+     "newName": "【Yamaha】STORIA II 40吋 附琴袋・移調夾・彈片・琴架 面單 桃花心木 電木吉他",
+     "stock": 10,
+     "first": "Yamaha/STORIA2/STORIA2_f_13928216.jpg",
+     "extra": "Yamaha/STORIA2/STORIA2_x_13928216.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [],
+      "extras": [],
+      "order": [
+       "品名沒寫 40吋"
+      ],
+      "suggestName": "【Yamaha】STORIA II 40吋 附琴袋・移調夾・彈片・琴架 面單 桃花心木 電木吉他",
+      "slogan": {
+       "now": "YAMAHA STORIA系列",
+       "suggest": "附琴袋＋移調夾 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "MOMO",
+     "id": "13928214",
+     "url": "https://www.momoshop.com.tw/product/13928214",
+     "name": "【Yamaha 山葉音樂】STORIA II 電木吉 桃花心面單 附琴袋＆彈片&調音器/移調夾(原廠公司貨 皆有保固一年)",
+     "newName": "【Yamaha】STORIA II 40吋 附琴袋・調音器・移調夾・彈片 面單 桃花心木 電木吉他",
+     "stock": 20,
+     "first": "Yamaha/STORIA2/STORIA2_f_13928214.jpg",
+     "extra": "Yamaha/STORIA2/STORIA2_x_13928214.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "移調夾",
+       "彈片"
+      ],
+      "order": [
+       "品名沒寫 40吋",
+       "「附XXX」要放在材質前面"
+      ],
+      "suggestName": "【Yamaha】STORIA II 40吋 附琴袋・調音器・移調夾・彈片 面單 桃花心木 電木吉他",
+      "slogan": {
+       "now": "YAMAHA STORIA系列",
+       "suggest": "附琴袋＋調音器 開箱就能彈"
+      }
+     }
+    }
+   ],
+   "variants": [],
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
+  },
+  {
+   "key": "Yamaha|STORIA3",
+   "brand": "Yamaha",
+   "model": "STORIA III",
+   "style": "深色木質工作室",
+   "file": "STORIA3",
+   "main": 6,
+   "images": [
+    {
+     "src": "Yamaha/STORIA3/STORIA3_m01.jpg",
+     "label": "主圖"
+    },
+    {
+     "src": "Yamaha/STORIA3/STORIA3_m02.jpg",
+     "label": "白底"
+    },
+    {
+     "src": "Yamaha/STORIA3/STORIA3_m03.jpg",
+     "label": "三大重點"
+    },
+    {
+     "src": "Yamaha/STORIA3/STORIA3_m04.jpg",
+     "label": "細節"
+    },
+    {
+     "src": "Yamaha/STORIA3/STORIA3_m05.jpg",
+     "label": "內容物"
+    },
+    {
+     "src": "Yamaha/STORIA3/STORIA3_m06.jpg",
+     "label": "規格"
+    },
+    {
+     "src": "Yamaha/STORIA3/STORIA3_i01.jpg",
+     "label": "內文 01"
+    },
+    {
+     "src": "Yamaha/STORIA3/STORIA3_i02.jpg",
+     "label": "內文 02"
+    },
+    {
+     "src": "Yamaha/STORIA3/STORIA3_i03.jpg",
+     "label": "內文 03"
+    },
+    {
+     "src": "Yamaha/STORIA3/STORIA3_i04.jpg",
+     "label": "內文 04"
+    },
+    {
+     "src": "Yamaha/STORIA3/STORIA3_i05.jpg",
+     "label": "內文 05"
+    },
+    {
+     "src": "Yamaha/STORIA3/STORIA3_i06.jpg",
+     "label": "內文 06"
+    },
+    {
+     "src": "Yamaha/STORIA3/STORIA3_i07.jpg",
+     "label": "內文 07"
+    },
+    {
+     "src": "Yamaha/STORIA3/STORIA3_i08.jpg",
+     "label": "內文 08"
+    },
+    {
+     "src": "Yamaha/STORIA3/STORIA3_i09.jpg",
+     "label": "內文 09"
+    },
+    {
+     "src": "Yamaha/STORIA3/STORIA3_i10.jpg",
+     "label": "內文 10"
+    },
+    {
+     "src": "Yamaha/STORIA3/STORIA3_i11.jpg",
+     "label": "內文 11"
+    },
+    {
+     "src": "Yamaha/STORIA3/STORIA3_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "Yamaha/STORIA3/STORIA3_i13.jpg",
+     "label": "內文 13"
+    },
+    {
+     "src": "Yamaha/STORIA3/STORIA3_i14.jpg",
+     "label": "內文 14"
+    }
+   ],
+   "listings": [
+    {
+     "pf": "PChome",
+     "id": "DEBJ3L-A900ILMLD",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900ILMLD",
+     "name": "Yamaha 山葉 STORIA III 電木吉 亮面桃花心面單 附琴袋＆彈片&調音器/移調夾(原廠公司貨 皆有保固一年)",
+     "newName": "【Yamaha】STORIA III 40吋 附琴袋・調音器・移調夾・彈片 面單 桃花心木 電木吉他",
+     "stock": 0,
+     "first": "Yamaha/STORIA3/STORIA3_f_DEBJ3LA900ILMLD.jpg",
+     "extra": "Yamaha/STORIA3/STORIA3_x_DEBJ3LA900ILMLD.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "移調夾",
+       "彈片"
+      ],
+      "backName": "Yamaha 山葉 STORIA III 電木吉 亮面桃花心面單 附琴袋＆彈片&調音器/移調夾(原廠公司貨 皆有保固一年)",
+      "frontName": "Yamaha 山葉 STORIA III 電木吉 亮面桃花心面單 附琴袋＆彈片&調音器/移調夾(原廠公司貨 皆有保固一年)",
+      "order": [
+       "品名沒寫 40吋",
+       "「附XXX」要放在材質前面"
+      ],
+      "suggestName": "【Yamaha】STORIA III 40吋 附琴袋・調音器・移調夾・彈片 面單 桃花心木 電木吉他",
+      "slogan": {
+       "now": "Yamaha STORIA 系列",
+       "suggest": "附琴袋＋調音器 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ3L-A900ILMLE",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900ILMLE",
+     "name": "Yamaha 山葉 STORIA III 電木吉 亮面桃花心面單 琴架豪華組(原廠公司貨 皆有保固一年)",
+     "newName": "【Yamaha】STORIA III 40吋 附琴袋・移調夾・彈片・琴架 面單 桃花心木 電木吉他",
+     "stock": 10,
+     "first": "Yamaha/STORIA3/STORIA3_f_DEBJ3LA900ILMLE.jpg",
+     "extra": "Yamaha/STORIA3/STORIA3_x_DEBJ3LA900ILMLE.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [],
+      "backName": "Yamaha 山葉 STORIA III 電木吉 亮面桃花心面單 琴架豪華組(原廠公司貨 皆有保固一年)",
+      "frontName": "Yamaha 山葉 STORIA III 電木吉 亮面桃花心面單 琴架豪華組(原廠公司貨 皆有保固一年)",
+      "order": [
+       "品名沒寫 40吋"
+      ],
+      "suggestName": "【Yamaha】STORIA III 40吋 附琴袋・移調夾・彈片・琴架 面單 桃花心木 電木吉他",
+      "slogan": {
+       "now": "Yamaha STORIA 系列",
+       "suggest": "附琴袋＋移調夾 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "MOMO",
+     "id": "13928220",
+     "url": "https://www.momoshop.com.tw/product/13928220",
+     "name": "【Yamaha 山葉音樂】STORIA III 電木吉 亮面桃花心面單 琴架豪華組(原廠公司貨 皆有保固一年)",
+     "newName": "【Yamaha】STORIA III 40吋 附琴袋・移調夾・彈片・琴架 面單 桃花心木 電木吉他",
+     "stock": 10,
+     "first": "Yamaha/STORIA3/STORIA3_f_13928220.jpg",
+     "extra": "Yamaha/STORIA3/STORIA3_x_13928220.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [],
+      "extras": [],
+      "order": [
+       "品名沒寫 40吋"
+      ],
+      "suggestName": "【Yamaha】STORIA III 40吋 附琴袋・移調夾・彈片・琴架 面單 桃花心木 電木吉他",
+      "slogan": {
+       "now": "YAMAHA STORIA系列",
+       "suggest": "附琴袋＋移調夾 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "MOMO",
+     "id": "13928218",
+     "url": "https://www.momoshop.com.tw/product/13928218",
+     "name": "【Yamaha 山葉音樂】STORIA III 電木吉 亮面桃花心面單 附琴袋＆彈片&調音器/移調夾(原廠公司貨 原保一年)",
+     "newName": "【Yamaha】STORIA III 40吋 附琴袋・調音器・移調夾・彈片 面單 桃花心木 電木吉他",
+     "stock": 19,
+     "first": "Yamaha/STORIA3/STORIA3_f_13928218.jpg",
+     "extra": "Yamaha/STORIA3/STORIA3_x_13928218.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "移調夾",
+       "彈片"
+      ],
+      "order": [
+       "品名沒寫 40吋",
+       "「附XXX」要放在材質前面"
+      ],
+      "suggestName": "【Yamaha】STORIA III 40吋 附琴袋・調音器・移調夾・彈片 面單 桃花心木 電木吉他",
+      "slogan": {
+       "now": "YAMAHA STORIA系列",
+       "suggest": "附琴袋＋調音器 開箱就能彈"
+      }
+     }
+    }
+   ],
+   "variants": [],
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
+  },
+  {
+   "key": "Yamaha|SLG200S",
+   "brand": "Yamaha",
+   "model": "SLG200S",
+   "style": "深色木質工作室",
+   "file": "SLG200S",
+   "main": 6,
+   "images": [
+    {
+     "src": "Yamaha/SLG200S/SLG200S_m01.jpg",
+     "label": "主圖"
+    },
+    {
+     "src": "Yamaha/SLG200S/SLG200S_m02.jpg",
+     "label": "白底"
+    },
+    {
+     "src": "Yamaha/SLG200S/SLG200S_m03.jpg",
+     "label": "三大重點"
+    },
+    {
+     "src": "Yamaha/SLG200S/SLG200S_m04.jpg",
+     "label": "細節"
+    },
+    {
+     "src": "Yamaha/SLG200S/SLG200S_m05.jpg",
+     "label": "內容物"
+    },
+    {
+     "src": "Yamaha/SLG200S/SLG200S_m06.jpg",
+     "label": "規格"
+    },
+    {
+     "src": "Yamaha/SLG200S/SLG200S_i01.jpg",
+     "label": "內文 01"
+    },
+    {
+     "src": "Yamaha/SLG200S/SLG200S_i02.jpg",
+     "label": "內文 02"
+    },
+    {
+     "src": "Yamaha/SLG200S/SLG200S_i03.jpg",
+     "label": "內文 03"
+    },
+    {
+     "src": "Yamaha/SLG200S/SLG200S_i04.jpg",
+     "label": "內文 04"
+    },
+    {
+     "src": "Yamaha/SLG200S/SLG200S_i05.jpg",
+     "label": "內文 05"
+    },
+    {
+     "src": "Yamaha/SLG200S/SLG200S_i06.jpg",
+     "label": "內文 06"
+    },
+    {
+     "src": "Yamaha/SLG200S/SLG200S_i07.jpg",
+     "label": "內文 07"
+    },
+    {
+     "src": "Yamaha/SLG200S/SLG200S_i08.jpg",
+     "label": "內文 08"
+    },
+    {
+     "src": "Yamaha/SLG200S/SLG200S_i09.jpg",
+     "label": "內文 09"
+    },
+    {
+     "src": "Yamaha/SLG200S/SLG200S_i10.jpg",
+     "label": "內文 10"
+    },
+    {
+     "src": "Yamaha/SLG200S/SLG200S_i11.jpg",
+     "label": "內文 11"
+    },
+    {
+     "src": "Yamaha/SLG200S/SLG200S_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "Yamaha/SLG200S/SLG200S_i13.jpg",
+     "label": "內文 13"
+    },
+    {
+     "src": "Yamaha/SLG200S/SLG200S_i14.jpg",
+     "label": "內文 14"
+    }
+   ],
+   "listings": [
+    {
+     "pf": "PChome",
+     "id": "DEBJ3L-A900JYWYS",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900JYWYS",
+     "name": "YAMAHA SLG200S(琴袋調音器彈片金屬移調夾)",
+     "newName": "【Yamaha】SLG200S 附琴袋・調音器・移調夾・彈片 靜音吉他",
+     "stock": 0,
+     "first": "Yamaha/SLG200S/SLG200S_f_DEBJ3LA900JYWYS.jpg",
+     "extra": "Yamaha/SLG200S/SLG200S_x_DEBJ3LA900JYWYS.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "移調夾",
+       "彈片"
+      ],
+      "backName": "YAMAHA SLG200S(琴袋調音器彈片金屬移調夾)",
+      "frontName": "YAMAHA SLG200S(琴袋調音器彈片金屬移調夾)",
+      "order": [],
+      "suggestName": "【Yamaha】SLG200S 附琴袋・調音器・移調夾・彈片 靜音吉他",
+      "slogan": {
+       "now": "贈送新手超值好禮",
+       "suggest": "附琴袋＋調音器 開箱就能彈"
+      }
+     }
+    }
+   ],
+   "variants": [],
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
+  },
+  {
+   "key": "Yamaha|FG830",
+   "brand": "Yamaha",
+   "model": "FG830",
+   "style": "晨光咖啡館",
+   "file": "FG830",
+   "main": 6,
+   "images": [
+    {
+     "src": "Yamaha/FG830/FG830_m01.jpg",
+     "label": "主圖"
+    },
+    {
+     "src": "Yamaha/FG830/FG830_m02.jpg",
+     "label": "白底"
+    },
+    {
+     "src": "Yamaha/FG830/FG830_m03.jpg",
+     "label": "三大重點"
+    },
+    {
+     "src": "Yamaha/FG830/FG830_m04.jpg",
+     "label": "細節"
+    },
+    {
+     "src": "Yamaha/FG830/FG830_m05.jpg",
+     "label": "內容物"
+    },
+    {
+     "src": "Yamaha/FG830/FG830_m06.jpg",
+     "label": "規格"
+    },
+    {
+     "src": "Yamaha/FG830/FG830_i01.jpg",
+     "label": "內文 01"
+    },
+    {
+     "src": "Yamaha/FG830/FG830_i02.jpg",
+     "label": "內文 02"
+    },
+    {
+     "src": "Yamaha/FG830/FG830_i03.jpg",
+     "label": "內文 03"
+    },
+    {
+     "src": "Yamaha/FG830/FG830_i04.jpg",
+     "label": "內文 04"
+    },
+    {
+     "src": "Yamaha/FG830/FG830_i05.jpg",
+     "label": "內文 05"
+    },
+    {
+     "src": "Yamaha/FG830/FG830_i06.jpg",
+     "label": "內文 06"
+    },
+    {
+     "src": "Yamaha/FG830/FG830_i07.jpg",
+     "label": "內文 07"
+    },
+    {
+     "src": "Yamaha/FG830/FG830_i08.jpg",
+     "label": "內文 08"
+    },
+    {
+     "src": "Yamaha/FG830/FG830_i09.jpg",
+     "label": "內文 09"
+    },
+    {
+     "src": "Yamaha/FG830/FG830_i10.jpg",
+     "label": "內文 10"
+    },
+    {
+     "src": "Yamaha/FG830/FG830_i11.jpg",
+     "label": "內文 11"
+    },
+    {
+     "src": "Yamaha/FG830/FG830_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "Yamaha/FG830/FG830_i13.jpg",
+     "label": "內文 13"
+    },
+    {
+     "src": "Yamaha/FG830/FG830_i14.jpg",
+     "label": "內文 14"
+    }
+   ],
+   "listings": [
+    {
+     "pf": "PChome",
+     "id": "DEBJ3L-A900K3EZQ",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900K3EZQ",
+     "name": "YAMAHA FG830 附琴袋調音器移調夾",
+     "newName": "【Yamaha】FG830 41吋 附琴袋・調音器・移調夾 面單 雲杉 木吉他",
+     "stock": 0,
+     "first": "Yamaha/FG830/FG830_f_DEBJ3LA900K3EZQ.jpg",
+     "extra": "Yamaha/FG830/FG830_x_DEBJ3LA900K3EZQ.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "移調夾"
+      ],
+      "backName": "YAMAHA FG830 附琴袋調音器移調夾",
+      "frontName": "YAMAHA FG830 附琴袋調音器移調夾",
+      "order": [
+       "品名沒寫 41吋"
+      ],
+      "suggestName": "【Yamaha】FG830 41吋 附琴袋・調音器・移調夾 面單 雲杉 木吉他",
+      "slogan": {
+       "now": "從初學一路彈到街頭表演，外觀與音質都拿得出手的實力派",
+       "suggest": "附琴袋＋調音器 開箱就能彈"
       }
      }
     }
