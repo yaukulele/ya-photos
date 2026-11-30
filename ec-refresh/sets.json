@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 14:54",
+ "updated": "2026-11-30 14:56",
  "sets": [
   {
    "key": "aNueNue|MC10",
@@ -478,6 +478,118 @@
      "name": "【aNueNue】MY10 原創面單民謠吉他 36吋 旅行木吉他 原聲款(原廠保固公司貨 附超值好禮)",
      "newName": "【aNueNue】MY10 原創面單民謠吉他 36吋 旅行木吉他 原聲款(原廠保固公司貨 附超值好禮)",
      "stock": 38
+    }
+   ]
+  },
+  {
+   "key": "aNueNue|SS2",
+   "brand": "aNueNue",
+   "model": "SS2",
+   "style": "馬卡龍色塊",
+   "file": "SS2",
+   "main": 6,
+   "images": [
+    {
+     "src": "aNueNue/SS2/SS2_m01.jpg",
+     "label": "主圖"
+    },
+    {
+     "src": "aNueNue/SS2/SS2_m02.jpg",
+     "label": "白底"
+    },
+    {
+     "src": "aNueNue/SS2/SS2_m03.jpg",
+     "label": "三大重點"
+    },
+    {
+     "src": "aNueNue/SS2/SS2_m04.jpg",
+     "label": "細節"
+    },
+    {
+     "src": "aNueNue/SS2/SS2_m05.jpg",
+     "label": "內容物"
+    },
+    {
+     "src": "aNueNue/SS2/SS2_m06.jpg",
+     "label": "規格"
+    },
+    {
+     "src": "aNueNue/SS2/SS2_i01.jpg",
+     "label": "內文 01"
+    },
+    {
+     "src": "aNueNue/SS2/SS2_i02.jpg",
+     "label": "內文 02"
+    },
+    {
+     "src": "aNueNue/SS2/SS2_i03.jpg",
+     "label": "內文 03"
+    },
+    {
+     "src": "aNueNue/SS2/SS2_i04.jpg",
+     "label": "內文 04"
+    },
+    {
+     "src": "aNueNue/SS2/SS2_i05.jpg",
+     "label": "內文 05"
+    },
+    {
+     "src": "aNueNue/SS2/SS2_i06.jpg",
+     "label": "內文 06"
+    },
+    {
+     "src": "aNueNue/SS2/SS2_i07.jpg",
+     "label": "內文 07"
+    },
+    {
+     "src": "aNueNue/SS2/SS2_i08.jpg",
+     "label": "內文 08"
+    },
+    {
+     "src": "aNueNue/SS2/SS2_i09.jpg",
+     "label": "內文 09"
+    },
+    {
+     "src": "aNueNue/SS2/SS2_i10.jpg",
+     "label": "內文 10"
+    },
+    {
+     "src": "aNueNue/SS2/SS2_i11.jpg",
+     "label": "內文 11"
+    }
+   ],
+   "listings": [
+    {
+     "pf": "PChome",
+     "id": "DMAFG7-A900HKNU7",
+     "url": "https://24h.pchome.com.tw/prod/DMAFG7-A900HKNU7",
+     "name": "aNueNue SS2 Rainbow入門系列 23吋 烏克麗麗 原聲款",
+     "newName": "aNueNue SS2 Rainbow入門系列 23吋 烏克麗麗 原聲款",
+     "stock": 9
+    },
+    {
+     "pf": "PChome",
+     "id": "DMAFG7-A900HKNU8",
+     "url": "https://24h.pchome.com.tw/prod/DMAFG7-A900HKNU8",
+     "name": "aNueNue SS2E Rainbow入門系列 23吋 烏克麗麗 電聲款",
+     "newName": "aNueNue SS2E Rainbow入門系列 23吋 烏克麗麗 電聲款",
+     "stock": 9
+    },
+    {
+     "pf": "MOMO",
+     "id": "11543685",
+     "url": "https://www.momoshop.com.tw/product/11543685",
+     "name": "【aNueNue】SS2E 面單系列 23吋烏克麗麗 電聲款(原廠保固公司貨 五大配件加贈調音器)",
+     "newName": "【aNueNue】SS2E 面單系列 23吋烏克麗麗 電聲款(原廠保固公司貨 附五大配件＋調音器)",
+     "stock": 19
+    },
+    {
+     "pf": "MOMO",
+     "id": "11402208",
+     "url": "https://www.momoshop.com.tw/product/11402208",
+     "name": "【aNueNue】SS2 面單系列 23吋烏克麗麗(原廠保固公司貨 五大配件加贈調音器)",
+     "newName": "【aNueNue】SS2 面單系列 23吋烏克麗麗(原廠保固公司貨 附五大配件＋調音器)",
+     "stock": 13
     }
    ]
   },
