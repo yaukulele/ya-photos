@@ -12,7 +12,7 @@ h1{font-size:22px;margin:4px 0}.lead{color:var(--mute);font-size:13px;margin:0 0
 .bar input[type=search]{flex:1;min-width:140px}
 .stat{font-size:13px;color:var(--mute);align-self:center}
 .row{display:flex;gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin-bottom:6px}
-.row.off{border-color:var(--bad);background:#fff6f4}.row.ref{border-color:var(--acc);background:#f2f7fc}.row.off.ref{background:linear-gradient(90deg,#fff6f4,#f2f7fc)}
+.row.off{border-color:var(--bad);background:#fff6f4}.row.ref{border-color:var(--acc);background:#f2f7fc}.row.off.ref{background:linear-gradient(90deg,#fff6f4,#f2f7fc)}.row.keep{border-color:var(--ok);background:#f1f8f3}
 .row img{width:72px;height:72px;object-fit:cover;border-radius:6px;border:1px solid var(--line);background:#eee;flex:none;cursor:zoom-in}
 .info{flex:1}.nm{font-size:13px;word-break:break-all}.sm{font-size:12px;color:var(--mute)}
 .pf{font-size:11px;padding:1px 6px;border-radius:4px;color:#fff}.pf.PChome{background:#c8102e}.pf.MOMO{background:#e4007f}
@@ -23,12 +23,12 @@ h1{font-size:22px;margin:4px 0}.lead{color:var(--mute);font-size:13px;margin:0 0
 @media(max-width:600px){.row{flex-wrap:wrap}.ck{flex-direction:row;flex-wrap:wrap}.ck input[type=text]{width:100%}}
 </style></head><body><div class="wrap">
 <h1>全品項賣場　下架／換新圖 勾選</h1>
-<p class="lead">PChome＋MOMO 目前上架中的全部賣場（同一賣場多規格算一個）。勾「要下架」或「要換新圖」，可寫備註，勾選即時存雲端，大家看到同一份。資料日期：<span id="upd"></span>。<a href="index.html">→ 換新圖檢查與交接頁</a></p>
+<p class="lead">PChome＋MOMO 目前上架中的全部賣場（同一賣場多規格算一個）。勾「要下架」「要換新圖」或「不用動」（不用動跟另外兩個互斥），可寫備註，勾選即時存雲端，大家看到同一份。資料日期：<span id="upd"></span>。<a href="index.html">→ 換新圖檢查與交接頁</a></p>
 <div class="bar">
  <select id="fb"><option value="">全部品牌</option></select>
  <select id="fp"><option value="">兩平台</option><option>PChome</option><option>MOMO</option></select>
  <select id="fs"><option value="">含庫存 0</option><option value="1">只看有庫存</option><option value="0">只看庫存 0</option></select>
- <select id="fc"><option value="">全部</option><option value="off">已勾要下架</option><option value="ref">已勾要換新圖</option><option value="none">還沒勾</option></select>
+ <select id="fc"><option value="">全部</option><option value="off">已勾要下架</option><option value="ref">已勾要換新圖</option><option value="keep">已勾不用動</option><option value="none">還沒勾</option></select>
  <input type="search" id="q" placeholder="搜品名／編號">
  <button id="exp">匯出已勾清單</button><span class="stat" id="stat"></span>
  <textarea class="out" id="out" readonly></textarea>
@@ -51,34 +51,37 @@ async function token(){
 const fkey=k=>encodeURIComponent(k.replace(/[.#$\[\]\/]/g,'_'));
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 async function save(k,patch){const r=ST[k]={...(ST[k]||{}),...patch,at:new Date().toLocaleString('zh-TW',{hour12:false})};
-  await fetch(`${DB}/${ROOT}/${fkey(k)}.json?auth=${await token()}`,{method:'PATCH',body:JSON.stringify({off:!!r.off,ref:!!r.ref,note:r.note||'',at:r.at})});}
+  await fetch(`${DB}/${ROOT}/${fkey(k)}.json?auth=${await token()}`,{method:'PATCH',body:JSON.stringify({off:!!r.off,ref:!!r.ref,keep:!!r.keep,note:r.note||'',at:r.at})});}
+function counts(){const v=Object.values(ST);return `已勾下架 ${v.filter(r=>r.off).length}、換新圖 ${v.filter(r=>r.ref).length}、不用動 ${v.filter(r=>r.keep).length}`}
 function filtered(){
   const b=$('fb').value,p=$('fp').value,s=$('fs').value,c=$('fc').value,q=$('q').value.trim().toLowerCase();
   return ITEMS.filter(x=>{const r=ST[x.k]||{};
     if(b&&x.brand!==b)return false; if(p&&x.pf!==p)return false;
     if(s==='1'&&!(x.stock>0))return false; if(s==='0'&&x.stock>0)return false;
-    if(c==='off'&&!r.off)return false; if(c==='ref'&&!r.ref)return false; if(c==='none'&&(r.off||r.ref))return false;
+    if(c==='off'&&!r.off)return false; if(c==='ref'&&!r.ref)return false; if(c==='keep'&&!r.keep)return false; if(c==='none'&&(r.off||r.ref||r.keep))return false;
     if(q&&!(x.name+' '+x.id+' '+(x.back||'')).toLowerCase().includes(q))return false; return true;});
 }
 function $(i){return document.getElementById(i)}
 function render(){
-  const L=filtered();const nOff=Object.values(ST).filter(r=>r.off).length,nRef=Object.values(ST).filter(r=>r.ref).length;
-  $('stat').textContent=`${L.length} 個｜已勾下架 ${nOff}、換新圖 ${nRef}`;
+  const L=filtered();
+  $('stat').textContent=`${L.length} 個｜${counts()}`;
   $('list').innerHTML=L.slice(0,LIMIT).map(x=>{const r=ST[x.k]||{};
-    return `<div class="row ${r.off?'off':''} ${r.ref?'ref':''}" data-k="${esc(x.k)}">${x.pic?`<img loading="lazy" referrerpolicy="no-referrer" src="${esc(x.pic)}" alt="">`:'<div style="width:72px;height:72px;background:#eee;border-radius:6px;flex:none"></div>'}
+    return `<div class="row ${r.off?'off':''} ${r.ref?'ref':''} ${r.keep?'keep':''}" data-k="${esc(x.k)}">${x.pic?`<img loading="lazy" referrerpolicy="no-referrer" src="${esc(x.pic)}" alt="">`:'<div style="width:72px;height:72px;background:#eee;border-radius:6px;flex:none"></div>'}
     <div class="info"><span class="pf ${x.pf}">${x.pf}</span> <a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.id)}</a> <b>${esc(x.brand)}</b>
     <div class="nm">${esc(x.name)}</div><div class="sm">$${(x.price||0).toLocaleString()}　庫存 ${x.stock}${r.at?'　最後勾選 '+esc(r.at):''}</div></div>
-    <div class="ck"><label><input type="checkbox" data-f="off" ${r.off?'checked':''}> 要下架</label><label><input type="checkbox" data-f="ref" ${r.ref?'checked':''}> 要換新圖</label>
+    <div class="ck"><label><input type="checkbox" data-f="off" ${r.off?'checked':''}> 要下架</label><label><input type="checkbox" data-f="ref" ${r.ref?'checked':''}> 要換新圖</label><label><input type="checkbox" data-f="keep" ${r.keep?'checked':''}> 不用動</label>
     <input type="text" data-f="note" placeholder="備註" value="${esc(r.note||'')}"></div></div>`}).join('');
   $('more').innerHTML=L.length>LIMIT?`<button id="mb" style="font:inherit;padding:8px 16px;border-radius:8px;border:1px solid var(--line);background:#fff">再顯示 200 個（共 ${L.length}）</button>`:'';
   if($('mb'))$('mb').onclick=()=>{LIMIT+=200;render()};
   document.querySelectorAll('.row').forEach(el=>{const k=el.dataset.k;
-    el.querySelectorAll('input[type=checkbox]').forEach(c=>c.onchange=async()=>{await save(k,{[c.dataset.f]:c.checked});el.classList.toggle(c.dataset.f,c.checked);
-      const nOff=Object.values(ST).filter(r=>r.off).length,nRef=Object.values(ST).filter(r=>r.ref).length;$('stat').textContent=`${filtered().length} 個｜已勾下架 ${nOff}、換新圖 ${nRef}`});
+    el.querySelectorAll('input[type=checkbox]').forEach(c=>c.onchange=async()=>{const f=c.dataset.f,p={[f]:c.checked};
+      if(c.checked&&f==='keep'){p.off=false;p.ref=false}else if(c.checked){p.keep=false}
+      for(const[ff,vv] of Object.entries(p)){el.classList.toggle(ff,vv);const cb=el.querySelector(`input[data-f="${ff}"]`);if(cb)cb.checked=vv}
+      await save(k,p);$('stat').textContent=`${filtered().length} 個｜${counts()}`});
     const t=el.querySelector('input[type=text]');let tm;t.oninput=()=>{clearTimeout(tm);tm=setTimeout(()=>save(k,{note:t.value}),600)};});
 }
 ['fb','fp','fs','fc'].forEach(i=>$(i).onchange=()=>{LIMIT=200;render()});$('q').oninput=()=>{LIMIT=200;render()};
-$('exp').onclick=()=>{const L=ITEMS.filter(x=>(ST[x.k]||{}).off||(ST[x.k]||{}).ref).map(x=>{const r=ST[x.k];return `${x.pf}\t${x.id}\t${r.off?'下架':''}${r.off&&r.ref?'+':''}${r.ref?'換新圖':''}\t${x.name}\t${r.note||''}`});
+$('exp').onclick=()=>{const L=ITEMS.filter(x=>{const r=ST[x.k]||{};return r.off||r.ref||r.keep}).map(x=>{const r=ST[x.k];return `${x.pf}\t${x.id}\t${[r.off&&'下架',r.ref&&'換新圖',r.keep&&'不用動'].filter(Boolean).join('+')}\t${x.name}\t${r.note||''}`});
   const o=$('out');o.style.display='block';o.value=L.join('\n')||'還沒有勾任何賣場';o.select();try{navigator.clipboard.writeText(o.value)}catch(e){}};
 document.addEventListener('click',e=>{if(e.target.matches('.row img')){const z=$('zoom');z.querySelector('img').src=e.target.src;z.classList.add('on')}else if(e.target.closest('#zoom'))$('zoom').classList.remove('on')});
 (async()=>{
