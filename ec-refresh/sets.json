@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 15:01",
+ "updated": "2026-11-30 15:02",
  "sets": [
   {
    "key": "aNueNue|MC10",
@@ -1501,6 +1501,118 @@
      "url": "https://www.momoshop.com.tw/product/11455976",
      "name": "【aNueNue】L100 原創全單系列 41吋 木吉他(原廠保固公司貨 五大配件加贈調音器)",
      "newName": "【aNueNue】L100 原創全單系列 41吋 木吉他(原廠保固公司貨 附五大配件＋調音器)",
+     "stock": 10
+    }
+   ]
+  },
+  {
+   "key": "aNueNue|L200",
+   "brand": "aNueNue",
+   "model": "L200",
+   "style": "北歐文青居家",
+   "file": "L200",
+   "main": 6,
+   "images": [
+    {
+     "src": "aNueNue/L200/L200_m01.jpg",
+     "label": "主圖"
+    },
+    {
+     "src": "aNueNue/L200/L200_m02.jpg",
+     "label": "白底"
+    },
+    {
+     "src": "aNueNue/L200/L200_m03.jpg",
+     "label": "三大重點"
+    },
+    {
+     "src": "aNueNue/L200/L200_m04.jpg",
+     "label": "細節"
+    },
+    {
+     "src": "aNueNue/L200/L200_m05.jpg",
+     "label": "內容物"
+    },
+    {
+     "src": "aNueNue/L200/L200_m06.jpg",
+     "label": "規格"
+    },
+    {
+     "src": "aNueNue/L200/L200_i01.jpg",
+     "label": "內文 01"
+    },
+    {
+     "src": "aNueNue/L200/L200_i02.jpg",
+     "label": "內文 02"
+    },
+    {
+     "src": "aNueNue/L200/L200_i03.jpg",
+     "label": "內文 03"
+    },
+    {
+     "src": "aNueNue/L200/L200_i04.jpg",
+     "label": "內文 04"
+    },
+    {
+     "src": "aNueNue/L200/L200_i05.jpg",
+     "label": "內文 05"
+    },
+    {
+     "src": "aNueNue/L200/L200_i06.jpg",
+     "label": "內文 06"
+    },
+    {
+     "src": "aNueNue/L200/L200_i07.jpg",
+     "label": "內文 07"
+    },
+    {
+     "src": "aNueNue/L200/L200_i08.jpg",
+     "label": "內文 08"
+    },
+    {
+     "src": "aNueNue/L200/L200_i09.jpg",
+     "label": "內文 09"
+    },
+    {
+     "src": "aNueNue/L200/L200_i10.jpg",
+     "label": "內文 10"
+    },
+    {
+     "src": "aNueNue/L200/L200_i11.jpg",
+     "label": "內文 11"
+    }
+   ],
+   "listings": [
+    {
+     "pf": "PChome",
+     "id": "DMAFH3-A900HM5R4",
+     "url": "https://24h.pchome.com.tw/prod/DMAFH3-A900HM5R4",
+     "name": "aNueNue L200 原創全單系列 41吋 彩虹人木吉他 原聲款",
+     "newName": "aNueNue L200 原創全單系列 41吋 彩虹人木吉他 原聲款",
+     "stock": 10
+    },
+    {
+     "pf": "PChome",
+     "id": "DMAFH3-A900HM5R5",
+     "url": "https://24h.pchome.com.tw/prod/DMAFH3-A900HM5R5",
+     "name": "aNueNue L200E 原創全單系列 41吋 彩虹人木吉他 電聲款",
+     "newName": "aNueNue L200E 原創全單系列 41吋 彩虹人木吉他 電聲款",
+     "stock": 9
+    },
+    {
+     "pf": "MOMO",
+     "id": "11455978",
+     "url": "https://www.momoshop.com.tw/product/11455978",
+     "name": "【aNueNue】L200E 原創全單系列 41吋 木吉他 電聲款(原廠保固公司貨 五大配件加贈調音器)",
+     "newName": "【aNueNue】L200E 原創全單系列 41吋 木吉他 電聲款(原廠保固公司貨 附五大配件＋調音器)",
+     "stock": 9
+    },
+    {
+     "pf": "MOMO",
+     "id": "11455977",
+     "url": "https://www.momoshop.com.tw/product/11455977",
+     "name": "【aNueNue】L200 原創全單系列 41吋 木吉他(原廠保固公司貨 五大配件加贈調音器)",
+     "newName": "【aNueNue】L200 原創全單系列 41吋 木吉他(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 10
     }
    ]
