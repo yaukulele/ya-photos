@@ -1,118 +1,6 @@
 {
- "updated": "2026-11-30 14:52",
+ "updated": "2026-11-30 14:54",
  "sets": [
-  {
-   "key": "aNueNue|K1",
-   "brand": "aNueNue",
-   "model": "K1",
-   "style": "夏威夷海島",
-   "file": "K1",
-   "main": 6,
-   "images": [
-    {
-     "src": "aNueNue/K1/K1_m01.jpg",
-     "label": "主圖"
-    },
-    {
-     "src": "aNueNue/K1/K1_m02.jpg",
-     "label": "白底"
-    },
-    {
-     "src": "aNueNue/K1/K1_m03.jpg",
-     "label": "三大重點"
-    },
-    {
-     "src": "aNueNue/K1/K1_m04.jpg",
-     "label": "細節"
-    },
-    {
-     "src": "aNueNue/K1/K1_m05.jpg",
-     "label": "內容物"
-    },
-    {
-     "src": "aNueNue/K1/K1_m06.jpg",
-     "label": "規格"
-    },
-    {
-     "src": "aNueNue/K1/K1_i01.jpg",
-     "label": "內文 01"
-    },
-    {
-     "src": "aNueNue/K1/K1_i02.jpg",
-     "label": "內文 02"
-    },
-    {
-     "src": "aNueNue/K1/K1_i03.jpg",
-     "label": "內文 03"
-    },
-    {
-     "src": "aNueNue/K1/K1_i04.jpg",
-     "label": "內文 04"
-    },
-    {
-     "src": "aNueNue/K1/K1_i05.jpg",
-     "label": "內文 05"
-    },
-    {
-     "src": "aNueNue/K1/K1_i06.jpg",
-     "label": "內文 06"
-    },
-    {
-     "src": "aNueNue/K1/K1_i07.jpg",
-     "label": "內文 07"
-    },
-    {
-     "src": "aNueNue/K1/K1_i08.jpg",
-     "label": "內文 08"
-    },
-    {
-     "src": "aNueNue/K1/K1_i09.jpg",
-     "label": "內文 09"
-    },
-    {
-     "src": "aNueNue/K1/K1_i10.jpg",
-     "label": "內文 10"
-    },
-    {
-     "src": "aNueNue/K1/K1_i11.jpg",
-     "label": "內文 11"
-    }
-   ],
-   "listings": [
-    {
-     "pf": "PChome",
-     "id": "DMAFG7-A900HLEJV",
-     "url": "https://24h.pchome.com.tw/prod/DMAFG7-A900HLEJV",
-     "name": "aNueNue K1 Rainbow入門系列 21吋 烏克麗麗 原聲款",
-     "newName": "aNueNue K1 Rainbow入門系列 21吋 烏克麗麗 原聲款",
-     "stock": 1
-    },
-    {
-     "pf": "PChome",
-     "id": "DMAFG7-A900HLEJX",
-     "url": "https://24h.pchome.com.tw/prod/DMAFG7-A900HLEJX",
-     "name": "aNueNue K1E Rainbow入門系列 21吋 烏克麗麗 電聲款",
-     "newName": "aNueNue K1E Rainbow入門系列 21吋 烏克麗麗 電聲款",
-     "stock": 10
-    },
-    {
-     "pf": "MOMO",
-     "id": "13935518",
-     "url": "https://www.momoshop.com.tw/product/13935518",
-     "name": "【aNueNue】K1 合板系列 21吋烏克麗麗(原廠保固公司貨 贈送五大配件)",
-     "newName": "【aNueNue】K1 合板系列 21吋烏克麗麗(原廠保固公司貨 附五大配件)",
-     "stock": 2
-    },
-    {
-     "pf": "MOMO",
-     "id": "11543687",
-     "url": "https://www.momoshop.com.tw/product/11543687",
-     "name": "【aNueNue】K1E 合板系列 21吋烏克麗麗 電聲款(原廠保固公司貨 贈送五大配件)",
-     "newName": "【aNueNue】K1E 合板系列 21吋烏克麗麗 電聲款(原廠保固公司貨 附五大配件)",
-     "stock": 5
-    }
-   ]
-  },
   {
    "key": "aNueNue|MC10",
    "brand": "aNueNue",
@@ -594,114 +482,138 @@
    ]
   },
   {
-   "key": "aNueNue|S3",
+   "key": "aNueNue|M88",
    "brand": "aNueNue",
-   "model": "S3",
-   "style": "夏威夷海島",
-   "file": "S3",
+   "model": "M88",
+   "style": "北歐文青居家",
+   "file": "M88",
    "main": 6,
    "images": [
     {
-     "src": "aNueNue/S3/S3_m01.jpg",
+     "src": "aNueNue/M88/M88_m01.jpg",
      "label": "主圖"
     },
     {
-     "src": "aNueNue/S3/S3_m02.jpg",
+     "src": "aNueNue/M88/M88_m02.jpg",
      "label": "白底"
     },
     {
-     "src": "aNueNue/S3/S3_m03.jpg",
+     "src": "aNueNue/M88/M88_m03.jpg",
      "label": "三大重點"
     },
     {
-     "src": "aNueNue/S3/S3_m04.jpg",
+     "src": "aNueNue/M88/M88_m04.jpg",
      "label": "細節"
     },
     {
-     "src": "aNueNue/S3/S3_m05.jpg",
+     "src": "aNueNue/M88/M88_m05.jpg",
      "label": "內容物"
     },
     {
-     "src": "aNueNue/S3/S3_m06.jpg",
+     "src": "aNueNue/M88/M88_m06.jpg",
      "label": "規格"
     },
     {
-     "src": "aNueNue/S3/S3_i01.jpg",
+     "src": "aNueNue/M88/M88_i01.jpg",
      "label": "內文 01"
     },
     {
-     "src": "aNueNue/S3/S3_i02.jpg",
+     "src": "aNueNue/M88/M88_i02.jpg",
      "label": "內文 02"
     },
     {
-     "src": "aNueNue/S3/S3_i03.jpg",
+     "src": "aNueNue/M88/M88_i03.jpg",
      "label": "內文 03"
     },
     {
-     "src": "aNueNue/S3/S3_i04.jpg",
+     "src": "aNueNue/M88/M88_i04.jpg",
      "label": "內文 04"
     },
     {
-     "src": "aNueNue/S3/S3_i05.jpg",
+     "src": "aNueNue/M88/M88_i05.jpg",
      "label": "內文 05"
     },
     {
-     "src": "aNueNue/S3/S3_i06.jpg",
+     "src": "aNueNue/M88/M88_i06.jpg",
      "label": "內文 06"
     },
     {
-     "src": "aNueNue/S3/S3_i07.jpg",
+     "src": "aNueNue/M88/M88_i07.jpg",
      "label": "內文 07"
     },
     {
-     "src": "aNueNue/S3/S3_i08.jpg",
+     "src": "aNueNue/M88/M88_i08.jpg",
      "label": "內文 08"
     },
     {
-     "src": "aNueNue/S3/S3_i09.jpg",
+     "src": "aNueNue/M88/M88_i09.jpg",
      "label": "內文 09"
     },
     {
-     "src": "aNueNue/S3/S3_i10.jpg",
+     "src": "aNueNue/M88/M88_i10.jpg",
      "label": "內文 10"
     },
     {
-     "src": "aNueNue/S3/S3_i11.jpg",
+     "src": "aNueNue/M88/M88_i11.jpg",
      "label": "內文 11"
     }
    ],
    "listings": [
     {
      "pf": "PChome",
-     "id": "DMAFG7-A900HKU6K",
-     "url": "https://24h.pchome.com.tw/prod/DMAFG7-A900HKU6K",
-     "name": "aNueNue S3 夏威夷夢系列 21吋 面單烏克麗麗 原聲款",
-     "newName": "aNueNue S3 夏威夷夢系列 21吋 面單烏克麗麗 原聲款",
-     "stock": 9
+     "id": "DMAFH3-A900HLNQ9",
+     "url": "https://24h.pchome.com.tw/prod/DMAFH3-A900HLNQ9",
+     "name": "aNueNue M88 ITE 吉他旅行系列 36吋 旅行木吉他 電聲款",
+     "newName": "aNueNue M88 ITE 吉他旅行系列 36吋 旅行木吉他 電聲款",
+     "stock": 10
     },
     {
      "pf": "PChome",
-     "id": "DMAFG7-A900HKU8A",
-     "url": "https://24h.pchome.com.tw/prod/DMAFG7-A900HKU8A",
-     "name": "aNueNue S3E 夏威夷夢系列 21吋 面單烏克麗麗 電聲款",
-     "newName": "aNueNue S3E 夏威夷夢系列 21吋 面單烏克麗麗 電聲款",
+     "id": "DMAFH3-A900HLNQE",
+     "url": "https://24h.pchome.com.tw/prod/DMAFH3-A900HLNQE",
+     "name": "aNueNue M88 IT 吉他旅行系列 36吋 旅行木吉他 原聲款",
+     "newName": "aNueNue M88 IT 吉他旅行系列 36吋 旅行木吉他 原聲款",
+     "stock": 10
+    },
+    {
+     "pf": "PChome",
+     "id": "DMAFH3-A900HIUVN",
+     "url": "https://24h.pchome.com.tw/prod/DMAFH3-A900HIUVN",
+     "name": "aNueNue M88 吉他旅行系列 36吋 旅行木吉他 原聲款",
+     "newName": "aNueNue M88 吉他旅行系列 36吋 旅行木吉他 原聲款",
+     "stock": 10
+    },
+    {
+     "pf": "PChome",
+     "id": "DMAFH3-A900HIUVV",
+     "url": "https://24h.pchome.com.tw/prod/DMAFH3-A900HIUVV",
+     "name": "aNueNue M88E 吉他旅行系列 36吋 旅行木吉他 電聲款",
+     "newName": "aNueNue M88E 吉他旅行系列 36吋 旅行木吉他 電聲款",
      "stock": 10
     },
     {
      "pf": "MOMO",
-     "id": "11543690",
-     "url": "https://www.momoshop.com.tw/product/11543690",
-     "name": "【aNueNue】S3E 面單系列 21吋烏克麗麗 電聲款(原廠保固公司貨 五大配件加贈調音器)",
-     "newName": "【aNueNue】S3E 面單系列 21吋烏克麗麗 電聲款(原廠保固公司貨 附五大配件＋調音器)",
-     "stock": 32
+     "id": "11445919",
+     "url": "https://www.momoshop.com.tw/product/11445919",
+     "name": "【aNueNue】M88E ITE 吉他旅行系列 36吋 旅行木吉他 電聲款(原廠保固公司貨 五大配件加贈調音器)",
+     "newName": "【aNueNue】M88E ITE 吉他旅行系列 36吋 旅行木吉他 電聲款(原廠保固公司貨 附五大配件＋調音器)",
+     "stock": 10
     },
     {
      "pf": "MOMO",
-     "id": "11402215",
-     "url": "https://www.momoshop.com.tw/product/11402215",
-     "name": "【aNueNue】S3 面單系列 21吋烏克麗麗(原廠保固公司貨 五大配件加贈調音器)",
-     "newName": "【aNueNue】S3 面單系列 21吋烏克麗麗(原廠保固公司貨 附五大配件＋調音器)",
-     "stock": 27
+     "id": "11445918",
+     "url": "https://www.momoshop.com.tw/product/11445918",
+     "name": "【aNueNue】M88E 吉他旅行系列 36吋 旅行木吉他 電聲款(原廠保固公司貨 五大配件加贈調音器)",
+     "newName": "【aNueNue】M88E 吉他旅行系列 36吋 旅行木吉他 電聲款(原廠保固公司貨 附五大配件＋調音器)",
+     "stock": 10
+    },
+    {
+     "pf": "MOMO",
+     "id": "11381001",
+     "url": "https://www.momoshop.com.tw/product/11381001",
+     "name": "【aNueNue】M88 吉他旅行系列 36吋 旅行木吉他(原廠保固公司貨 五大配件加贈調音器)",
+     "newName": "【aNueNue】M88 吉他旅行系列 36吋 旅行木吉他(原廠保固公司貨 附五大配件＋調音器)",
+     "stock": 10
     }
    ]
   },
@@ -814,6 +726,230 @@
      "name": "【aNueNue】T4 面單系列 26吋烏克麗麗(原廠保固公司貨 五大配件加贈調音器)",
      "newName": "【aNueNue】T4 面單系列 26吋烏克麗麗(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 28
+    }
+   ]
+  },
+  {
+   "key": "aNueNue|S3",
+   "brand": "aNueNue",
+   "model": "S3",
+   "style": "夏威夷海島",
+   "file": "S3",
+   "main": 6,
+   "images": [
+    {
+     "src": "aNueNue/S3/S3_m01.jpg",
+     "label": "主圖"
+    },
+    {
+     "src": "aNueNue/S3/S3_m02.jpg",
+     "label": "白底"
+    },
+    {
+     "src": "aNueNue/S3/S3_m03.jpg",
+     "label": "三大重點"
+    },
+    {
+     "src": "aNueNue/S3/S3_m04.jpg",
+     "label": "細節"
+    },
+    {
+     "src": "aNueNue/S3/S3_m05.jpg",
+     "label": "內容物"
+    },
+    {
+     "src": "aNueNue/S3/S3_m06.jpg",
+     "label": "規格"
+    },
+    {
+     "src": "aNueNue/S3/S3_i01.jpg",
+     "label": "內文 01"
+    },
+    {
+     "src": "aNueNue/S3/S3_i02.jpg",
+     "label": "內文 02"
+    },
+    {
+     "src": "aNueNue/S3/S3_i03.jpg",
+     "label": "內文 03"
+    },
+    {
+     "src": "aNueNue/S3/S3_i04.jpg",
+     "label": "內文 04"
+    },
+    {
+     "src": "aNueNue/S3/S3_i05.jpg",
+     "label": "內文 05"
+    },
+    {
+     "src": "aNueNue/S3/S3_i06.jpg",
+     "label": "內文 06"
+    },
+    {
+     "src": "aNueNue/S3/S3_i07.jpg",
+     "label": "內文 07"
+    },
+    {
+     "src": "aNueNue/S3/S3_i08.jpg",
+     "label": "內文 08"
+    },
+    {
+     "src": "aNueNue/S3/S3_i09.jpg",
+     "label": "內文 09"
+    },
+    {
+     "src": "aNueNue/S3/S3_i10.jpg",
+     "label": "內文 10"
+    },
+    {
+     "src": "aNueNue/S3/S3_i11.jpg",
+     "label": "內文 11"
+    }
+   ],
+   "listings": [
+    {
+     "pf": "PChome",
+     "id": "DMAFG7-A900HKU6K",
+     "url": "https://24h.pchome.com.tw/prod/DMAFG7-A900HKU6K",
+     "name": "aNueNue S3 夏威夷夢系列 21吋 面單烏克麗麗 原聲款",
+     "newName": "aNueNue S3 夏威夷夢系列 21吋 面單烏克麗麗 原聲款",
+     "stock": 9
+    },
+    {
+     "pf": "PChome",
+     "id": "DMAFG7-A900HKU8A",
+     "url": "https://24h.pchome.com.tw/prod/DMAFG7-A900HKU8A",
+     "name": "aNueNue S3E 夏威夷夢系列 21吋 面單烏克麗麗 電聲款",
+     "newName": "aNueNue S3E 夏威夷夢系列 21吋 面單烏克麗麗 電聲款",
+     "stock": 10
+    },
+    {
+     "pf": "MOMO",
+     "id": "11543690",
+     "url": "https://www.momoshop.com.tw/product/11543690",
+     "name": "【aNueNue】S3E 面單系列 21吋烏克麗麗 電聲款(原廠保固公司貨 五大配件加贈調音器)",
+     "newName": "【aNueNue】S3E 面單系列 21吋烏克麗麗 電聲款(原廠保固公司貨 附五大配件＋調音器)",
+     "stock": 32
+    },
+    {
+     "pf": "MOMO",
+     "id": "11402215",
+     "url": "https://www.momoshop.com.tw/product/11402215",
+     "name": "【aNueNue】S3 面單系列 21吋烏克麗麗(原廠保固公司貨 五大配件加贈調音器)",
+     "newName": "【aNueNue】S3 面單系列 21吋烏克麗麗(原廠保固公司貨 附五大配件＋調音器)",
+     "stock": 27
+    }
+   ]
+  },
+  {
+   "key": "aNueNue|K1",
+   "brand": "aNueNue",
+   "model": "K1",
+   "style": "夏威夷海島",
+   "file": "K1",
+   "main": 6,
+   "images": [
+    {
+     "src": "aNueNue/K1/K1_m01.jpg",
+     "label": "主圖"
+    },
+    {
+     "src": "aNueNue/K1/K1_m02.jpg",
+     "label": "白底"
+    },
+    {
+     "src": "aNueNue/K1/K1_m03.jpg",
+     "label": "三大重點"
+    },
+    {
+     "src": "aNueNue/K1/K1_m04.jpg",
+     "label": "細節"
+    },
+    {
+     "src": "aNueNue/K1/K1_m05.jpg",
+     "label": "內容物"
+    },
+    {
+     "src": "aNueNue/K1/K1_m06.jpg",
+     "label": "規格"
+    },
+    {
+     "src": "aNueNue/K1/K1_i01.jpg",
+     "label": "內文 01"
+    },
+    {
+     "src": "aNueNue/K1/K1_i02.jpg",
+     "label": "內文 02"
+    },
+    {
+     "src": "aNueNue/K1/K1_i03.jpg",
+     "label": "內文 03"
+    },
+    {
+     "src": "aNueNue/K1/K1_i04.jpg",
+     "label": "內文 04"
+    },
+    {
+     "src": "aNueNue/K1/K1_i05.jpg",
+     "label": "內文 05"
+    },
+    {
+     "src": "aNueNue/K1/K1_i06.jpg",
+     "label": "內文 06"
+    },
+    {
+     "src": "aNueNue/K1/K1_i07.jpg",
+     "label": "內文 07"
+    },
+    {
+     "src": "aNueNue/K1/K1_i08.jpg",
+     "label": "內文 08"
+    },
+    {
+     "src": "aNueNue/K1/K1_i09.jpg",
+     "label": "內文 09"
+    },
+    {
+     "src": "aNueNue/K1/K1_i10.jpg",
+     "label": "內文 10"
+    },
+    {
+     "src": "aNueNue/K1/K1_i11.jpg",
+     "label": "內文 11"
+    }
+   ],
+   "listings": [
+    {
+     "pf": "PChome",
+     "id": "DMAFG7-A900HLEJV",
+     "url": "https://24h.pchome.com.tw/prod/DMAFG7-A900HLEJV",
+     "name": "aNueNue K1 Rainbow入門系列 21吋 烏克麗麗 原聲款",
+     "newName": "aNueNue K1 Rainbow入門系列 21吋 烏克麗麗 原聲款",
+     "stock": 1
+    },
+    {
+     "pf": "PChome",
+     "id": "DMAFG7-A900HLEJX",
+     "url": "https://24h.pchome.com.tw/prod/DMAFG7-A900HLEJX",
+     "name": "aNueNue K1E Rainbow入門系列 21吋 烏克麗麗 電聲款",
+     "newName": "aNueNue K1E Rainbow入門系列 21吋 烏克麗麗 電聲款",
+     "stock": 10
+    },
+    {
+     "pf": "MOMO",
+     "id": "13935518",
+     "url": "https://www.momoshop.com.tw/product/13935518",
+     "name": "【aNueNue】K1 合板系列 21吋烏克麗麗(原廠保固公司貨 贈送五大配件)",
+     "newName": "【aNueNue】K1 合板系列 21吋烏克麗麗(原廠保固公司貨 附五大配件)",
+     "stock": 2
+    },
+    {
+     "pf": "MOMO",
+     "id": "11543687",
+     "url": "https://www.momoshop.com.tw/product/11543687",
+     "name": "【aNueNue】K1E 合板系列 21吋烏克麗麗 電聲款(原廠保固公司貨 贈送五大配件)",
+     "newName": "【aNueNue】K1E 合板系列 21吋烏克麗麗 電聲款(原廠保固公司貨 附五大配件)",
+     "stock": 5
     }
    ]
   }
