@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 14:59",
+ "updated": "2026-11-30 15:00",
  "sets": [
   {
    "key": "aNueNue|MC10",
@@ -1286,6 +1286,110 @@
      "name": "【aNueNue】L20 原創面單系列 41吋 木吉他(原廠保固公司貨 五大配件加贈調音器)",
      "newName": "【aNueNue】L20 原創面單系列 41吋 木吉他(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 11
+    }
+   ]
+  },
+  {
+   "key": "aNueNue|L30",
+   "brand": "aNueNue",
+   "model": "L30",
+   "style": "北歐文青居家",
+   "file": "L30",
+   "main": 6,
+   "images": [
+    {
+     "src": "aNueNue/L30/L30_m01.jpg",
+     "label": "主圖"
+    },
+    {
+     "src": "aNueNue/L30/L30_m02.jpg",
+     "label": "白底"
+    },
+    {
+     "src": "aNueNue/L30/L30_m03.jpg",
+     "label": "三大重點"
+    },
+    {
+     "src": "aNueNue/L30/L30_m04.jpg",
+     "label": "細節"
+    },
+    {
+     "src": "aNueNue/L30/L30_m05.jpg",
+     "label": "內容物"
+    },
+    {
+     "src": "aNueNue/L30/L30_m06.jpg",
+     "label": "規格"
+    },
+    {
+     "src": "aNueNue/L30/L30_i01.jpg",
+     "label": "內文 01"
+    },
+    {
+     "src": "aNueNue/L30/L30_i02.jpg",
+     "label": "內文 02"
+    },
+    {
+     "src": "aNueNue/L30/L30_i03.jpg",
+     "label": "內文 03"
+    },
+    {
+     "src": "aNueNue/L30/L30_i04.jpg",
+     "label": "內文 04"
+    },
+    {
+     "src": "aNueNue/L30/L30_i05.jpg",
+     "label": "內文 05"
+    },
+    {
+     "src": "aNueNue/L30/L30_i06.jpg",
+     "label": "內文 06"
+    },
+    {
+     "src": "aNueNue/L30/L30_i07.jpg",
+     "label": "內文 07"
+    },
+    {
+     "src": "aNueNue/L30/L30_i08.jpg",
+     "label": "內文 08"
+    },
+    {
+     "src": "aNueNue/L30/L30_i09.jpg",
+     "label": "內文 09"
+    },
+    {
+     "src": "aNueNue/L30/L30_i10.jpg",
+     "label": "內文 10"
+    },
+    {
+     "src": "aNueNue/L30/L30_i11.jpg",
+     "label": "內文 11"
+    }
+   ],
+   "listings": [
+    {
+     "pf": "PChome",
+     "id": "DMAFH3-A900HM4YQ",
+     "url": "https://24h.pchome.com.tw/prod/DMAFH3-A900HM4YQ",
+     "name": "aNueNue L30E 原創面單系列 41吋 彩虹人木吉他 電聲款",
+     "newName": "aNueNue L30E 原創面單系列 41吋 彩虹人木吉他 電聲款",
+     "stock": 10
+    },
+    {
+     "pf": "MOMO",
+     "id": "11445924",
+     "url": "https://www.momoshop.com.tw/product/11445924",
+     "name": "【aNueNue】L30E 原創面單系列 41吋 木吉他 電聲款(原廠保固公司貨 五大配件加贈調音器)",
+     "newName": "【aNueNue】L30E 原創面單系列 41吋 木吉他 電聲款(原廠保固公司貨 附五大配件＋調音器)",
+     "stock": 10
+    },
+    {
+     "pf": "MOMO",
+     "id": "11395527",
+     "url": "https://www.momoshop.com.tw/product/11395527",
+     "name": "【aNueNue】L30 原創面單系列 41吋 木吉他(原廠保固公司貨 五大配件加贈調音器)",
+     "newName": "【aNueNue】L30 原創面單系列 41吋 木吉他(原廠保固公司貨 附五大配件＋調音器)",
+     "stock": 10
     }
    ]
   }
