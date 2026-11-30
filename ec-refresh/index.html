@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>電商換新圖 檢查與交接</title><meta name="robots" content="noindex">
+<style>
+:root{--bg:#f6f4ef;--card:#fff;--ink:#2a2723;--mute:#7a746a;--line:#e4dfd5;--ok:#2f7d4f;--warn:#b8741a;--bad:#b23a2a;--acc:#1f4e79}
+*{box-sizing:border-box;min-width:0}html,body{overflow-x:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 -apple-system,"PingFang TC","Microsoft JhengHei",sans-serif}
+.wrap{max-width:1100px;margin:0 auto;padding:16px}
+h1{font-size:22px;margin:4px 0}.lead{color:var(--mute);font-size:13px;margin:0 0 12px}
+.tabs{position:sticky;top:0;z-index:5;background:var(--bg);display:flex;flex-wrap:wrap;gap:6px;padding:8px 0;border-bottom:1px solid var(--line);margin-bottom:12px}
+.tabs button{font:inherit;font-size:14px;border:1px solid var(--line);background:var(--card);border-radius:8px;padding:6px 12px;color:var(--ink)}
+.tabs button.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+.tabs .n{font-weight:700;margin-left:4px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:14px;overflow:hidden}
+.card header{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding:10px 12px;border-bottom:1px solid var(--line);background:#fbfaf7}
+h3{margin:0;font-size:18px}.sub{font-size:12px;color:var(--mute)}
+.badge{display:inline-block;font-size:11px;padding:1px 7px;border-radius:4px;color:#fff;margin-left:6px;vertical-align:2px}
+.b-wait{background:var(--warn)}.b-ok{background:var(--ok)}.b-back{background:var(--bad)}.b-done{background:var(--acc)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:6px;padding:10px 12px}
+.gal figure{margin:0}.gal img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:6px;border:1px solid var(--line);cursor:zoom-in;background:#eee}
+.gal figcaption{font-size:11px;color:var(--mute);text-align:center}
+.ctl{padding:10px 12px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.ctl button{font:inherit;font-size:14px;border-radius:8px;padding:7px 14px;border:1px solid var(--line);background:var(--card)}
+.ctl .okb{background:var(--ok);color:#fff;border-color:var(--ok)}.ctl .backb{color:var(--bad);border-color:var(--bad)}
+.ctl textarea{flex:1 1 260px;font:inherit;font-size:13px;border:1px solid var(--line);border-radius:8px;padding:6px;min-height:38px}
+.who{font-size:12px;color:var(--mute)}
+.lst{padding:8px 12px;font-size:13px;border-top:1px dashed var(--line)}
+.lst div{margin:2px 0}.lst a{color:var(--acc)}
+.pf{font-size:11px;padding:1px 6px;border-radius:4px;color:#fff}.pf.PChome{background:#c8102e}.pf.MOMO{background:#e4007f}
+.steps{padding:10px 12px;border-top:1px solid var(--line);background:#fffdf6}
+.steps ol{margin:4px 0 0 18px;padding:0}.steps li{margin:4px 0}
+.copy{font:inherit;font-size:12px;border:1px solid var(--line);border-radius:6px;padding:2px 8px;background:#fff;margin-left:4px}
+.dl{display:inline-block;margin:4px 6px 0 0;font-size:13px;color:var(--acc)}
+.empty{padding:30px;text-align:center;color:var(--mute)}
+.zoom{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:20}.zoom img{max-width:96vw;max-height:96vh}.zoom.on{display:flex}
+.staffchk{margin-left:auto;font-size:13px}
+</style></head><body><div class="wrap">
+<h1>電商換新圖　檢查與交接</h1>
+<p class="lead">流程：圖做好會出現在「待檢查」→ 杰哥看過按「檢查過，可以換」（有問題按「退回重做」並寫原因）→ 我換 PChome（程式換）→ 「工讀生手動」分頁會出現 MOMO 要怎麼換的步驟和圖檔。勾選會即時存到雲端，所有人看到的是同一份。<span id="upd"></span></p>
+<div class="tabs" id="tabs"></div>
+<div id="list"></div>
+</div>
+<div class="zoom" id="zoom"><img alt=""></div>
+<script>
+const API_KEY='AIzaSyBFIekk-vqXwYlnwBSRqJ6LtIq1vgInOaI',DB='https://order-system-dddca-default-rtdb.firebaseio.com',ROOT='ecImgReview';
+let TOK=null,SETS=[],ST={},TAB='wait';
+async function token(){
+  if(TOK&&TOK.exp>Date.now())return TOK.t;
+  let rt=null;try{rt=localStorage.getItem('ecimg_rt')}catch(e){}
+  let d;
+  if(rt){const r=await fetch('https://securetoken.googleapis.com/v1/token?key='+API_KEY,{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:'grant_type=refresh_token&refresh_token='+encodeURIComponent(rt)});if(r.ok){const j=await r.json();d={t:j.id_token,rt:j.refresh_token,exp:Date.now()+3000e3}}}
+  if(!d){const r=await fetch('https://identitytoolkit.googleapis.com/v1/accounts:signUp?key='+API_KEY,{method:'POST',headers:{'Content-Type':'application/json'},body:'{"returnSecureToken":true}'});const j=await r.json();d={t:j.idToken,rt:j.refreshToken,exp:Date.now()+3000e3}}
+  try{localStorage.setItem('ecimg_rt',d.rt)}catch(e){}
+  TOK=d;return d.t;
+}
+const fbGet=async p=>(await fetch(`${DB}/${ROOT}/${p}.json?auth=${await token()}`)).json();
+const fbPatch=async(p,b)=>(await fetch(`${DB}/${ROOT}/${p}.json?auth=${await token()}`,{method:'PATCH',body:JSON.stringify(b)})).json();
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fkey=k=>k.replace(/[.#$\[\]\/]/g,'_');
+function stage(s){const r=ST[fkey(s.key)]||{};
+  if(r.review==='back')return 'back';
+  if(r.review!=='ok')return 'wait';
+  if(!(r.pchome&&r.pchome.done))return 'ok';
+  const mm=(s.listings||[]).filter(l=>l.pf==='MOMO');
+  if(mm.length&&!(r.staff&&mm.every(l=>r.staff[l.id])))return 'staff';
+  return 'done';}
+const TABS=[['wait','待檢查'],['back','退回重做'],['ok','已勾，等我換 PChome'],['staff','工讀生手動'],['done','全部換好']];
+function render(){
+  const cnt={};SETS.forEach(s=>{const g=stage(s);cnt[g]=(cnt[g]||0)+1});
+  document.getElementById('tabs').innerHTML=TABS.map(([k,l])=>`<button data-t="${k}" class="${TAB===k?'on':''}">${l}<span class="n">${cnt[k]||0}</span></button>`).join('');
+  document.querySelectorAll('#tabs button').forEach(b=>b.onclick=()=>{TAB=b.dataset.t;render()});
+  const L=SETS.filter(s=>stage(s)===TAB);
+  document.getElementById('list').innerHTML=L.length?L.map(card).join(''):'<div class="empty">這一區目前沒有東西</div>';
+  bind();
+}
+function card(s){
+  const r=ST[fkey(s.key)]||{},g=stage(s);
+  const bd={wait:'<span class="badge b-wait">待檢查</span>',back:'<span class="badge b-back">退回</span>',ok:'<span class="badge b-ok">檢查過</span>',staff:'<span class="badge b-done">PChome 已換</span>',done:'<span class="badge b-done">完成</span>'}[g];
+  const gal=s.images.map((im,i)=>`<figure><img loading="lazy" src="${esc(im.src)}" alt=""><figcaption>${i+1}. ${esc(im.label||'')}</figcaption></figure>`).join('');
+  const lst=(s.listings||[]).map(l=>`<div><span class="pf ${l.pf}">${l.pf}</span> <a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.id)}</a> ${esc(l.name)}${l.newName&&l.newName!==l.name?`<br><span class="sub">新品名：${esc(l.newName)}</span>`:''}</div>`).join('');
+  let ctl='';
+  if(g==='wait'||g==='back'){
+    ctl=`<div class="ctl"><textarea placeholder="有問題寫在這（退回時必填）">${esc(r.note||'')}</textarea><button class="okb" data-a="ok">檢查過，可以換</button><button class="backb" data-a="back">退回重做</button>${r.at?`<span class="who">上次：${esc(r.at)}</span>`:''}</div>`;
+  }else{
+    ctl=`<div class="ctl"><span class="who">檢查過 ${esc(r.at||'')}${r.note?'　備註：'+esc(r.note):''}${r.pchome&&r.pchome.done?'　PChome 已換 '+esc(r.pchome.at||''):''}</span><button data-a="undo">取消檢查（改回待檢查）</button></div>`;
+  }
+  let steps='';
+  if(g==='staff'||g==='done'){
+    const mm=(s.listings||[]).filter(l=>l.pf==='MOMO');
+    steps=`<div class="steps"><b>工讀生：MOMO 換圖步驟</b>
+<div>${s.images.map((im,i)=>`<a class="dl" href="${esc(im.src)}" download="${esc(s.file||s.model)}_${String(i+1).padStart(2,'0')}.jpg">下載 ${i+1}</a>`).join('')}${s.zip?`<a class="dl" href="${esc(s.zip)}" download>整包 zip</a>`:''}</div>
+<ol><li>電腦開 MOMO 供應商後台 SCM（https://scm.momoshop.com.tw），登入。</li>
+<li>商品管理 → 商品資料維護 → 用下面的商品編號查。</li>
+<li>「商品圖片」：主圖 1～${Math.min(6,s.main||6)} 依序換成上面下載的第 1～${Math.min(6,s.main||6)} 張（檔名要英文，下載的就是英文檔名）。</li>
+<li>「商品描述」：把舊的描述圖全部刪掉，依序放第 ${(s.main||6)+1} 張以後的圖。</li>
+<li>品名有新品名的，複製貼上取代舊品名（「贈」一律改「附」）。</li>
+<li>存檔送審 → 回這頁在該賣場打勾。</li></ol>
+${mm.map(l=>`<div class="lst"><label><input type="checkbox" data-staff="${esc(l.id)}" ${(r.staff||{})[l.id]?'checked':''}> 換好了</label>　<span class="pf MOMO">MOMO</span> <b>${esc(l.id)}</b><button class="copy" data-c="${esc(l.id)}">複製編號</button>${l.newName&&l.newName!==l.name?`<br>新品名：${esc(l.newName)}<button class="copy" data-c="${esc(l.newName)}">複製品名</button>`:''}</div>`).join('')}</div>`;
+  }
+  return `<section class="card" data-k="${esc(s.key)}"><header><div><h3>${esc(s.brand)} ${esc(s.model)}${bd}</h3><span class="sub">${esc(s.style)}・${s.images.length} 張・${(s.listings||[]).length} 個賣場</span></div></header><div class="gal">${gal}</div><div class="lst">${lst}</div>${ctl}${steps}</section>`;
+}
+function bind(){
+  document.querySelectorAll('.card').forEach(el=>{
+    const k=fkey(el.dataset.k);
+    el.querySelectorAll('[data-a]').forEach(b=>b.onclick=async()=>{
+      const a=b.dataset.a,ta=el.querySelector('textarea'),note=ta?ta.value.trim():'';
+      if(a==='back'&&!note){alert('退回請寫原因');return}
+      const at=new Date().toLocaleString('zh-TW',{hour12:false});
+      const body=a==='undo'?{review:'wait',at}:{review:a,note,at};
+      b.disabled=true;await fbPatch(k,body);ST[k]={...(ST[k]||{}),...body};render();
+    });
+    el.querySelectorAll('[data-staff]').forEach(c=>c.onchange=async()=>{
+      const st={...((ST[k]||{}).staff||{})};st[c.dataset.staff]=c.checked?new Date().toLocaleString('zh-TW',{hour12:false}):null;
+      await fbPatch(k+'/staff',{[c.dataset.staff]:st[c.dataset.staff]});ST[k]={...(ST[k]||{}),staff:st};render();
+    });
+    el.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{try{navigator.clipboard.writeText(b.dataset.c);b.textContent='已複製'}catch(e){}});
+  });
+}
+document.addEventListener('click',e=>{if(e.target.matches('.gal img')){const z=document.getElementById('zoom');z.querySelector('img').src=e.target.src;z.classList.add('on')}else if(e.target.closest('#zoom'))document.getElementById('zoom').classList.remove('on')});
+(async()=>{
+  const d=await (await fetch('sets.json?'+Date.now())).json();SETS=d.sets||[];
+  document.getElementById('upd').textContent=d.updated?'（圖片更新：'+d.updated+'）':'';
+  try{ST=(await fbGet(''))||{}}catch(e){ST={}}
+  render();
+})();
+</script></body></html>
