@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 04:11",
+ "updated": "2026-12-01 04:19",
  "sets": [
   {
    "key": "aNueNue|AC60",
@@ -11770,6 +11770,2938 @@
      "src": "aNueNue/UC10/UC10_v_QS.jpg"
     }
    ],
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
+  },
+  {
+   "key": "Veelah|V1GAC",
+   "brand": "Veelah",
+   "model": "V1-GAC",
+   "style": "深色木質工作室",
+   "file": "V1GAC",
+   "main": 6,
+   "images": [
+    {
+     "src": "Veelah/V1GAC/V1GAC_m01.jpg",
+     "label": "主圖"
+    },
+    {
+     "src": "Veelah/V1GAC/V1GAC_m02.jpg",
+     "label": "白底"
+    },
+    {
+     "src": "Veelah/V1GAC/V1GAC_m03.jpg",
+     "label": "三大重點"
+    },
+    {
+     "src": "Veelah/V1GAC/V1GAC_m04.jpg",
+     "label": "細節"
+    },
+    {
+     "src": "Veelah/V1GAC/V1GAC_m05.jpg",
+     "label": "內容物"
+    },
+    {
+     "src": "Veelah/V1GAC/V1GAC_m06.jpg",
+     "label": "規格"
+    },
+    {
+     "src": "Veelah/V1GAC/V1GAC_i01.jpg",
+     "label": "內文 01"
+    },
+    {
+     "src": "Veelah/V1GAC/V1GAC_i02.jpg",
+     "label": "內文 02"
+    },
+    {
+     "src": "Veelah/V1GAC/V1GAC_i03.jpg",
+     "label": "內文 03"
+    },
+    {
+     "src": "Veelah/V1GAC/V1GAC_i04.jpg",
+     "label": "內文 04"
+    },
+    {
+     "src": "Veelah/V1GAC/V1GAC_i05.jpg",
+     "label": "內文 05"
+    },
+    {
+     "src": "Veelah/V1GAC/V1GAC_i06.jpg",
+     "label": "內文 06"
+    },
+    {
+     "src": "Veelah/V1GAC/V1GAC_i07.jpg",
+     "label": "內文 07"
+    },
+    {
+     "src": "Veelah/V1GAC/V1GAC_i08.jpg",
+     "label": "內文 08"
+    },
+    {
+     "src": "Veelah/V1GAC/V1GAC_i09.jpg",
+     "label": "內文 09"
+    },
+    {
+     "src": "Veelah/V1GAC/V1GAC_i10.jpg",
+     "label": "內文 10"
+    },
+    {
+     "src": "Veelah/V1GAC/V1GAC_i11.jpg",
+     "label": "內文 11"
+    },
+    {
+     "src": "Veelah/V1GAC/V1GAC_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "Veelah/V1GAC/V1GAC_i13.jpg",
+     "label": "內文 13"
+    },
+    {
+     "src": "Veelah/V1GAC/V1GAC_i14.jpg",
+     "label": "內文 14"
+    }
+   ],
+   "listings": [
+    {
+     "pf": "PChome",
+     "id": "DEBJ3L-A900JSLT1",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900JSLT1",
+     "name": "Veelah V1-GAC 民謠吉他 電木吉他 雲杉面板 桃花心木背側 插電款(贈導線、彈片、原廠琴袋)",
+     "newName": "【Veelah】V1-GACE 41吋 附琴袋・彈片・導線 面單 雲杉 木吉他 電聲款",
+     "stock": 10,
+     "first": "Veelah/V1GAC/V1GAC_f_DEBJ3LA900JSLT1.jpg",
+     "extra": "Veelah/V1GAC/V1GAC_x_DEBJ3LA900JSLT1.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "原廠琴袋",
+       "彈片",
+       "導線"
+      ],
+      "backName": "Veelah V1-GAC 插電款(贈導線、彈片、原廠琴袋)",
+      "frontName": "Veelah V1-GAC 民謠吉他 電木吉他 雲杉面板 桃花心木背側 插電款(贈導線、彈片、原廠琴袋)",
+      "order": [
+       "品名沒寫 41吋",
+       "要寫「附」不寫贈／送"
+      ],
+      "suggestName": "【Veelah】V1-GACE 41吋 附琴袋・彈片・導線 面單 雲杉 木吉他 電聲款",
+      "slogan": {
+       "now": "",
+       "suggest": "附琴袋＋導線 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ3L-A900JSLT2",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900JSLT2",
+     "name": "Veelah V1-GAC 民謠吉他 插電款(贈背帶、彈片、原廠琴袋)",
+     "newName": "【Veelah】V1-GACE 41吋 附琴袋・彈片・背帶 面單 雲杉 木吉他 電聲款",
+     "stock": 10,
+     "first": "Veelah/V1GAC/V1GAC_f_DEBJ3LA900JSLT2.jpg",
+     "extra": "Veelah/V1GAC/V1GAC_x_DEBJ3LA900JSLT2.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "原廠琴袋",
+       "彈片",
+       "背帶"
+      ],
+      "backName": "Veelah V1-GAC 插電款(贈背帶、彈片、原廠琴袋)",
+      "frontName": "Veelah V1-GAC 民謠吉他 插電款(贈背帶、彈片、原廠琴袋)",
+      "order": [
+       "品名沒寫 41吋",
+       "要寫「附」不寫贈／送"
+      ],
+      "suggestName": "【Veelah】V1-GACE 41吋 附琴袋・彈片・背帶 面單 雲杉 木吉他 電聲款",
+      "slogan": {
+       "now": "",
+       "suggest": "附琴袋＋背帶 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ3L-A900JSLT3",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900JSLT3",
+     "name": "Veelah V1-GAC 民謠吉他 插電款(贈調音器、彈片、原廠琴袋)",
+     "newName": "【Veelah】V1-GACE 41吋 附琴袋・調音器・彈片 面單 雲杉 木吉他 電聲款",
+     "stock": 10,
+     "first": "Veelah/V1GAC/V1GAC_f_DEBJ3LA900JSLT3.jpg",
+     "extra": "Veelah/V1GAC/V1GAC_x_DEBJ3LA900JSLT3.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "彈片"
+      ],
+      "backName": "Veelah V1-GAC 插電版(贈調音器、彈片、原廠琴袋)",
+      "frontName": "Veelah V1-GAC 民謠吉他 插電款(贈調音器、彈片、原廠琴袋)",
+      "order": [
+       "品名沒寫 41吋",
+       "要寫「附」不寫贈／送"
+      ],
+      "suggestName": "【Veelah】V1-GACE 41吋 附琴袋・調音器・彈片 面單 雲杉 木吉他 電聲款",
+      "slogan": {
+       "now": "",
+       "suggest": "附琴袋＋調音器 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ3L-A900JSLTA",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900JSLTA",
+     "name": "Veelah V1-GAC 民謠吉他 插電款(贈移調夾、彈片、原廠琴袋)",
+     "newName": "【Veelah】V1-GACE 41吋 附琴袋・移調夾・彈片 面單 雲杉 木吉他 電聲款",
+     "stock": 10,
+     "first": "Veelah/V1GAC/V1GAC_f_DEBJ3LA900JSLTA.jpg",
+     "extra": "Veelah/V1GAC/V1GAC_x_DEBJ3LA900JSLTA.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "原廠琴袋",
+       "移調夾",
+       "彈片"
+      ],
+      "backName": "Veelah V1-GAC 插電款(贈移調夾、彈片、原廠琴袋)",
+      "frontName": "Veelah V1-GAC 民謠吉他 插電款(贈移調夾、彈片、原廠琴袋)",
+      "order": [
+       "品名沒寫 41吋",
+       "要寫「附」不寫贈／送"
+      ],
+      "suggestName": "【Veelah】V1-GACE 41吋 附琴袋・移調夾・彈片 面單 雲杉 木吉他 電聲款",
+      "slogan": {
+       "now": "",
+       "suggest": "附琴袋＋移調夾 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ3L-A900JSLTG",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900JSLTG",
+     "name": "Veelah V1-GAC 民謠吉他(贈調音器、彈片、原廠琴袋)",
+     "newName": "【Veelah】V1-GAC 41吋 附琴袋・調音器・彈片 面單 雲杉 木吉他",
+     "stock": 10,
+     "first": "Veelah/V1GAC/V1GAC_f_DEBJ3LA900JSLTG.jpg",
+     "extra": "Veelah/V1GAC/V1GAC_x_DEBJ3LA900JSLTG.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "彈片"
+      ],
+      "backName": "Veelah V1-GAC (贈調音器、彈片、原廠琴袋)",
+      "frontName": "Veelah V1-GAC 民謠吉他(贈調音器、彈片、原廠琴袋)",
+      "order": [
+       "品名沒寫 41吋",
+       "要寫「附」不寫贈／送"
+      ],
+      "suggestName": "【Veelah】V1-GAC 41吋 附琴袋・調音器・彈片 面單 雲杉 木吉他",
+      "slogan": {
+       "now": "面單吉他 民謠吉他 雲杉面板 桃花心木背側",
+       "suggest": "附琴袋＋調音器 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ3L-A900JSLTX",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900JSLTX",
+     "name": "Veelah V1-GAC 民謠吉他(贈背帶、彈片、原廠琴袋)",
+     "newName": "【Veelah】V1-GAC 41吋 附琴袋・彈片・背帶 面單 雲杉 木吉他",
+     "stock": 9,
+     "first": "Veelah/V1GAC/V1GAC_f_DEBJ3LA900JSLTX.jpg",
+     "extra": "Veelah/V1GAC/V1GAC_x_DEBJ3LA900JSLTX.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "原廠琴袋",
+       "彈片",
+       "背帶"
+      ],
+      "backName": "Veelah V1-GAC (贈背帶、彈片、原廠琴袋)",
+      "frontName": "Veelah V1-GAC 民謠吉他(贈背帶、彈片、原廠琴袋)",
+      "order": [
+       "品名沒寫 41吋",
+       "要寫「附」不寫贈／送"
+      ],
+      "suggestName": "【Veelah】V1-GAC 41吋 附琴袋・彈片・背帶 面單 雲杉 木吉他",
+      "slogan": {
+       "now": "",
+       "suggest": "附琴袋＋背帶 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ3L-A900JSLTY",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900JSLTY",
+     "name": "Veelah V1-GAC 民謠吉他(贈移調夾、彈片、原廠琴袋)",
+     "newName": "【Veelah】V1-GAC 41吋 附琴袋・移調夾・彈片 面單 雲杉 木吉他",
+     "stock": 10,
+     "first": "Veelah/V1GAC/V1GAC_f_DEBJ3LA900JSLTY.jpg",
+     "extra": "Veelah/V1GAC/V1GAC_x_DEBJ3LA900JSLTY.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "原廠琴袋",
+       "移調夾",
+       "彈片"
+      ],
+      "backName": "Veelah V1-GAC (贈移調夾、彈片、原廠琴袋)",
+      "frontName": "Veelah V1-GAC 民謠吉他(贈移調夾、彈片、原廠琴袋)",
+      "order": [
+       "品名沒寫 41吋",
+       "要寫「附」不寫贈／送"
+      ],
+      "suggestName": "【Veelah】V1-GAC 41吋 附琴袋・移調夾・彈片 面單 雲杉 木吉他",
+      "slogan": {
+       "now": "",
+       "suggest": "附琴袋＋移調夾 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "MOMO",
+     "id": "13131253",
+     "url": "https://www.momoshop.com.tw/product/13131253",
+     "name": "【Veelah】Veelah V1-GAC 面單吉他 插電款(原廠公司貨 贈導線、彈片、原廠琴袋)",
+     "newName": "【Veelah】V1-GACE 41吋 附琴袋・彈片・導線 面單 雲杉 木吉他 電聲款",
+     "stock": 13,
+     "first": "Veelah/V1GAC/V1GAC_f_13131253.jpg",
+     "extra": "Veelah/V1GAC/V1GAC_x_13131253.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "彈片",
+       "導線"
+      ],
+      "order": [
+       "品名沒寫 41吋",
+       "要寫「附」不寫贈／送"
+      ],
+      "suggestName": "【Veelah】V1-GACE 41吋 附琴袋・彈片・導線 面單 雲杉 木吉他 電聲款",
+      "slogan": {
+       "now": "贈導線、彈片、原廠琴袋",
+       "suggest": "附琴袋＋導線 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "MOMO",
+     "id": "13131252",
+     "url": "https://www.momoshop.com.tw/product/13131252",
+     "name": "【Veelah】Veelah V1-GAC 面單吉他 插電款(原廠公司貨 贈背帶、彈片、原廠琴袋)",
+     "newName": "【Veelah】V1-GACE 41吋 附琴袋・彈片・背帶 面單 雲杉 木吉他 電聲款",
+     "stock": 5,
+     "first": "Veelah/V1GAC/V1GAC_f_13131252.jpg",
+     "extra": "Veelah/V1GAC/V1GAC_x_13131252.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "彈片",
+       "背帶"
+      ],
+      "order": [
+       "品名沒寫 41吋",
+       "要寫「附」不寫贈／送"
+      ],
+      "suggestName": "【Veelah】V1-GACE 41吋 附琴袋・彈片・背帶 面單 雲杉 木吉他 電聲款",
+      "slogan": {
+       "now": "贈背帶、彈片、原廠琴袋",
+       "suggest": "附琴袋＋背帶 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "MOMO",
+     "id": "13131251",
+     "url": "https://www.momoshop.com.tw/product/13131251",
+     "name": "【Veelah】Veelah V1-GAC 面單吉他 插電款(原廠公司貨 贈移調夾、彈片、原廠琴袋)",
+     "newName": "【Veelah】V1-GACE 41吋 附琴袋・移調夾・彈片 面單 雲杉 木吉他 電聲款",
+     "stock": 5,
+     "first": "Veelah/V1GAC/V1GAC_f_13131251.jpg",
+     "extra": "Veelah/V1GAC/V1GAC_x_13131251.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "移調夾",
+       "彈片"
+      ],
+      "order": [
+       "品名沒寫 41吋",
+       "要寫「附」不寫贈／送"
+      ],
+      "suggestName": "【Veelah】V1-GACE 41吋 附琴袋・移調夾・彈片 面單 雲杉 木吉他 電聲款",
+      "slogan": {
+       "now": "贈移調夾、彈片、原廠琴袋",
+       "suggest": "附琴袋＋移調夾 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "MOMO",
+     "id": "13131250",
+     "url": "https://www.momoshop.com.tw/product/13131250",
+     "name": "【Veelah】Veelah V1-GAC 面單吉他 插電款(原廠公司貨 贈調音器、彈片、原廠琴袋)",
+     "newName": "【Veelah】V1-GACE 41吋 附琴袋・調音器・彈片 面單 雲杉 木吉他 電聲款",
+     "stock": 4,
+     "first": "Veelah/V1GAC/V1GAC_f_13131250.jpg",
+     "extra": "Veelah/V1GAC/V1GAC_x_13131250.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "彈片"
+      ],
+      "order": [
+       "品名沒寫 41吋",
+       "要寫「附」不寫贈／送"
+      ],
+      "suggestName": "【Veelah】V1-GACE 41吋 附琴袋・調音器・彈片 面單 雲杉 木吉他 電聲款",
+      "slogan": {
+       "now": "贈調音器、彈片、原廠琴袋",
+       "suggest": "附琴袋＋調音器 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "MOMO",
+     "id": "13131249",
+     "url": "https://www.momoshop.com.tw/product/13131249",
+     "name": "【Veelah】Veelah V1-GAC 面單吉他 民謠吉他(原廠公司貨 贈背帶、彈片、原廠琴袋)",
+     "newName": "【Veelah】V1-GAC 41吋 附琴袋・彈片・背帶 面單 雲杉 木吉他",
+     "stock": 5,
+     "first": "Veelah/V1GAC/V1GAC_f_13131249.jpg",
+     "extra": "Veelah/V1GAC/V1GAC_x_13131249.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "彈片",
+       "背帶"
+      ],
+      "order": [
+       "品名沒寫 41吋",
+       "要寫「附」不寫贈／送"
+      ],
+      "suggestName": "【Veelah】V1-GAC 41吋 附琴袋・彈片・背帶 面單 雲杉 木吉他",
+      "slogan": {
+       "now": "贈背帶、彈片、原廠琴袋",
+       "suggest": "附琴袋＋背帶 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "MOMO",
+     "id": "13131248",
+     "url": "https://www.momoshop.com.tw/product/13131248",
+     "name": "【Veelah】Veelah V1-GAC 面單吉他 民謠吉他(原廠公司貨 贈移調夾、彈片、原廠琴袋)",
+     "newName": "【Veelah】V1-GAC 41吋 附琴袋・移調夾・彈片 面單 雲杉 木吉他",
+     "stock": 5,
+     "first": "Veelah/V1GAC/V1GAC_f_13131248.jpg",
+     "extra": "Veelah/V1GAC/V1GAC_x_13131248.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "移調夾",
+       "彈片"
+      ],
+      "order": [
+       "品名沒寫 41吋",
+       "要寫「附」不寫贈／送"
+      ],
+      "suggestName": "【Veelah】V1-GAC 41吋 附琴袋・移調夾・彈片 面單 雲杉 木吉他",
+      "slogan": {
+       "now": "贈移調夾、彈片、原廠琴袋",
+       "suggest": "附琴袋＋移調夾 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "MOMO",
+     "id": "13131247",
+     "url": "https://www.momoshop.com.tw/product/13131247",
+     "name": "【Veelah】Veelah V1-GAC 面單吉他 民謠吉他(原廠公司貨 贈調音器、彈片、原廠琴袋)",
+     "newName": "【Veelah】V1-GAC 41吋 附琴袋・調音器・彈片 面單 雲杉 木吉他",
+     "stock": 5,
+     "first": "Veelah/V1GAC/V1GAC_f_13131247.jpg",
+     "extra": "Veelah/V1GAC/V1GAC_x_13131247.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "彈片"
+      ],
+      "order": [
+       "品名沒寫 41吋",
+       "要寫「附」不寫贈／送"
+      ],
+      "suggestName": "【Veelah】V1-GAC 41吋 附琴袋・調音器・彈片 面單 雲杉 木吉他",
+      "slogan": {
+       "now": "贈調音器、彈片、原廠琴袋",
+       "suggest": "附琴袋＋調音器 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "MOMO",
+     "id": "13081527",
+     "url": "https://www.momoshop.com.tw/product/13081527",
+     "name": "【Veelah】Veelah V1-GAC 面單吉他 插電款(原廠公司貨 贈導線、彈片、原廠琴袋)",
+     "newName": "【Veelah】V1-GACE 41吋 附琴袋・彈片・導線 面單 雲杉 木吉他 電聲款",
+     "stock": 5,
+     "first": "Veelah/V1GAC/V1GAC_f_13081527.jpg",
+     "extra": "Veelah/V1GAC/V1GAC_x_13081527.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "彈片",
+       "導線"
+      ],
+      "order": [
+       "品名沒寫 41吋",
+       "要寫「附」不寫贈／送"
+      ],
+      "suggestName": "【Veelah】V1-GACE 41吋 附琴袋・彈片・導線 面單 雲杉 木吉他 電聲款",
+      "slogan": {
+       "now": "贈導線、彈片、原廠琴袋",
+       "suggest": "附琴袋＋導線 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "MOMO",
+     "id": "13081526",
+     "url": "https://www.momoshop.com.tw/product/13081526",
+     "name": "【Veelah】Veelah V1-GAC 面單吉他 插電款(原廠公司貨 贈背帶、彈片、原廠琴袋)",
+     "newName": "【Veelah】V1-GACE 41吋 附琴袋・彈片・背帶 面單 雲杉 木吉他 電聲款",
+     "stock": 5,
+     "first": "Veelah/V1GAC/V1GAC_f_13081526.jpg",
+     "extra": "Veelah/V1GAC/V1GAC_x_13081526.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "彈片",
+       "背帶"
+      ],
+      "order": [
+       "品名沒寫 41吋",
+       "要寫「附」不寫贈／送"
+      ],
+      "suggestName": "【Veelah】V1-GACE 41吋 附琴袋・彈片・背帶 面單 雲杉 木吉他 電聲款",
+      "slogan": {
+       "now": "贈背帶、彈片、原廠琴袋",
+       "suggest": "附琴袋＋背帶 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "MOMO",
+     "id": "13081525",
+     "url": "https://www.momoshop.com.tw/product/13081525",
+     "name": "【Veelah】Veelah V1-GAC 面單吉他 插電款(原廠公司貨 贈移調夾、彈片、原廠琴袋)",
+     "newName": "【Veelah】V1-GACE 41吋 附琴袋・移調夾・彈片 面單 雲杉 木吉他 電聲款",
+     "stock": 5,
+     "first": "Veelah/V1GAC/V1GAC_f_13081525.jpg",
+     "extra": "Veelah/V1GAC/V1GAC_x_13081525.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "移調夾",
+       "彈片"
+      ],
+      "order": [
+       "品名沒寫 41吋",
+       "要寫「附」不寫贈／送"
+      ],
+      "suggestName": "【Veelah】V1-GACE 41吋 附琴袋・移調夾・彈片 面單 雲杉 木吉他 電聲款",
+      "slogan": {
+       "now": "贈移調夾、彈片、原廠琴袋",
+       "suggest": "附琴袋＋移調夾 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "MOMO",
+     "id": "13081524",
+     "url": "https://www.momoshop.com.tw/product/13081524",
+     "name": "【Veelah】Veelah V1-GAC 面單吉他 插電款(原廠公司貨 贈調音器、彈片、原廠琴袋)",
+     "newName": "【Veelah】V1-GACE 41吋 附琴袋・調音器・彈片 面單 雲杉 木吉他 電聲款",
+     "stock": 5,
+     "first": "Veelah/V1GAC/V1GAC_f_13081524.jpg",
+     "extra": "Veelah/V1GAC/V1GAC_x_13081524.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "彈片"
+      ],
+      "order": [
+       "品名沒寫 41吋",
+       "要寫「附」不寫贈／送"
+      ],
+      "suggestName": "【Veelah】V1-GACE 41吋 附琴袋・調音器・彈片 面單 雲杉 木吉他 電聲款",
+      "slogan": {
+       "now": "贈調音器、彈片、原廠琴袋",
+       "suggest": "附琴袋＋調音器 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "MOMO",
+     "id": "13081523",
+     "url": "https://www.momoshop.com.tw/product/13081523",
+     "name": "【Veelah】Veelah V1-GAC 面單吉他 民謠吉他(原廠公司貨 贈背帶、彈片、原廠琴袋)",
+     "newName": "【Veelah】V1-GAC 41吋 附琴袋・彈片・背帶 面單 雲杉 木吉他",
+     "stock": 5,
+     "first": "Veelah/V1GAC/V1GAC_f_13081523.jpg",
+     "extra": "Veelah/V1GAC/V1GAC_x_13081523.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "彈片",
+       "背帶"
+      ],
+      "order": [
+       "品名沒寫 41吋",
+       "要寫「附」不寫贈／送"
+      ],
+      "suggestName": "【Veelah】V1-GAC 41吋 附琴袋・彈片・背帶 面單 雲杉 木吉他",
+      "slogan": {
+       "now": "贈背帶、彈片、原廠琴袋",
+       "suggest": "附琴袋＋背帶 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "MOMO",
+     "id": "13081522",
+     "url": "https://www.momoshop.com.tw/product/13081522",
+     "name": "【Veelah】Veelah V1-GAC 面單吉他 民謠吉他(原廠公司貨 贈移調夾、彈片、原廠琴袋)",
+     "newName": "【Veelah】V1-GAC 41吋 附琴袋・移調夾・彈片 面單 雲杉 木吉他",
+     "stock": 5,
+     "first": "Veelah/V1GAC/V1GAC_f_13081522.jpg",
+     "extra": "Veelah/V1GAC/V1GAC_x_13081522.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "移調夾",
+       "彈片"
+      ],
+      "order": [
+       "品名沒寫 41吋",
+       "要寫「附」不寫贈／送"
+      ],
+      "suggestName": "【Veelah】V1-GAC 41吋 附琴袋・移調夾・彈片 面單 雲杉 木吉他",
+      "slogan": {
+       "now": "贈移調夾、彈片、原廠琴袋",
+       "suggest": "附琴袋＋移調夾 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "MOMO",
+     "id": "13081521",
+     "url": "https://www.momoshop.com.tw/product/13081521",
+     "name": "【Veelah】Veelah V1-GAC 面單吉他 民謠吉他(原廠公司貨 贈調音器、彈片、原廠琴袋)",
+     "newName": "【Veelah】V1-GAC 41吋 附琴袋・調音器・彈片 面單 雲杉 木吉他",
+     "stock": 4,
+     "first": "Veelah/V1GAC/V1GAC_f_13081521.jpg",
+     "extra": "Veelah/V1GAC/V1GAC_x_13081521.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "彈片"
+      ],
+      "order": [
+       "品名沒寫 41吋",
+       "要寫「附」不寫贈／送"
+      ],
+      "suggestName": "【Veelah】V1-GAC 41吋 附琴袋・調音器・彈片 面單 雲杉 木吉他",
+      "slogan": {
+       "now": "贈調音器、彈片、原廠琴袋",
+       "suggest": "附琴袋＋調音器 開箱就能彈"
+      }
+     }
+    }
+   ],
+   "variants": [],
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
+  },
+  {
+   "key": "Veelah|VGACSM",
+   "brand": "Veelah",
+   "model": "VGACSM",
+   "style": "晨光咖啡館",
+   "file": "VGACSM",
+   "main": 6,
+   "images": [
+    {
+     "src": "Veelah/VGACSM/VGACSM_m01.jpg",
+     "label": "主圖"
+    },
+    {
+     "src": "Veelah/VGACSM/VGACSM_m02.jpg",
+     "label": "白底"
+    },
+    {
+     "src": "Veelah/VGACSM/VGACSM_m03.jpg",
+     "label": "三大重點"
+    },
+    {
+     "src": "Veelah/VGACSM/VGACSM_m04.jpg",
+     "label": "細節"
+    },
+    {
+     "src": "Veelah/VGACSM/VGACSM_m05.jpg",
+     "label": "內容物"
+    },
+    {
+     "src": "Veelah/VGACSM/VGACSM_m06.jpg",
+     "label": "規格"
+    },
+    {
+     "src": "Veelah/VGACSM/VGACSM_i01.jpg",
+     "label": "內文 01"
+    },
+    {
+     "src": "Veelah/VGACSM/VGACSM_i02.jpg",
+     "label": "內文 02"
+    },
+    {
+     "src": "Veelah/VGACSM/VGACSM_i03.jpg",
+     "label": "內文 03"
+    },
+    {
+     "src": "Veelah/VGACSM/VGACSM_i04.jpg",
+     "label": "內文 04"
+    },
+    {
+     "src": "Veelah/VGACSM/VGACSM_i05.jpg",
+     "label": "內文 05"
+    },
+    {
+     "src": "Veelah/VGACSM/VGACSM_i06.jpg",
+     "label": "內文 06"
+    },
+    {
+     "src": "Veelah/VGACSM/VGACSM_i07.jpg",
+     "label": "內文 07"
+    },
+    {
+     "src": "Veelah/VGACSM/VGACSM_i08.jpg",
+     "label": "內文 08"
+    },
+    {
+     "src": "Veelah/VGACSM/VGACSM_i09.jpg",
+     "label": "內文 09"
+    },
+    {
+     "src": "Veelah/VGACSM/VGACSM_i10.jpg",
+     "label": "內文 10"
+    },
+    {
+     "src": "Veelah/VGACSM/VGACSM_i11.jpg",
+     "label": "內文 11"
+    },
+    {
+     "src": "Veelah/VGACSM/VGACSM_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "Veelah/VGACSM/VGACSM_i13.jpg",
+     "label": "內文 13"
+    },
+    {
+     "src": "Veelah/VGACSM/VGACSM_i14.jpg",
+     "label": "內文 14"
+    }
+   ],
+   "listings": [
+    {
+     "pf": "PChome",
+     "id": "DEBJ62-A900K5NX0",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ62-A900K5NX0",
+     "name": "Veelah VGACSM-E (移調夾、彈片、原廠琴袋)",
+     "newName": "【Veelah】VGACSME 41吋 附琴袋・移調夾・彈片 合板 雲杉木 木吉他 電聲款",
+     "stock": 10,
+     "first": "Veelah/VGACSM/VGACSM_f_DEBJ62A900K5NX0.jpg",
+     "extra": "Veelah/VGACSM/VGACSM_x_DEBJ62A900K5NX0.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "原廠琴袋",
+       "移調夾",
+       "彈片"
+      ],
+      "backName": "Veelah VGACSM-E (移調夾、彈片、原廠琴袋)",
+      "frontName": "Veelah VGACSM-E (移調夾、彈片、原廠琴袋)",
+      "order": [
+       "品名沒寫 41吋"
+      ],
+      "suggestName": "【Veelah】VGACSME 41吋 附琴袋・移調夾・彈片 合板 雲杉木 木吉他 電聲款",
+      "slogan": {
+       "now": "",
+       "suggest": "附琴袋＋移調夾 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ62-A900K5NXG",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ62-A900K5NXG",
+     "name": "Veelah VGACSM-E (調音器、彈片、原廠琴袋)",
+     "newName": "【Veelah】VGACSME 41吋 附琴袋・調音器・彈片 合板 雲杉木 木吉他 電聲款",
+     "stock": 10,
+     "first": "Veelah/VGACSM/VGACSM_f_DEBJ62A900K5NXG.jpg",
+     "extra": "Veelah/VGACSM/VGACSM_x_DEBJ62A900K5NXG.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "彈片"
+      ],
+      "backName": "Veelah VGACSM-E (調音器、彈片、原廠琴袋)",
+      "frontName": "Veelah VGACSM-E (調音器、彈片、原廠琴袋)",
+      "order": [
+       "品名沒寫 41吋"
+      ],
+      "suggestName": "【Veelah】VGACSME 41吋 附琴袋・調音器・彈片 合板 雲杉木 木吉他 電聲款",
+      "slogan": {
+       "now": "",
+       "suggest": "附琴袋＋調音器 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ62-A900K5NSY",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ62-A900K5NSY",
+     "name": "Veelah VGACSM (移調夾、彈片、原廠琴袋)",
+     "newName": "【Veelah】VGACSM 41吋 附琴袋・移調夾・彈片 合板 雲杉木 木吉他",
+     "stock": 10,
+     "first": "Veelah/VGACSM/VGACSM_f_DEBJ62A900K5NSY.jpg",
+     "extra": "Veelah/VGACSM/VGACSM_x_DEBJ62A900K5NSY.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "原廠琴袋",
+       "移調夾",
+       "彈片"
+      ],
+      "backName": "Veelah VGACSM (移調夾、彈片、原廠琴袋)",
+      "frontName": "Veelah VGACSM (移調夾、彈片、原廠琴袋)",
+      "order": [
+       "品名沒寫 41吋"
+      ],
+      "suggestName": "【Veelah】VGACSM 41吋 附琴袋・移調夾・彈片 合板 雲杉木 木吉他",
+      "slogan": {
+       "now": "",
+       "suggest": "附琴袋＋移調夾 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ62-A900K5NU6",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ62-A900K5NU6",
+     "name": "Veelah VGACSM (調音器、彈片、原廠琴袋)",
+     "newName": "【Veelah】VGACSM 41吋 附琴袋・調音器・彈片 合板 雲杉木 木吉他",
+     "stock": 10,
+     "first": "Veelah/VGACSM/VGACSM_f_DEBJ62A900K5NU6.jpg",
+     "extra": "Veelah/VGACSM/VGACSM_x_DEBJ62A900K5NU6.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "彈片"
+      ],
+      "backName": "Veelah VGACSM (調音器、彈片、原廠琴袋)",
+      "frontName": "Veelah VGACSM (調音器、彈片、原廠琴袋)",
+      "order": [
+       "品名沒寫 41吋"
+      ],
+      "suggestName": "【Veelah】VGACSM 41吋 附琴袋・調音器・彈片 合板 雲杉木 木吉他",
+      "slogan": {
+       "now": "",
+       "suggest": "附琴袋＋調音器 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ62-A900K5NUN",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ62-A900K5NUN",
+     "name": "Veelah VGACSM (背帶、彈片、原廠琴袋)",
+     "newName": "【Veelah】VGACSM 41吋 附琴袋・彈片・背帶 合板 雲杉木 木吉他",
+     "stock": 10,
+     "first": "Veelah/VGACSM/VGACSM_f_DEBJ62A900K5NUN.jpg",
+     "extra": "Veelah/VGACSM/VGACSM_x_DEBJ62A900K5NUN.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "原廠琴袋",
+       "彈片",
+       "背帶"
+      ],
+      "backName": "Veelah VGACSM (背帶、彈片、原廠琴袋)",
+      "frontName": "Veelah VGACSM (背帶、彈片、原廠琴袋)",
+      "order": [
+       "品名沒寫 41吋"
+      ],
+      "suggestName": "【Veelah】VGACSM 41吋 附琴袋・彈片・背帶 合板 雲杉木 木吉他",
+      "slogan": {
+       "now": "",
+       "suggest": "附琴袋＋背帶 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ62-A900K5NV2",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ62-A900K5NV2",
+     "name": "Veelah VGACSM-E (導線、彈片、原廠琴袋)",
+     "newName": "【Veelah】VGACSME 41吋 附琴袋・彈片・導線 合板 雲杉木 木吉他 電聲款",
+     "stock": 10,
+     "first": "Veelah/VGACSM/VGACSM_f_DEBJ62A900K5NV2.jpg",
+     "extra": "Veelah/VGACSM/VGACSM_x_DEBJ62A900K5NV2.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "原廠琴袋",
+       "彈片",
+       "導線"
+      ],
+      "backName": "Veelah VGACSM-E (導線、彈片、原廠琴袋)",
+      "frontName": "Veelah VGACSM-E (導線、彈片、原廠琴袋)",
+      "order": [
+       "品名沒寫 41吋"
+      ],
+      "suggestName": "【Veelah】VGACSME 41吋 附琴袋・彈片・導線 合板 雲杉木 木吉他 電聲款",
+      "slogan": {
+       "now": "",
+       "suggest": "附琴袋＋導線 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ62-A900K5NV5",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ62-A900K5NV5",
+     "name": "Veelah VGACSM-E (背帶、彈片、原廠琴袋)",
+     "newName": "【Veelah】VGACSME 41吋 附琴袋・彈片・背帶 合板 雲杉木 木吉他 電聲款",
+     "stock": 10,
+     "first": "Veelah/VGACSM/VGACSM_f_DEBJ62A900K5NV5.jpg",
+     "extra": "Veelah/VGACSM/VGACSM_x_DEBJ62A900K5NV5.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "原廠琴袋",
+       "彈片",
+       "背帶"
+      ],
+      "backName": "Veelah VGACSM-E (背帶、彈片、原廠琴袋)",
+      "frontName": "Veelah VGACSM-E (背帶、彈片、原廠琴袋)",
+      "order": [
+       "品名沒寫 41吋"
+      ],
+      "suggestName": "【Veelah】VGACSME 41吋 附琴袋・彈片・背帶 合板 雲杉木 木吉他 電聲款",
+      "slogan": {
+       "now": "",
+       "suggest": "附琴袋＋背帶 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "MOMO",
+     "id": "13087171",
+     "url": "https://www.momoshop.com.tw/product/13087171",
+     "name": "【Veelah】Veelah VGACSM 合板吉他 插電款(原廠公司貨 贈導線、彈片、原廠琴袋)",
+     "newName": "【Veelah】VGACSME 41吋 附琴袋・彈片・導線 合板 雲杉木 木吉他 電聲款",
+     "stock": 14,
+     "first": "Veelah/VGACSM/VGACSM_f_13087171.jpg",
+     "extra": "Veelah/VGACSM/VGACSM_x_13087171.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "彈片",
+       "導線"
+      ],
+      "order": [
+       "品名沒寫 41吋",
+       "要寫「附」不寫贈／送"
+      ],
+      "suggestName": "【Veelah】VGACSME 41吋 附琴袋・彈片・導線 合板 雲杉木 木吉他 電聲款",
+      "slogan": {
+       "now": "贈導線、彈片、原廠琴袋",
+       "suggest": "附琴袋＋導線 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "MOMO",
+     "id": "13087170",
+     "url": "https://www.momoshop.com.tw/product/13087170",
+     "name": "【Veelah】Veelah VGACSM 合板吉他 插電款(原廠公司貨 贈背帶、彈片、原廠琴袋)",
+     "newName": "【Veelah】VGACSME 41吋 附琴袋・彈片・背帶 合板 雲杉木 木吉他 電聲款",
+     "stock": 4,
+     "first": "Veelah/VGACSM/VGACSM_f_13087170.jpg",
+     "extra": "Veelah/VGACSM/VGACSM_x_13087170.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "彈片",
+       "背帶"
+      ],
+      "order": [
+       "品名沒寫 41吋",
+       "要寫「附」不寫贈／送"
+      ],
+      "suggestName": "【Veelah】VGACSME 41吋 附琴袋・彈片・背帶 合板 雲杉木 木吉他 電聲款",
+      "slogan": {
+       "now": "贈背帶、彈片、原廠琴袋",
+       "suggest": "附琴袋＋背帶 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "MOMO",
+     "id": "13087169",
+     "url": "https://www.momoshop.com.tw/product/13087169",
+     "name": "【Veelah】Veelah VGACSM 合板吉他 插電款(原廠公司貨 贈移調夾、彈片、原廠琴袋)",
+     "newName": "【Veelah】VGACSME 41吋 附琴袋・移調夾・彈片 合板 雲杉木 木吉他 電聲款",
+     "stock": 4,
+     "first": "Veelah/VGACSM/VGACSM_f_13087169.jpg",
+     "extra": "Veelah/VGACSM/VGACSM_x_13087169.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "移調夾",
+       "彈片"
+      ],
+      "order": [
+       "品名沒寫 41吋",
+       "要寫「附」不寫贈／送"
+      ],
+      "suggestName": "【Veelah】VGACSME 41吋 附琴袋・移調夾・彈片 合板 雲杉木 木吉他 電聲款",
+      "slogan": {
+       "now": "贈移調夾、彈片、原廠琴袋",
+       "suggest": "附琴袋＋移調夾 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "MOMO",
+     "id": "13087168",
+     "url": "https://www.momoshop.com.tw/product/13087168",
+     "name": "【Veelah】Veelah VGACSM 合板吉他 插電款(原廠公司貨 贈調音器、彈片、原廠琴袋)",
+     "newName": "【Veelah】VGACSME 41吋 附琴袋・調音器・彈片 合板 雲杉木 木吉他 電聲款",
+     "stock": 4,
+     "first": "Veelah/VGACSM/VGACSM_f_13087168.jpg",
+     "extra": "Veelah/VGACSM/VGACSM_x_13087168.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "彈片"
+      ],
+      "order": [
+       "品名沒寫 41吋",
+       "要寫「附」不寫贈／送"
+      ],
+      "suggestName": "【Veelah】VGACSME 41吋 附琴袋・調音器・彈片 合板 雲杉木 木吉他 電聲款",
+      "slogan": {
+       "now": "贈調音器、彈片、原廠琴袋",
+       "suggest": "附琴袋＋調音器 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "MOMO",
+     "id": "13087167",
+     "url": "https://www.momoshop.com.tw/product/13087167",
+     "name": "【Veelah】Veelah VGACSM 合板吉他 民謠吉他(原廠公司貨 贈移調夾、彈片、原廠琴袋)",
+     "newName": "【Veelah】VGACSM 41吋 附琴袋・移調夾・彈片 合板 雲杉木 木吉他",
+     "stock": 11,
+     "first": "Veelah/VGACSM/VGACSM_f_13087167.jpg",
+     "extra": "Veelah/VGACSM/VGACSM_x_13087167.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "移調夾",
+       "彈片"
+      ],
+      "order": [
+       "品名沒寫 41吋",
+       "要寫「附」不寫贈／送"
+      ],
+      "suggestName": "【Veelah】VGACSM 41吋 附琴袋・移調夾・彈片 合板 雲杉木 木吉他",
+      "slogan": {
+       "now": "贈移調夾、彈片、原廠琴袋",
+       "suggest": "附琴袋＋移調夾 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "MOMO",
+     "id": "13087166",
+     "url": "https://www.momoshop.com.tw/product/13087166",
+     "name": "【Veelah】Veelah VGACSM 合板吉他 民謠吉他(原廠公司貨 贈背帶、彈片、原廠琴袋)",
+     "newName": "【Veelah】VGACSM 41吋 附琴袋・彈片・背帶 合板 雲杉木 木吉他",
+     "stock": 12,
+     "first": "Veelah/VGACSM/VGACSM_f_13087166.jpg",
+     "extra": "Veelah/VGACSM/VGACSM_x_13087166.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "彈片",
+       "背帶"
+      ],
+      "order": [
+       "品名沒寫 41吋",
+       "要寫「附」不寫贈／送"
+      ],
+      "suggestName": "【Veelah】VGACSM 41吋 附琴袋・彈片・背帶 合板 雲杉木 木吉他",
+      "slogan": {
+       "now": "贈背帶、彈片、原廠琴袋",
+       "suggest": "附琴袋＋背帶 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "MOMO",
+     "id": "13087165",
+     "url": "https://www.momoshop.com.tw/product/13087165",
+     "name": "【Veelah】Veelah VGACSM 合板吉他 民謠吉他(原廠公司貨 贈調音器、彈片、原廠琴袋)",
+     "newName": "【Veelah】VGACSM 41吋 附琴袋・調音器・彈片 合板 雲杉木 木吉他",
+     "stock": 19,
+     "first": "Veelah/VGACSM/VGACSM_f_13087165.jpg",
+     "extra": "Veelah/VGACSM/VGACSM_x_13087165.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "彈片"
+      ],
+      "order": [
+       "品名沒寫 41吋",
+       "要寫「附」不寫贈／送"
+      ],
+      "suggestName": "【Veelah】VGACSM 41吋 附琴袋・調音器・彈片 合板 雲杉木 木吉他",
+      "slogan": {
+       "now": "贈調音器、彈片、原廠琴袋",
+       "suggest": "附琴袋＋調音器 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "MOMO",
+     "id": "12480868",
+     "url": "https://www.momoshop.com.tw/product/12480868",
+     "name": "【Veelah】VGACSM 雲杉合版系列 41吋 木吉他(原廠公司貨 商品皆有保固一年)",
+     "newName": "【Veelah】VGACSM 41吋 合板 雲杉木 木吉他",
+     "stock": 20,
+     "first": "",
+     "extra": "",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [],
+      "extras": [],
+      "order": [],
+      "suggestName": "【Veelah】VGACSM 41吋 合板 雲杉木 木吉他",
+      "slogan": {
+       "now": "Veelah 合版雲杉木系列",
+       "suggest": "新手入門首選 好彈好上手"
+      }
+     }
+    }
+   ],
+   "variants": [],
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
+  },
+  {
+   "key": "Veelah|VOSM",
+   "brand": "Veelah",
+   "model": "VOSM",
+   "style": "晨光咖啡館",
+   "file": "VOSM",
+   "main": 6,
+   "images": [
+    {
+     "src": "Veelah/VOSM/VOSM_m01.jpg",
+     "label": "主圖"
+    },
+    {
+     "src": "Veelah/VOSM/VOSM_m02.jpg",
+     "label": "白底"
+    },
+    {
+     "src": "Veelah/VOSM/VOSM_m03.jpg",
+     "label": "三大重點"
+    },
+    {
+     "src": "Veelah/VOSM/VOSM_m04.jpg",
+     "label": "細節"
+    },
+    {
+     "src": "Veelah/VOSM/VOSM_m05.jpg",
+     "label": "內容物"
+    },
+    {
+     "src": "Veelah/VOSM/VOSM_m06.jpg",
+     "label": "規格"
+    },
+    {
+     "src": "Veelah/VOSM/VOSM_i01.jpg",
+     "label": "內文 01"
+    },
+    {
+     "src": "Veelah/VOSM/VOSM_i02.jpg",
+     "label": "內文 02"
+    },
+    {
+     "src": "Veelah/VOSM/VOSM_i03.jpg",
+     "label": "內文 03"
+    },
+    {
+     "src": "Veelah/VOSM/VOSM_i04.jpg",
+     "label": "內文 04"
+    },
+    {
+     "src": "Veelah/VOSM/VOSM_i05.jpg",
+     "label": "內文 05"
+    },
+    {
+     "src": "Veelah/VOSM/VOSM_i06.jpg",
+     "label": "內文 06"
+    },
+    {
+     "src": "Veelah/VOSM/VOSM_i07.jpg",
+     "label": "內文 07"
+    },
+    {
+     "src": "Veelah/VOSM/VOSM_i08.jpg",
+     "label": "內文 08"
+    },
+    {
+     "src": "Veelah/VOSM/VOSM_i09.jpg",
+     "label": "內文 09"
+    },
+    {
+     "src": "Veelah/VOSM/VOSM_i10.jpg",
+     "label": "內文 10"
+    },
+    {
+     "src": "Veelah/VOSM/VOSM_i11.jpg",
+     "label": "內文 11"
+    },
+    {
+     "src": "Veelah/VOSM/VOSM_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "Veelah/VOSM/VOSM_i13.jpg",
+     "label": "內文 13"
+    },
+    {
+     "src": "Veelah/VOSM/VOSM_i14.jpg",
+     "label": "內文 14"
+    }
+   ],
+   "listings": [
+    {
+     "pf": "PChome",
+     "id": "DEBJ3L-A900K5GKB",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900K5GKB",
+     "name": "Veelah VOSM (背帶、彈片、原廠琴袋)",
+     "newName": "【Veelah】VOSM 41吋 附琴袋・彈片・背帶 合板 雲杉木 木吉他",
+     "stock": 10,
+     "first": "Veelah/VOSM/VOSM_f_DEBJ3LA900K5GKB.jpg",
+     "extra": "Veelah/VOSM/VOSM_x_DEBJ3LA900K5GKB.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "原廠琴袋",
+       "彈片",
+       "背帶"
+      ],
+      "backName": "Veelah VOSM (背帶、彈片、原廠琴袋)",
+      "frontName": "Veelah VOSM (背帶、彈片、原廠琴袋)",
+      "order": [
+       "品名沒寫 41吋"
+      ],
+      "suggestName": "【Veelah】VOSM 41吋 附琴袋・彈片・背帶 合板 雲杉木 木吉他",
+      "slogan": {
+       "now": "精準、細膩，完美貼合你的彈奏靈魂",
+       "suggest": "附琴袋＋背帶 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ3L-A900K5GKJ",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900K5GKJ",
+     "name": "Veelah VOSM (調音器、彈片、原廠琴袋)",
+     "newName": "【Veelah】VOSM 41吋 附琴袋・調音器・彈片 合板 雲杉木 木吉他",
+     "stock": 10,
+     "first": "Veelah/VOSM/VOSM_f_DEBJ3LA900K5GKJ.jpg",
+     "extra": "Veelah/VOSM/VOSM_x_DEBJ3LA900K5GKJ.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "彈片"
+      ],
+      "backName": "Veelah VOSM (調音器、彈片、原廠琴袋)",
+      "frontName": "Veelah VOSM (調音器、彈片、原廠琴袋)",
+      "order": [
+       "品名沒寫 41吋"
+      ],
+      "suggestName": "【Veelah】VOSM 41吋 附琴袋・調音器・彈片 合板 雲杉木 木吉他",
+      "slogan": {
+       "now": "精準、細膩，完美貼合你的彈奏靈魂",
+       "suggest": "附琴袋＋調音器 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ3L-A900K5GLX",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900K5GLX",
+     "name": "Veelah VOSM (移調夾、彈片、原廠琴袋)",
+     "newName": "【Veelah】VOSM 41吋 附琴袋・移調夾・彈片 合板 雲杉木 木吉他",
+     "stock": 10,
+     "first": "Veelah/VOSM/VOSM_f_DEBJ3LA900K5GLX.jpg",
+     "extra": "Veelah/VOSM/VOSM_x_DEBJ3LA900K5GLX.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "原廠琴袋",
+       "移調夾",
+       "彈片"
+      ],
+      "backName": "Veelah VOSM (移調夾、彈片、原廠琴袋)",
+      "frontName": "Veelah VOSM (移調夾、彈片、原廠琴袋)",
+      "order": [
+       "品名沒寫 41吋"
+      ],
+      "suggestName": "【Veelah】VOSM 41吋 附琴袋・移調夾・彈片 合板 雲杉木 木吉他",
+      "slogan": {
+       "now": "精準、細膩，完美貼合你的彈奏靈魂",
+       "suggest": "附琴袋＋移調夾 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ3L-A900K5GNU",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900K5GNU",
+     "name": "Veelah VOSME (移調夾、彈片、原廠琴袋)",
+     "newName": "【Veelah】VOSME 41吋 附琴袋・移調夾・彈片 合板 雲杉木 木吉他 電聲款",
+     "stock": 10,
+     "first": "Veelah/VOSM/VOSM_f_DEBJ3LA900K5GNU.jpg",
+     "extra": "Veelah/VOSM/VOSM_x_DEBJ3LA900K5GNU.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "原廠琴袋",
+       "移調夾",
+       "彈片"
+      ],
+      "backName": "Veelah VOSME (移調夾、彈片、原廠琴袋)",
+      "frontName": "Veelah VOSME (移調夾、彈片、原廠琴袋)",
+      "order": [
+       "品名沒寫 41吋"
+      ],
+      "suggestName": "【Veelah】VOSME 41吋 附琴袋・移調夾・彈片 合板 雲杉木 木吉他 電聲款",
+      "slogan": {
+       "now": "從房間到舞台，完美釋放你的音樂動態",
+       "suggest": "附琴袋＋移調夾 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ3L-A900K5GNX",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900K5GNX",
+     "name": "Veelah VOSME (調音器、彈片、原廠琴袋)",
+     "newName": "【Veelah】VOSME 41吋 附琴袋・調音器・彈片 合板 雲杉木 木吉他 電聲款",
+     "stock": 10,
+     "first": "Veelah/VOSM/VOSM_f_DEBJ3LA900K5GNX.jpg",
+     "extra": "Veelah/VOSM/VOSM_x_DEBJ3LA900K5GNX.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "彈片"
+      ],
+      "backName": "Veelah VOSME (調音器、彈片、原廠琴袋)",
+      "frontName": "Veelah VOSME (調音器、彈片、原廠琴袋)",
+      "order": [
+       "品名沒寫 41吋"
+      ],
+      "suggestName": "【Veelah】VOSME 41吋 附琴袋・調音器・彈片 合板 雲杉木 木吉他 電聲款",
+      "slogan": {
+       "now": "從房間到舞台，完美釋放你的音樂動態",
+       "suggest": "附琴袋＋調音器 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ3L-A900K5GO0",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900K5GO0",
+     "name": "Veelah VOSME (導線、彈片、原廠琴袋)",
+     "newName": "【Veelah】VOSME 41吋 附琴袋・彈片・導線 合板 雲杉木 木吉他 電聲款",
+     "stock": 10,
+     "first": "Veelah/VOSM/VOSM_f_DEBJ3LA900K5GO0.jpg",
+     "extra": "Veelah/VOSM/VOSM_x_DEBJ3LA900K5GO0.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "原廠琴袋",
+       "彈片",
+       "導線"
+      ],
+      "backName": "Veelah VOSME (導線、彈片、原廠琴袋)",
+      "frontName": "Veelah VOSME (導線、彈片、原廠琴袋)",
+      "order": [
+       "品名沒寫 41吋"
+      ],
+      "suggestName": "【Veelah】VOSME 41吋 附琴袋・彈片・導線 合板 雲杉木 木吉他 電聲款",
+      "slogan": {
+       "now": "從房間到舞台，完美釋放你的音樂動態",
+       "suggest": "附琴袋＋導線 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ3L-A900K5GO3",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900K5GO3",
+     "name": "Veelah VOSME (背帶、彈片、原廠琴袋)",
+     "newName": "【Veelah】VOSME 41吋 附琴袋・彈片・背帶 合板 雲杉木 木吉他 電聲款",
+     "stock": 10,
+     "first": "Veelah/VOSM/VOSM_f_DEBJ3LA900K5GO3.jpg",
+     "extra": "Veelah/VOSM/VOSM_x_DEBJ3LA900K5GO3.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "原廠琴袋",
+       "彈片",
+       "背帶"
+      ],
+      "backName": "Veelah VOSME (背帶、彈片、原廠琴袋)",
+      "frontName": "Veelah VOSME (背帶、彈片、原廠琴袋)",
+      "order": [
+       "品名沒寫 41吋"
+      ],
+      "suggestName": "【Veelah】VOSME 41吋 附琴袋・彈片・背帶 合板 雲杉木 木吉他 電聲款",
+      "slogan": {
+       "now": "從房間到舞台，完美釋放你的音樂動態",
+       "suggest": "附琴袋＋背帶 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "MOMO",
+     "id": "13106080",
+     "url": "https://www.momoshop.com.tw/product/13106080",
+     "name": "【Veelah】Veelah VOSM 合板吉他 插電款(原廠公司貨 贈導線、彈片、原廠琴袋)",
+     "newName": "【Veelah】VOSME 41吋 附琴袋・彈片・導線 合板 雲杉木 木吉他 電聲款",
+     "stock": 5,
+     "first": "Veelah/VOSM/VOSM_f_13106080.jpg",
+     "extra": "Veelah/VOSM/VOSM_x_13106080.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "彈片",
+       "導線"
+      ],
+      "order": [
+       "品名沒寫 41吋",
+       "要寫「附」不寫贈／送"
+      ],
+      "suggestName": "【Veelah】VOSME 41吋 附琴袋・彈片・導線 合板 雲杉木 木吉他 電聲款",
+      "slogan": {
+       "now": "贈導線、彈片、原廠琴袋",
+       "suggest": "附琴袋＋導線 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "MOMO",
+     "id": "13106079",
+     "url": "https://www.momoshop.com.tw/product/13106079",
+     "name": "【Veelah】Veelah VOSM 合板吉他 插電款(原廠公司貨 贈背帶、彈片、原廠琴袋)",
+     "newName": "【Veelah】VOSME 41吋 附琴袋・彈片・背帶 合板 雲杉木 木吉他 電聲款",
+     "stock": 5,
+     "first": "Veelah/VOSM/VOSM_f_13106079.jpg",
+     "extra": "Veelah/VOSM/VOSM_x_13106079.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "彈片",
+       "背帶"
+      ],
+      "order": [
+       "品名沒寫 41吋",
+       "要寫「附」不寫贈／送"
+      ],
+      "suggestName": "【Veelah】VOSME 41吋 附琴袋・彈片・背帶 合板 雲杉木 木吉他 電聲款",
+      "slogan": {
+       "now": "贈背帶、彈片、原廠琴袋",
+       "suggest": "附琴袋＋背帶 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "MOMO",
+     "id": "13106078",
+     "url": "https://www.momoshop.com.tw/product/13106078",
+     "name": "【Veelah】Veelah VOSM 合板吉他 插電款(原廠公司貨 贈移調夾、彈片、原廠琴袋)",
+     "newName": "【Veelah】VOSME 41吋 附琴袋・移調夾・彈片 合板 雲杉木 木吉他 電聲款",
+     "stock": 5,
+     "first": "Veelah/VOSM/VOSM_f_13106078.jpg",
+     "extra": "Veelah/VOSM/VOSM_x_13106078.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "移調夾",
+       "彈片"
+      ],
+      "order": [
+       "品名沒寫 41吋",
+       "要寫「附」不寫贈／送"
+      ],
+      "suggestName": "【Veelah】VOSME 41吋 附琴袋・移調夾・彈片 合板 雲杉木 木吉他 電聲款",
+      "slogan": {
+       "now": "贈移調夾、彈片、原廠琴袋",
+       "suggest": "附琴袋＋移調夾 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "MOMO",
+     "id": "13106077",
+     "url": "https://www.momoshop.com.tw/product/13106077",
+     "name": "【Veelah】Veelah VOSM 合板吉他 插電款(原廠公司貨 贈調音器、彈片、原廠琴袋)",
+     "newName": "【Veelah】VOSME 41吋 附琴袋・調音器・彈片 合板 雲杉木 木吉他 電聲款",
+     "stock": 5,
+     "first": "Veelah/VOSM/VOSM_f_13106077.jpg",
+     "extra": "Veelah/VOSM/VOSM_x_13106077.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "彈片"
+      ],
+      "order": [
+       "品名沒寫 41吋",
+       "要寫「附」不寫贈／送"
+      ],
+      "suggestName": "【Veelah】VOSME 41吋 附琴袋・調音器・彈片 合板 雲杉木 木吉他 電聲款",
+      "slogan": {
+       "now": "贈調音器、彈片、原廠琴袋",
+       "suggest": "附琴袋＋調音器 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "MOMO",
+     "id": "13106076",
+     "url": "https://www.momoshop.com.tw/product/13106076",
+     "name": "【Veelah】Veelah VOSM 合板吉他 民謠吉他(原廠公司貨 贈背帶、彈片、原廠琴袋)",
+     "newName": "【Veelah】VOSM 41吋 附琴袋・彈片・背帶 合板 雲杉木 木吉他",
+     "stock": 5,
+     "first": "Veelah/VOSM/VOSM_f_13106076.jpg",
+     "extra": "Veelah/VOSM/VOSM_x_13106076.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "彈片",
+       "背帶"
+      ],
+      "order": [
+       "品名沒寫 41吋",
+       "要寫「附」不寫贈／送"
+      ],
+      "suggestName": "【Veelah】VOSM 41吋 附琴袋・彈片・背帶 合板 雲杉木 木吉他",
+      "slogan": {
+       "now": "贈背帶、彈片、原廠琴袋",
+       "suggest": "附琴袋＋背帶 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "MOMO",
+     "id": "13106075",
+     "url": "https://www.momoshop.com.tw/product/13106075",
+     "name": "【Veelah】Veelah VOSM 合板吉他 民謠吉他(原廠公司貨 贈移調夾、彈片、原廠琴袋)",
+     "newName": "【Veelah】VOSM 41吋 附琴袋・移調夾・彈片 合板 雲杉木 木吉他",
+     "stock": 5,
+     "first": "Veelah/VOSM/VOSM_f_13106075.jpg",
+     "extra": "Veelah/VOSM/VOSM_x_13106075.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "移調夾",
+       "彈片"
+      ],
+      "order": [
+       "品名沒寫 41吋",
+       "要寫「附」不寫贈／送"
+      ],
+      "suggestName": "【Veelah】VOSM 41吋 附琴袋・移調夾・彈片 合板 雲杉木 木吉他",
+      "slogan": {
+       "now": "贈移調夾、彈片、原廠琴袋",
+       "suggest": "附琴袋＋移調夾 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "MOMO",
+     "id": "13106074",
+     "url": "https://www.momoshop.com.tw/product/13106074",
+     "name": "【Veelah】Veelah VOSM 合板吉他 民謠吉他(原廠公司貨 贈調音器、彈片、原廠琴袋)",
+     "newName": "【Veelah】VOSM 41吋 附琴袋・調音器・彈片 合板 雲杉木 木吉他",
+     "stock": 5,
+     "first": "Veelah/VOSM/VOSM_f_13106074.jpg",
+     "extra": "Veelah/VOSM/VOSM_x_13106074.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "彈片"
+      ],
+      "order": [
+       "品名沒寫 41吋",
+       "要寫「附」不寫贈／送"
+      ],
+      "suggestName": "【Veelah】VOSM 41吋 附琴袋・調音器・彈片 合板 雲杉木 木吉他",
+      "slogan": {
+       "now": "贈調音器、彈片、原廠琴袋",
+       "suggest": "附琴袋＋調音器 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "MOMO",
+     "id": "12480873",
+     "url": "https://www.momoshop.com.tw/product/12480873",
+     "name": "【Veelah】VOSM 桃花心合版系列 41吋 木吉他(原廠公司貨 商品皆有保固一年)",
+     "newName": "【Veelah】VOSM 41吋 合板 雲杉木 木吉他",
+     "stock": 5,
+     "first": "",
+     "extra": "",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [],
+      "extras": [],
+      "order": [],
+      "suggestName": "【Veelah】VOSM 41吋 合板 雲杉木 木吉他",
+      "slogan": {
+       "now": "Veelah 合版桃花心木系列",
+       "suggest": "新手入門首選 好彈好上手"
+      }
+     }
+    }
+   ],
+   "variants": [],
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
+  },
+  {
+   "key": "Veelah|VOMM",
+   "brand": "Veelah",
+   "model": "VOMM",
+   "style": "深色木質工作室",
+   "file": "VOMM",
+   "main": 6,
+   "images": [
+    {
+     "src": "Veelah/VOMM/VOMM_m01.jpg",
+     "label": "主圖"
+    },
+    {
+     "src": "Veelah/VOMM/VOMM_m02.jpg",
+     "label": "白底"
+    },
+    {
+     "src": "Veelah/VOMM/VOMM_m03.jpg",
+     "label": "三大重點"
+    },
+    {
+     "src": "Veelah/VOMM/VOMM_m04.jpg",
+     "label": "細節"
+    },
+    {
+     "src": "Veelah/VOMM/VOMM_m05.jpg",
+     "label": "內容物"
+    },
+    {
+     "src": "Veelah/VOMM/VOMM_m06.jpg",
+     "label": "規格"
+    },
+    {
+     "src": "Veelah/VOMM/VOMM_i01.jpg",
+     "label": "內文 01"
+    },
+    {
+     "src": "Veelah/VOMM/VOMM_i02.jpg",
+     "label": "內文 02"
+    },
+    {
+     "src": "Veelah/VOMM/VOMM_i03.jpg",
+     "label": "內文 03"
+    },
+    {
+     "src": "Veelah/VOMM/VOMM_i04.jpg",
+     "label": "內文 04"
+    },
+    {
+     "src": "Veelah/VOMM/VOMM_i05.jpg",
+     "label": "內文 05"
+    },
+    {
+     "src": "Veelah/VOMM/VOMM_i06.jpg",
+     "label": "內文 06"
+    },
+    {
+     "src": "Veelah/VOMM/VOMM_i07.jpg",
+     "label": "內文 07"
+    },
+    {
+     "src": "Veelah/VOMM/VOMM_i08.jpg",
+     "label": "內文 08"
+    },
+    {
+     "src": "Veelah/VOMM/VOMM_i09.jpg",
+     "label": "內文 09"
+    },
+    {
+     "src": "Veelah/VOMM/VOMM_i10.jpg",
+     "label": "內文 10"
+    },
+    {
+     "src": "Veelah/VOMM/VOMM_i11.jpg",
+     "label": "內文 11"
+    },
+    {
+     "src": "Veelah/VOMM/VOMM_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "Veelah/VOMM/VOMM_i13.jpg",
+     "label": "內文 13"
+    },
+    {
+     "src": "Veelah/VOMM/VOMM_i14.jpg",
+     "label": "內文 14"
+    }
+   ],
+   "listings": [
+    {
+     "pf": "PChome",
+     "id": "DEBJ3L-A900K5F8Y",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900K5F8Y",
+     "name": "Veelah VOMM (移調夾、彈片、原廠琴袋)",
+     "newName": "【Veelah】VOMM 41吋 附琴袋・移調夾・彈片 合板 桃花心木 木吉他",
+     "stock": 9,
+     "first": "Veelah/VOMM/VOMM_f_DEBJ3LA900K5F8Y.jpg",
+     "extra": "Veelah/VOMM/VOMM_x_DEBJ3LA900K5F8Y.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "原廠琴袋",
+       "移調夾",
+       "彈片"
+      ],
+      "backName": "Veelah VOMM (移調夾、彈片、原廠琴袋)",
+      "frontName": "Veelah VOMM (移調夾、彈片、原廠琴袋)",
+      "order": [
+       "品名沒寫 41吋"
+      ],
+      "suggestName": "【Veelah】VOMM 41吋 附琴袋・移調夾・彈片 合板 桃花心木 木吉他",
+      "slogan": {
+       "now": "精準、細膩，完美貼合你的彈奏靈魂",
+       "suggest": "附琴袋＋移調夾 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ3L-A900K5FGH",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900K5FGH",
+     "name": "Veelah VOMM (調音器、彈片、原廠琴袋)",
+     "newName": "【Veelah】VOMM 41吋 附琴袋・調音器・彈片 合板 桃花心木 木吉他",
+     "stock": 9,
+     "first": "Veelah/VOMM/VOMM_f_DEBJ3LA900K5FGH.jpg",
+     "extra": "Veelah/VOMM/VOMM_x_DEBJ3LA900K5FGH.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "彈片"
+      ],
+      "backName": "Veelah VOMM (調音器、彈片、原廠琴袋)",
+      "frontName": "Veelah VOMM (調音器、彈片、原廠琴袋)",
+      "order": [
+       "品名沒寫 41吋"
+      ],
+      "suggestName": "【Veelah】VOMM 41吋 附琴袋・調音器・彈片 合板 桃花心木 木吉他",
+      "slogan": {
+       "now": "精準、細膩，完美貼合你的彈奏靈魂",
+       "suggest": "附琴袋＋調音器 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ3L-A900K5FLH",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900K5FLH",
+     "name": "Veelah VOMM (背帶、彈片、原廠琴袋)",
+     "newName": "【Veelah】VOMM 41吋 附琴袋・彈片・背帶 合板 桃花心木 木吉他",
+     "stock": 10,
+     "first": "Veelah/VOMM/VOMM_f_DEBJ3LA900K5FLH.jpg",
+     "extra": "Veelah/VOMM/VOMM_x_DEBJ3LA900K5FLH.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "原廠琴袋",
+       "彈片",
+       "背帶"
+      ],
+      "backName": "Veelah VOMM (背帶、彈片、原廠琴袋)",
+      "frontName": "Veelah VOMM (背帶、彈片、原廠琴袋)",
+      "order": [
+       "品名沒寫 41吋"
+      ],
+      "suggestName": "【Veelah】VOMM 41吋 附琴袋・彈片・背帶 合板 桃花心木 木吉他",
+      "slogan": {
+       "now": "精準、細膩，完美貼合你的彈奏靈魂",
+       "suggest": "附琴袋＋背帶 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ3L-A900K5FME",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900K5FME",
+     "name": "Veelah VOMME (背帶、彈片、原廠琴袋)",
+     "newName": "【Veelah】VOMME 41吋 附琴袋・彈片・背帶 合板 桃花心木 木吉他 電聲款",
+     "stock": 10,
+     "first": "Veelah/VOMM/VOMM_f_DEBJ3LA900K5FME.jpg",
+     "extra": "Veelah/VOMM/VOMM_x_DEBJ3LA900K5FME.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "原廠琴袋",
+       "彈片",
+       "背帶"
+      ],
+      "backName": "Veelah VOMME (背帶、彈片、原廠琴袋)",
+      "frontName": "Veelah VOMME (背帶、彈片、原廠琴袋)",
+      "order": [
+       "品名沒寫 41吋"
+      ],
+      "suggestName": "【Veelah】VOMME 41吋 附琴袋・彈片・背帶 合板 桃花心木 木吉他 電聲款",
+      "slogan": {
+       "now": "從房間到舞台，完美釋放你的音樂動態",
+       "suggest": "附琴袋＋背帶 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ3L-A900K5FOY",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900K5FOY",
+     "name": "Veelah VOMME (導線、彈片、原廠琴袋)",
+     "newName": "【Veelah】VOMME 41吋 附琴袋・彈片・導線 合板 桃花心木 木吉他 電聲款",
+     "stock": 10,
+     "first": "Veelah/VOMM/VOMM_f_DEBJ3LA900K5FOY.jpg",
+     "extra": "Veelah/VOMM/VOMM_x_DEBJ3LA900K5FOY.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "原廠琴袋",
+       "彈片",
+       "導線"
+      ],
+      "backName": "Veelah VOMME (導線、彈片、原廠琴袋)",
+      "frontName": "Veelah VOMME (導線、彈片、原廠琴袋)",
+      "order": [
+       "品名沒寫 41吋"
+      ],
+      "suggestName": "【Veelah】VOMME 41吋 附琴袋・彈片・導線 合板 桃花心木 木吉他 電聲款",
+      "slogan": {
+       "now": "從房間到舞台，完美釋放你的音樂動態",
+       "suggest": "附琴袋＋導線 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ3L-A900K5FPP",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900K5FPP",
+     "name": "Veelah VOMME (調音器、彈片、原廠琴袋)",
+     "newName": "【Veelah】VOMME 41吋 附琴袋・調音器・彈片 合板 桃花心木 木吉他 電聲款",
+     "stock": 10,
+     "first": "Veelah/VOMM/VOMM_f_DEBJ3LA900K5FPP.jpg",
+     "extra": "Veelah/VOMM/VOMM_x_DEBJ3LA900K5FPP.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "彈片"
+      ],
+      "backName": "Veelah VOMME (調音器、彈片、原廠琴袋)",
+      "frontName": "Veelah VOMME (調音器、彈片、原廠琴袋)",
+      "order": [
+       "品名沒寫 41吋"
+      ],
+      "suggestName": "【Veelah】VOMME 41吋 附琴袋・調音器・彈片 合板 桃花心木 木吉他 電聲款",
+      "slogan": {
+       "now": "從房間到舞台，完美釋放你的音樂動態",
+       "suggest": "附琴袋＋調音器 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ3L-A900K5FQM",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900K5FQM",
+     "name": "Veelah VOMME (移調夾、彈片、原廠琴袋)",
+     "newName": "【Veelah】VOMME 41吋 附琴袋・移調夾・彈片 合板 桃花心木 木吉他 電聲款",
+     "stock": 10,
+     "first": "Veelah/VOMM/VOMM_f_DEBJ3LA900K5FQM.jpg",
+     "extra": "Veelah/VOMM/VOMM_x_DEBJ3LA900K5FQM.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "原廠琴袋",
+       "移調夾",
+       "彈片"
+      ],
+      "backName": "Veelah VOMME (移調夾、彈片、原廠琴袋)",
+      "frontName": "Veelah VOMME (移調夾、彈片、原廠琴袋)",
+      "order": [
+       "品名沒寫 41吋"
+      ],
+      "suggestName": "【Veelah】VOMME 41吋 附琴袋・移調夾・彈片 合板 桃花心木 木吉他 電聲款",
+      "slogan": {
+       "now": "從房間到舞台，完美釋放你的音樂動態",
+       "suggest": "附琴袋＋移調夾 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "MOMO",
+     "id": "13109602",
+     "url": "https://www.momoshop.com.tw/product/13109602",
+     "name": "【Veelah】Veelah VOMM 合板吉他 插電款(原廠公司貨 贈導線、彈片、原廠琴袋)",
+     "newName": "【Veelah】VOMME 41吋 附琴袋・彈片・導線 合板 桃花心木 木吉他 電聲款",
+     "stock": 5,
+     "first": "Veelah/VOMM/VOMM_f_13109602.jpg",
+     "extra": "Veelah/VOMM/VOMM_x_13109602.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "彈片",
+       "導線"
+      ],
+      "order": [
+       "品名沒寫 41吋",
+       "要寫「附」不寫贈／送"
+      ],
+      "suggestName": "【Veelah】VOMME 41吋 附琴袋・彈片・導線 合板 桃花心木 木吉他 電聲款",
+      "slogan": {
+       "now": "贈導線、彈片、原廠琴袋",
+       "suggest": "附琴袋＋導線 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "MOMO",
+     "id": "13109601",
+     "url": "https://www.momoshop.com.tw/product/13109601",
+     "name": "【Veelah】Veelah VOMM 合板吉他 插電款(原廠公司貨 贈背帶、彈片、原廠琴袋)",
+     "newName": "【Veelah】VOMME 41吋 附琴袋・彈片・背帶 合板 桃花心木 木吉他 電聲款",
+     "stock": 5,
+     "first": "Veelah/VOMM/VOMM_f_13109601.jpg",
+     "extra": "Veelah/VOMM/VOMM_x_13109601.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "彈片",
+       "背帶"
+      ],
+      "order": [
+       "品名沒寫 41吋",
+       "要寫「附」不寫贈／送"
+      ],
+      "suggestName": "【Veelah】VOMME 41吋 附琴袋・彈片・背帶 合板 桃花心木 木吉他 電聲款",
+      "slogan": {
+       "now": "贈背帶、彈片、原廠琴袋",
+       "suggest": "附琴袋＋背帶 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "MOMO",
+     "id": "13109600",
+     "url": "https://www.momoshop.com.tw/product/13109600",
+     "name": "【Veelah】Veelah VOMM 合板吉他 插電款(原廠公司貨 贈移調夾、彈片、原廠琴袋)",
+     "newName": "【Veelah】VOMME 41吋 附琴袋・移調夾・彈片 合板 桃花心木 木吉他 電聲款",
+     "stock": 5,
+     "first": "Veelah/VOMM/VOMM_f_13109600.jpg",
+     "extra": "Veelah/VOMM/VOMM_x_13109600.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "移調夾",
+       "彈片"
+      ],
+      "order": [
+       "品名沒寫 41吋",
+       "要寫「附」不寫贈／送"
+      ],
+      "suggestName": "【Veelah】VOMME 41吋 附琴袋・移調夾・彈片 合板 桃花心木 木吉他 電聲款",
+      "slogan": {
+       "now": "贈移調夾、彈片、原廠琴袋",
+       "suggest": "附琴袋＋移調夾 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "MOMO",
+     "id": "13109599",
+     "url": "https://www.momoshop.com.tw/product/13109599",
+     "name": "【Veelah】Veelah VOMM 合板吉他 插電款(原廠公司貨 贈調音器、彈片、原廠琴袋)",
+     "newName": "【Veelah】VOMME 41吋 附琴袋・調音器・彈片 合板 桃花心木 木吉他 電聲款",
+     "stock": 5,
+     "first": "Veelah/VOMM/VOMM_f_13109599.jpg",
+     "extra": "Veelah/VOMM/VOMM_x_13109599.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "彈片"
+      ],
+      "order": [
+       "品名沒寫 41吋",
+       "要寫「附」不寫贈／送"
+      ],
+      "suggestName": "【Veelah】VOMME 41吋 附琴袋・調音器・彈片 合板 桃花心木 木吉他 電聲款",
+      "slogan": {
+       "now": "贈調音器、彈片、原廠琴袋",
+       "suggest": "附琴袋＋調音器 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "MOMO",
+     "id": "13109598",
+     "url": "https://www.momoshop.com.tw/product/13109598",
+     "name": "【Veelah】Veelah VOMM 合板吉他 民謠吉他(原廠公司貨 贈背帶、彈片、原廠琴袋)",
+     "newName": "【Veelah】VOMM 41吋 附琴袋・彈片・背帶 合板 桃花心木 木吉他",
+     "stock": 5,
+     "first": "Veelah/VOMM/VOMM_f_13109598.jpg",
+     "extra": "Veelah/VOMM/VOMM_x_13109598.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "彈片",
+       "背帶"
+      ],
+      "order": [
+       "品名沒寫 41吋",
+       "要寫「附」不寫贈／送"
+      ],
+      "suggestName": "【Veelah】VOMM 41吋 附琴袋・彈片・背帶 合板 桃花心木 木吉他",
+      "slogan": {
+       "now": "贈背帶、彈片、原廠琴袋",
+       "suggest": "附琴袋＋背帶 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "MOMO",
+     "id": "13109597",
+     "url": "https://www.momoshop.com.tw/product/13109597",
+     "name": "【Veelah】Veelah VOMM 合板吉他 民謠吉他(原廠公司貨 贈調音器、彈片、原廠琴袋)",
+     "newName": "【Veelah】VOMM 41吋 附琴袋・調音器・彈片 合板 桃花心木 木吉他",
+     "stock": 3,
+     "first": "Veelah/VOMM/VOMM_f_13109597.jpg",
+     "extra": "Veelah/VOMM/VOMM_x_13109597.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "彈片"
+      ],
+      "order": [
+       "品名沒寫 41吋",
+       "要寫「附」不寫贈／送"
+      ],
+      "suggestName": "【Veelah】VOMM 41吋 附琴袋・調音器・彈片 合板 桃花心木 木吉他",
+      "slogan": {
+       "now": "贈調音器、彈片、原廠琴袋",
+       "suggest": "附琴袋＋調音器 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "MOMO",
+     "id": "13109596",
+     "url": "https://www.momoshop.com.tw/product/13109596",
+     "name": "【Veelah】Veelah VOMM 合板吉他 民謠吉他(原廠公司貨 贈移調夾、彈片、原廠琴袋)",
+     "newName": "【Veelah】VOMM 41吋 附琴袋・移調夾・彈片 合板 桃花心木 木吉他",
+     "stock": 4,
+     "first": "Veelah/VOMM/VOMM_f_13109596.jpg",
+     "extra": "Veelah/VOMM/VOMM_x_13109596.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "移調夾",
+       "彈片"
+      ],
+      "order": [
+       "品名沒寫 41吋",
+       "要寫「附」不寫贈／送"
+      ],
+      "suggestName": "【Veelah】VOMM 41吋 附琴袋・移調夾・彈片 合板 桃花心木 木吉他",
+      "slogan": {
+       "now": "贈移調夾、彈片、原廠琴袋",
+       "suggest": "附琴袋＋移調夾 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "MOMO",
+     "id": "12480872",
+     "url": "https://www.momoshop.com.tw/product/12480872",
+     "name": "【Veelah】VOMM 桃花心合版系列 41吋 木吉他(原廠公司貨 商品皆有保固一年)",
+     "newName": "【Veelah】VOMM 41吋 合板 桃花心木 木吉他",
+     "stock": 10,
+     "first": "",
+     "extra": "",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [],
+      "extras": [],
+      "order": [],
+      "suggestName": "【Veelah】VOMM 41吋 合板 桃花心木 木吉他",
+      "slogan": {
+       "now": "Veelah 合版桃花心木系列",
+       "suggest": "新手入門首選 好彈好上手"
+      }
+     }
+    }
+   ],
+   "variants": [],
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
+  },
+  {
+   "key": "Veelah|VGACMM",
+   "brand": "Veelah",
+   "model": "VGACMM",
+   "style": "深色木質工作室",
+   "file": "VGACMM",
+   "main": 6,
+   "images": [
+    {
+     "src": "Veelah/VGACMM/VGACMM_m01.jpg",
+     "label": "主圖"
+    },
+    {
+     "src": "Veelah/VGACMM/VGACMM_m02.jpg",
+     "label": "白底"
+    },
+    {
+     "src": "Veelah/VGACMM/VGACMM_m03.jpg",
+     "label": "三大重點"
+    },
+    {
+     "src": "Veelah/VGACMM/VGACMM_m04.jpg",
+     "label": "細節"
+    },
+    {
+     "src": "Veelah/VGACMM/VGACMM_m05.jpg",
+     "label": "內容物"
+    },
+    {
+     "src": "Veelah/VGACMM/VGACMM_m06.jpg",
+     "label": "規格"
+    },
+    {
+     "src": "Veelah/VGACMM/VGACMM_i01.jpg",
+     "label": "內文 01"
+    },
+    {
+     "src": "Veelah/VGACMM/VGACMM_i02.jpg",
+     "label": "內文 02"
+    },
+    {
+     "src": "Veelah/VGACMM/VGACMM_i03.jpg",
+     "label": "內文 03"
+    },
+    {
+     "src": "Veelah/VGACMM/VGACMM_i04.jpg",
+     "label": "內文 04"
+    },
+    {
+     "src": "Veelah/VGACMM/VGACMM_i05.jpg",
+     "label": "內文 05"
+    },
+    {
+     "src": "Veelah/VGACMM/VGACMM_i06.jpg",
+     "label": "內文 06"
+    },
+    {
+     "src": "Veelah/VGACMM/VGACMM_i07.jpg",
+     "label": "內文 07"
+    },
+    {
+     "src": "Veelah/VGACMM/VGACMM_i08.jpg",
+     "label": "內文 08"
+    },
+    {
+     "src": "Veelah/VGACMM/VGACMM_i09.jpg",
+     "label": "內文 09"
+    },
+    {
+     "src": "Veelah/VGACMM/VGACMM_i10.jpg",
+     "label": "內文 10"
+    },
+    {
+     "src": "Veelah/VGACMM/VGACMM_i11.jpg",
+     "label": "內文 11"
+    },
+    {
+     "src": "Veelah/VGACMM/VGACMM_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "Veelah/VGACMM/VGACMM_i13.jpg",
+     "label": "內文 13"
+    },
+    {
+     "src": "Veelah/VGACMM/VGACMM_i14.jpg",
+     "label": "內文 14"
+    }
+   ],
+   "listings": [
+    {
+     "pf": "PChome",
+     "id": "DEBJ3L-A900K5NXU",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900K5NXU",
+     "name": "Veelah VGACMM (背帶、彈片、原廠琴袋)",
+     "newName": "【Veelah】VGACMM 41吋 附琴袋・彈片・背帶 合板 桃花心木 木吉他",
+     "stock": 10,
+     "first": "Veelah/VGACMM/VGACMM_f_DEBJ3LA900K5NXU.jpg",
+     "extra": "Veelah/VGACMM/VGACMM_x_DEBJ3LA900K5NXU.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "原廠琴袋",
+       "彈片",
+       "背帶"
+      ],
+      "backName": "Veelah VGACMM (背帶、彈片、原廠琴袋)",
+      "frontName": "Veelah VGACMM (背帶、彈片、原廠琴袋)",
+      "order": [
+       "品名沒寫 41吋"
+      ],
+      "suggestName": "【Veelah】VGACMM 41吋 附琴袋・彈片・背帶 合板 桃花心木 木吉他",
+      "slogan": {
+       "now": "",
+       "suggest": "附琴袋＋背帶 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ3L-A900K5NXV",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900K5NXV",
+     "name": "Veelah VGACMM (移調夾、彈片、原廠琴袋)",
+     "newName": "【Veelah】VGACMM 41吋 附琴袋・移調夾・彈片 合板 桃花心木 木吉他",
+     "stock": 10,
+     "first": "Veelah/VGACMM/VGACMM_f_DEBJ3LA900K5NXV.jpg",
+     "extra": "Veelah/VGACMM/VGACMM_x_DEBJ3LA900K5NXV.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "原廠琴袋",
+       "移調夾",
+       "彈片"
+      ],
+      "backName": "Veelah VGACMM (移調夾、彈片、原廠琴袋)",
+      "frontName": "Veelah VGACMM (移調夾、彈片、原廠琴袋)",
+      "order": [
+       "品名沒寫 41吋"
+      ],
+      "suggestName": "【Veelah】VGACMM 41吋 附琴袋・移調夾・彈片 合板 桃花心木 木吉他",
+      "slogan": {
+       "now": "",
+       "suggest": "附琴袋＋移調夾 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ3L-A900K5NY2",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900K5NY2",
+     "name": "Veelah VGACMM (調音器、彈片、原廠琴袋)",
+     "newName": "【Veelah】VGACMM 41吋 附琴袋・調音器・彈片 合板 桃花心木 木吉他",
+     "stock": 10,
+     "first": "Veelah/VGACMM/VGACMM_f_DEBJ3LA900K5NY2.jpg",
+     "extra": "Veelah/VGACMM/VGACMM_x_DEBJ3LA900K5NY2.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "彈片"
+      ],
+      "backName": "Veelah VGACMM (調音器、彈片、原廠琴袋)",
+      "frontName": "Veelah VGACMM (調音器、彈片、原廠琴袋)",
+      "order": [
+       "品名沒寫 41吋"
+      ],
+      "suggestName": "【Veelah】VGACMM 41吋 附琴袋・調音器・彈片 合板 桃花心木 木吉他",
+      "slogan": {
+       "now": "",
+       "suggest": "附琴袋＋調音器 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ3L-A900K5NY5",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900K5NY5",
+     "name": "Veelah VGACMM-E (調音器、彈片、原廠琴袋)",
+     "newName": "【Veelah】VGACMME 41吋 附琴袋・調音器・彈片 合板 桃花心木 木吉他 電聲款",
+     "stock": 10,
+     "first": "Veelah/VGACMM/VGACMM_f_DEBJ3LA900K5NY5.jpg",
+     "extra": "Veelah/VGACMM/VGACMM_x_DEBJ3LA900K5NY5.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "彈片"
+      ],
+      "backName": "Veelah VGACMM-E (調音器、彈片、原廠琴袋)",
+      "frontName": "Veelah VGACMM-E (調音器、彈片、原廠琴袋)",
+      "order": [
+       "品名沒寫 41吋"
+      ],
+      "suggestName": "【Veelah】VGACMME 41吋 附琴袋・調音器・彈片 合板 桃花心木 木吉他 電聲款",
+      "slogan": {
+       "now": "",
+       "suggest": "附琴袋＋調音器 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ3L-A900K5NY6",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900K5NY6",
+     "name": "Veelah VGACMM-E (移調夾、彈片、原廠琴袋)",
+     "newName": "【Veelah】VGACMME 41吋 附琴袋・移調夾・彈片 合板 桃花心木 木吉他 電聲款",
+     "stock": 10,
+     "first": "Veelah/VGACMM/VGACMM_f_DEBJ3LA900K5NY6.jpg",
+     "extra": "Veelah/VGACMM/VGACMM_x_DEBJ3LA900K5NY6.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "原廠琴袋",
+       "移調夾",
+       "彈片"
+      ],
+      "backName": "Veelah VGACMM-E (移調夾、彈片、原廠琴袋)",
+      "frontName": "Veelah VGACMM-E (移調夾、彈片、原廠琴袋)",
+      "order": [
+       "品名沒寫 41吋"
+      ],
+      "suggestName": "【Veelah】VGACMME 41吋 附琴袋・移調夾・彈片 合板 桃花心木 木吉他 電聲款",
+      "slogan": {
+       "now": "",
+       "suggest": "附琴袋＋移調夾 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ3L-A900K5NY9",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900K5NY9",
+     "name": "Veelah VGACMM-E (背帶、彈片、原廠琴袋)",
+     "newName": "【Veelah】VGACMME 41吋 附琴袋・彈片・背帶 合板 桃花心木 木吉他 電聲款",
+     "stock": 10,
+     "first": "Veelah/VGACMM/VGACMM_f_DEBJ3LA900K5NY9.jpg",
+     "extra": "Veelah/VGACMM/VGACMM_x_DEBJ3LA900K5NY9.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "原廠琴袋",
+       "彈片",
+       "背帶"
+      ],
+      "backName": "Veelah VGACMM-E (背帶、彈片、原廠琴袋)",
+      "frontName": "Veelah VGACMM-E (背帶、彈片、原廠琴袋)",
+      "order": [
+       "品名沒寫 41吋"
+      ],
+      "suggestName": "【Veelah】VGACMME 41吋 附琴袋・彈片・背帶 合板 桃花心木 木吉他 電聲款",
+      "slogan": {
+       "now": "",
+       "suggest": "附琴袋＋背帶 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ3L-A900K5NYC",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900K5NYC",
+     "name": "Veelah VGACMM-E (導線、彈片、原廠琴袋)",
+     "newName": "【Veelah】VGACMME 41吋 附琴袋・彈片・導線 合板 桃花心木 木吉他 電聲款",
+     "stock": 10,
+     "first": "Veelah/VGACMM/VGACMM_f_DEBJ3LA900K5NYC.jpg",
+     "extra": "Veelah/VGACMM/VGACMM_x_DEBJ3LA900K5NYC.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "原廠琴袋",
+       "彈片",
+       "導線"
+      ],
+      "backName": "Veelah VGACMM-E (導線、彈片、原廠琴袋)",
+      "frontName": "Veelah VGACMM-E (導線、彈片、原廠琴袋)",
+      "order": [
+       "品名沒寫 41吋"
+      ],
+      "suggestName": "【Veelah】VGACMME 41吋 附琴袋・彈片・導線 合板 桃花心木 木吉他 電聲款",
+      "slogan": {
+       "now": "",
+       "suggest": "附琴袋＋導線 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "MOMO",
+     "id": "13106059",
+     "url": "https://www.momoshop.com.tw/product/13106059",
+     "name": "【Veelah】Veelah VGACMM 合板吉他 插電款(原廠公司貨 贈導線、彈片、原廠琴袋)",
+     "newName": "【Veelah】VGACMME 41吋 附琴袋・彈片・導線 合板 桃花心木 木吉他 電聲款",
+     "stock": 5,
+     "first": "Veelah/VGACMM/VGACMM_f_13106059.jpg",
+     "extra": "Veelah/VGACMM/VGACMM_x_13106059.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "彈片",
+       "導線"
+      ],
+      "order": [
+       "品名沒寫 41吋",
+       "要寫「附」不寫贈／送"
+      ],
+      "suggestName": "【Veelah】VGACMME 41吋 附琴袋・彈片・導線 合板 桃花心木 木吉他 電聲款",
+      "slogan": {
+       "now": "贈導線、彈片、原廠琴袋",
+       "suggest": "附琴袋＋導線 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "MOMO",
+     "id": "13106058",
+     "url": "https://www.momoshop.com.tw/product/13106058",
+     "name": "【Veelah】Veelah VGACMM 合板吉他 插電款(原廠公司貨 贈背帶、彈片、原廠琴袋)",
+     "newName": "【Veelah】VGACMME 41吋 附琴袋・彈片・背帶 合板 桃花心木 木吉他 電聲款",
+     "stock": 5,
+     "first": "Veelah/VGACMM/VGACMM_f_13106058.jpg",
+     "extra": "Veelah/VGACMM/VGACMM_x_13106058.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "彈片",
+       "背帶"
+      ],
+      "order": [
+       "品名沒寫 41吋",
+       "要寫「附」不寫贈／送"
+      ],
+      "suggestName": "【Veelah】VGACMME 41吋 附琴袋・彈片・背帶 合板 桃花心木 木吉他 電聲款",
+      "slogan": {
+       "now": "贈背帶、彈片、原廠琴袋",
+       "suggest": "附琴袋＋背帶 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "MOMO",
+     "id": "13106057",
+     "url": "https://www.momoshop.com.tw/product/13106057",
+     "name": "【Veelah】Veelah VGACMM 合板吉他 插電款(原廠公司貨 贈移調夾、彈片、原廠琴袋)",
+     "newName": "【Veelah】VGACMME 41吋 附琴袋・移調夾・彈片 合板 桃花心木 木吉他 電聲款",
+     "stock": 5,
+     "first": "Veelah/VGACMM/VGACMM_f_13106057.jpg",
+     "extra": "Veelah/VGACMM/VGACMM_x_13106057.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "移調夾",
+       "彈片"
+      ],
+      "order": [
+       "品名沒寫 41吋",
+       "要寫「附」不寫贈／送"
+      ],
+      "suggestName": "【Veelah】VGACMME 41吋 附琴袋・移調夾・彈片 合板 桃花心木 木吉他 電聲款",
+      "slogan": {
+       "now": "贈移調夾、彈片、原廠琴袋",
+       "suggest": "附琴袋＋移調夾 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "MOMO",
+     "id": "13106056",
+     "url": "https://www.momoshop.com.tw/product/13106056",
+     "name": "【Veelah】Veelah VGACMM 合板吉他 插電款(原廠公司貨 贈調音器、彈片、原廠琴袋)",
+     "newName": "【Veelah】VGACMME 41吋 附琴袋・調音器・彈片 合板 桃花心木 木吉他 電聲款",
+     "stock": 5,
+     "first": "Veelah/VGACMM/VGACMM_f_13106056.jpg",
+     "extra": "Veelah/VGACMM/VGACMM_x_13106056.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "彈片"
+      ],
+      "order": [
+       "品名沒寫 41吋",
+       "要寫「附」不寫贈／送"
+      ],
+      "suggestName": "【Veelah】VGACMME 41吋 附琴袋・調音器・彈片 合板 桃花心木 木吉他 電聲款",
+      "slogan": {
+       "now": "贈調音器、彈片、原廠琴袋",
+       "suggest": "附琴袋＋調音器 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "MOMO",
+     "id": "13106055",
+     "url": "https://www.momoshop.com.tw/product/13106055",
+     "name": "【Veelah】Veelah VGACMM 合板吉他 民謠吉他(原廠公司貨 贈背帶、彈片、原廠琴袋)",
+     "newName": "【Veelah】VGACMM 41吋 附琴袋・彈片・背帶 合板 桃花心木 木吉他",
+     "stock": 5,
+     "first": "Veelah/VGACMM/VGACMM_f_13106055.jpg",
+     "extra": "Veelah/VGACMM/VGACMM_x_13106055.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "彈片",
+       "背帶"
+      ],
+      "order": [
+       "品名沒寫 41吋",
+       "要寫「附」不寫贈／送"
+      ],
+      "suggestName": "【Veelah】VGACMM 41吋 附琴袋・彈片・背帶 合板 桃花心木 木吉他",
+      "slogan": {
+       "now": "贈背帶、彈片、原廠琴袋",
+       "suggest": "附琴袋＋背帶 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "MOMO",
+     "id": "13106054",
+     "url": "https://www.momoshop.com.tw/product/13106054",
+     "name": "【Veelah】Veelah VGACMM 合板吉他 民謠吉他(原廠公司貨 贈移調夾、彈片、原廠琴袋)",
+     "newName": "【Veelah】VGACMM 41吋 附琴袋・移調夾・彈片 合板 桃花心木 木吉他",
+     "stock": 1,
+     "first": "Veelah/VGACMM/VGACMM_f_13106054.jpg",
+     "extra": "Veelah/VGACMM/VGACMM_x_13106054.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "移調夾",
+       "彈片"
+      ],
+      "order": [
+       "品名沒寫 41吋",
+       "要寫「附」不寫贈／送"
+      ],
+      "suggestName": "【Veelah】VGACMM 41吋 附琴袋・移調夾・彈片 合板 桃花心木 木吉他",
+      "slogan": {
+       "now": "贈移調夾、彈片、原廠琴袋",
+       "suggest": "附琴袋＋移調夾 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "MOMO",
+     "id": "13106053",
+     "url": "https://www.momoshop.com.tw/product/13106053",
+     "name": "【Veelah】Veelah VGACMM 合板吉他 民謠吉他(原廠公司貨 贈調音器、彈片、原廠琴袋)",
+     "newName": "【Veelah】VGACMM 41吋 附琴袋・調音器・彈片 合板 桃花心木 木吉他",
+     "stock": 6,
+     "first": "Veelah/VGACMM/VGACMM_f_13106053.jpg",
+     "extra": "Veelah/VGACMM/VGACMM_x_13106053.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "彈片"
+      ],
+      "order": [
+       "品名沒寫 41吋",
+       "要寫「附」不寫贈／送"
+      ],
+      "suggestName": "【Veelah】VGACMM 41吋 附琴袋・調音器・彈片 合板 桃花心木 木吉他",
+      "slogan": {
+       "now": "贈調音器、彈片、原廠琴袋",
+       "suggest": "附琴袋＋調音器 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "MOMO",
+     "id": "12480870",
+     "url": "https://www.momoshop.com.tw/product/12480870",
+     "name": "【Veelah】VGACMM 桃花心合版系列 41吋 木吉他(原廠公司貨 商品皆有保固一年)",
+     "newName": "【Veelah】VGACMM 41吋 合板 桃花心木 木吉他",
+     "stock": 10,
+     "first": "",
+     "extra": "",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [],
+      "extras": [],
+      "order": [],
+      "suggestName": "【Veelah】VGACMM 41吋 合板 桃花心木 木吉他",
+      "slogan": {
+       "now": "Veelah 合版桃花心木系列",
+       "suggest": "新手入門首選 好彈好上手"
+      }
+     }
+    }
+   ],
+   "variants": [],
    "checks": {
     "contact": true,
     "floor": true
