@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>工讀生作業頁 電商換圖</title><meta name="robots" content="noindex">
+<style>
+:root{--bg:#f6f4ef;--card:#fff;--ink:#2a2723;--mute:#7a746a;--line:#e4dfd5;--ok:#2f7d4f;--warn:#b8741a;--bad:#b23a2a;--acc:#1f4e79}
+*{box-sizing:border-box;min-width:0}html,body{overflow-x:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 -apple-system,"PingFang TC","Microsoft JhengHei",sans-serif}
+.wrap{max-width:980px;margin:0 auto;padding:16px}
+h1{font-size:22px;margin:4px 0}.lead{color:var(--mute);font-size:13px;margin:0 0 10px}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);display:flex;flex-wrap:wrap;gap:6px;padding:8px 0;border-bottom:1px solid var(--line);margin-bottom:12px;align-items:center}
+.bar button,.bar input{font:inherit;font-size:14px;border:1px solid var(--line);background:var(--card);border-radius:8px;padding:6px 12px;color:var(--ink)}
+.bar button.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+.n{font-weight:700;margin-left:4px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:14px;overflow:hidden}
+.card.done{opacity:.6}
+.card header{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px 12px;border-bottom:1px solid var(--line);background:#fbfaf7}
+.pf{font-size:11px;padding:1px 6px;border-radius:4px;color:#fff}.pf.PChome{background:#c8102e}.pf.MOMO{background:#e4007f}
+.sec{padding:10px 12px;border-top:1px dashed var(--line)}
+.sec h4{margin:0 0 6px;font-size:14px}
+.cmp{display:grid;grid-template-columns:56px 1fr auto;gap:4px 8px;font-size:14px;align-items:start}
+.cmp .k{color:var(--mute);font-size:12px;padding-top:2px}.cmp .old{color:var(--mute);text-decoration:line-through;word-break:break-all}.cmp .new{font-weight:700;word-break:break-all}
+.copy{font:inherit;font-size:12px;border:1px solid var(--acc);color:var(--acc);border-radius:6px;padding:2px 8px;background:#fff;white-space:nowrap;cursor:pointer}
+.imgs{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:6px}
+.imgs figure{margin:0}.imgs img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:6px;border:1px solid var(--line);background:#eee;cursor:zoom-in}
+.imgs figcaption{font-size:11px;color:var(--mute);text-align:center}.imgs a{font-size:12px;color:var(--acc)}
+ol{margin:4px 0 0 18px;padding:0;font-size:13px}li{margin:3px 0}
+.fin{padding:10px 12px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px;align-items:center;background:#fffdf6}
+.fin label{font-weight:700;cursor:pointer}.fin input[type=checkbox]{transform:scale(1.4);margin-right:6px}
+.who{font-size:12px;color:var(--mute)}
+.empty{padding:30px;text-align:center;color:var(--mute)}
+.zoom{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:20}.zoom img{max-width:96vw;max-height:96vh}.zoom.on{display:flex}
+@media(max-width:600px){.cmp{grid-template-columns:48px 1fr}.cmp .copy{grid-column:2;justify-self:start}}
+</style></head><body><div class="wrap">
+<h1>工讀生作業頁　電商換圖／改品名</h1>
+<p class="lead">只會出現杰哥在 <a href="index.html">檢查頁</a> 按過「檢查過，可以換」的賣場。PChome 圖跟前台品名程式會換；這裡是程式換不了、要手動的部分。一個賣場一張卡，做完勾「完成」，杰哥那邊同步看得到。</p>
+<div class="bar"><button data-t="todo" class="on">待做</button><button data-t="done">已完成</button>
+<input id="me" placeholder="你的名字（勾完成時會記）" style="flex:1;min-width:150px"></div>
+<div id="list"></div></div>
+<div class="zoom" id="zoom"><img alt=""></div>
+<script>
+const API_KEY='AIzaSyBFIekk-vqXwYlnwBSRqJ6LtIq1vgInOaI',DB='https://order-system-dddca-default-rtdb.firebaseio.com',ROOT='ecImgReview';
+let TOK=null,SETS=[],ST={},TAB='todo';const DEMO=location.hash==='#demo';
+async function token(){
+  if(TOK&&TOK.exp>Date.now())return TOK.t;
+  let rt=null;try{rt=localStorage.getItem('ecimg_rt')}catch(e){}
+  let d;
+  if(rt){const r=await fetch('https://securetoken.googleapis.com/v1/token?key='+API_KEY,{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:'grant_type=refresh_token&refresh_token='+encodeURIComponent(rt)});if(r.ok){const j=await r.json();d={t:j.id_token,rt:j.refresh_token,exp:Date.now()+3000e3}}}
+  if(!d){const r=await fetch('https://identitytoolkit.googleapis.com/v1/accounts:signUp?key='+API_KEY,{method:'POST',headers:{'Content-Type':'application/json'},body:'{"returnSecureToken":true}'});const j=await r.json();d={t:j.idToken,rt:j.refreshToken,exp:Date.now()+3000e3}}
+  try{localStorage.setItem('ecimg_rt',d.rt)}catch(e){}
+  TOK=d;return d.t;
+}
+const fbGet=async p=>(await fetch(`${DB}/${ROOT}/${p}.json?auth=${await token()}`)).json();
+const fbPatch=async(p,b)=>(await fetch(`${DB}/${ROOT}/${p}.json?auth=${await token()}`,{method:'PATCH',body:JSON.stringify(b)})).json();
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fkey=k=>k.replace(/[.#$\[\]\/]/g,'_');
+const $=i=>document.getElementById(i);
+try{$('me').value=localStorage.getItem('ec_staff_name')||''}catch(e){}
+$('me').oninput=()=>{try{localStorage.setItem('ec_staff_name',$('me').value)}catch(e){}};
+
+// 圖片順序（杰哥 11/30）：1 白底整支＋購買即附　2 情境　3 本賣場附件　之後 三大重點／細節／內容物／規格，內文放描述
+function plan(s,l){
+  const by=lb=>s.images.find(i=>i.label===lb);
+  const main=[];
+  if(l.first)main.push({src:l.first,label:'白底主圖'});
+  if(by('主圖'))main.push({...by('主圖'),label:'情境'});
+  if(l.extra)main.push({src:l.extra,label:'購買即附'});
+  ['三大重點','細節','內容物','規格'].forEach(k=>{const i=by(k);if(i)main.push(i)});
+  const desc=s.images.filter(i=>(i.label||'').startsWith('內文'));
+  return {main:main.slice(0,6),desc};
+}
+function tasks(){
+  const out=[];
+  SETS.forEach(s=>{const r=ST[fkey(s.key)]||{};if(r.review!=='ok'&&!(DEMO&&SETS.indexOf(s)<2))return;
+    (s.listings||[]).forEach(l=>{
+      if(l.pf==='MOMO')out.push({s,l,kind:'MOMO'});
+      else if(l.audit&&l.audit.suggestBack)out.push({s,l,kind:'PCBACK'});
+    });});
+  return out;
+}
+const isDone=t=>!!(((ST[fkey(t.s.key)]||{}).staff||{})[t.l.id]);
+function cmp(k,o,n){return `<div class="k">${k}</div><div><div class="old">${esc(o||'（空白）')}</div><div class="new">${esc(n)}</div></div><button class="copy" data-c="${esc(n)}">複製新的</button>`}
+function card(t){
+  const {s,l}=t,a=l.audit||{},st=((ST[fkey(s.key)]||{}).staff||{})[l.id];
+  const fn=(s.file||s.model)+'_'+String(l.id).replace(/[^A-Za-z0-9]/g,'');
+  let body='';
+  if(t.kind==='MOMO'){
+    const p=plan(s,l);
+    const nm=l.newName&&l.newName!==l.name?cmp('品名',l.name,l.newName):'';
+    const sl=a.slogan&&a.slogan.suggest&&a.slogan.suggest!==a.slogan.now?cmp('特色標語',a.slogan.now,a.slogan.suggest):'';
+    body+=(nm||sl)?`<div class="sec"><h4>① 文字（灰色刪除線＝現在，粗體＝改成）</h4><div class="cmp">${nm}${sl}</div></div>`:'';
+    body+=`<div class="sec"><h4>② 主圖 ${p.main.length} 張（照順序換，檔名已是英文）</h4><div class="imgs">${p.main.map((i,n)=>`<figure><img loading="lazy" src="${esc(i.src)}" alt=""><figcaption>${n+1}. ${esc(i.label)}　<a href="${esc(i.src)}" download="${esc(fn)}_${n+1}.jpg">下載</a></figcaption></figure>`).join('')}</div></div>`;
+    if(p.desc.length)body+=`<div class="sec"><h4>③ 商品描述圖 ${p.desc.length} 張（舊的全部刪掉，照順序放）</h4><div class="imgs">${p.desc.map((i,n)=>`<figure><img loading="lazy" src="${esc(i.src)}" alt=""><figcaption>${n+1}　<a href="${esc(i.src)}" download="${esc(fn)}_d${String(n+1).padStart(2,'0')}.jpg">下載</a></figcaption></figure>`).join('')}</div></div>`;
+    body+=`<div class="sec"><h4>步驟</h4><ol><li>電腦開 MOMO 供應商後台 SCM：<a href="https://scm.momoshop.com.tw" target="_blank" rel="noopener">https://scm.momoshop.com.tw</a>，登入。</li><li>商品管理 → 商品資料維護 → 貼上商品編號 <b>${esc(l.id)}</b> 查詢。</li><li>有 ① 的：品名、特色標語貼上新的（不要寫「贈」「送」，一律「附」）。</li><li>商品圖片：主圖照 ② 的順序換掉。</li><li>商品描述：舊圖全刪，照 ③ 順序放。</li><li>存檔送審，回這裡勾「完成」。</li></ol></div>`;
+  }else{
+    body+=`<div class="sec"><h4>PChome 後台名稱（程式改不到）</h4><div class="cmp">${cmp('後台名稱',a.backName,a.suggestBack)}</div>
+<ol><li>開 PChome 廠商後台，商品管理 → 用賣場編號 <b>${esc(l.id)}</b> 查。</li><li>「商品名稱（後台）」貼上新的，存檔。</li><li>回這裡勾「完成」。</li></ol></div>`;
+  }
+  return `<section class="card ${st?'done':''}"><header><span class="pf ${l.pf}">${l.pf}</span><b>${esc(s.brand)} ${esc(s.model)}</b> <a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.id)}</a><button class="copy" data-c="${esc(l.id)}">複製編號</button></header>${body}
+<div class="fin"><label><input type="checkbox" data-k="${esc(s.key)}" data-id="${esc(l.id)}" ${st?'checked':''}>完成</label><span class="who">${st?esc(st):''}</span></div></section>`;
+}
+function render(){
+  const T=tasks(),todo=T.filter(t=>!isDone(t)),done=T.filter(isDone);
+  document.querySelectorAll('.bar button').forEach(b=>{const n=b.dataset.t==='todo'?todo.length:done.length;b.innerHTML=(b.dataset.t==='todo'?'待做':'已完成')+`<span class="n">${n}</span>`;b.classList.toggle('on',b.dataset.t===TAB);b.onclick=()=>{TAB=b.dataset.t;render()}});
+  const L=TAB==='todo'?todo:done;
+  $('list').innerHTML=L.length?L.map(card).join(''):`<div class="empty">${TAB==='todo'?'目前沒有要做的（杰哥還沒在檢查頁按「檢查過」）':'還沒有完成的'}</div>`;
+  document.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{try{navigator.clipboard.writeText(b.dataset.c);b.textContent='已複製'}catch(e){}});
+  document.querySelectorAll('.fin input').forEach(c=>c.onchange=async()=>{
+    const k=fkey(c.dataset.k),id=c.dataset.id,me=$('me').value.trim();
+    if(c.checked&&!me){alert('先在上面填你的名字');c.checked=false;return}
+    if(DEMO){alert('示範模式不會存');c.checked=!c.checked;return}
+    const v=c.checked?`${me} ${new Date().toLocaleString('zh-TW',{hour12:false})}`:null;
+    c.disabled=true;await fbPatch(k+'/staff',{[id]:v});
+    const r=ST[k]=ST[k]||{};r.staff={...(r.staff||{}),[id]:v};render();});
+}
+document.addEventListener('click',e=>{if(e.target.matches('.imgs img')){const z=$('zoom');z.querySelector('img').src=e.target.src;z.classList.add('on')}else if(e.target.closest('#zoom'))$('zoom').classList.remove('on')});
+(async()=>{
+  const d=await (await fetch('sets.json?'+Date.now())).json();SETS=d.sets||[];
+  try{ST=(await fbGet(''))||{}}catch(e){ST={}}
+  render();
+})();
+</script></body></html>
