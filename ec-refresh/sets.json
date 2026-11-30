@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 15:30",
+ "updated": "2026-11-30 15:33",
  "sets": [
   {
    "key": "aNueNue|MC10",
@@ -4238,6 +4238,406 @@
      "name": "【aNueNue】LF280 正音孔全單板 民謠吉他 41吋 雲杉木面板 玫瑰木背側(附配件包、調音器)",
      "newName": "【aNueNue】LF280 正音孔全單板 民謠吉他 41吋 雲杉木面板 玫瑰木背側(附配件包、調音器)",
      "stock": 9
+    }
+   ]
+  },
+  {
+   "key": "aNueNue|M1",
+   "brand": "aNueNue",
+   "model": "M1",
+   "style": "手繪插畫手帳",
+   "file": "M1",
+   "main": 6,
+   "images": [
+    {
+     "src": "aNueNue/M1/M1_m01.jpg",
+     "label": "主圖"
+    },
+    {
+     "src": "aNueNue/M1/M1_m02.jpg",
+     "label": "白底"
+    },
+    {
+     "src": "aNueNue/M1/M1_m03.jpg",
+     "label": "三大重點"
+    },
+    {
+     "src": "aNueNue/M1/M1_m04.jpg",
+     "label": "細節"
+    },
+    {
+     "src": "aNueNue/M1/M1_m05.jpg",
+     "label": "內容物"
+    },
+    {
+     "src": "aNueNue/M1/M1_m06.jpg",
+     "label": "規格"
+    },
+    {
+     "src": "aNueNue/M1/M1_i01.jpg",
+     "label": "內文 01"
+    },
+    {
+     "src": "aNueNue/M1/M1_i02.jpg",
+     "label": "內文 02"
+    },
+    {
+     "src": "aNueNue/M1/M1_i03.jpg",
+     "label": "內文 03"
+    },
+    {
+     "src": "aNueNue/M1/M1_i04.jpg",
+     "label": "內文 04"
+    },
+    {
+     "src": "aNueNue/M1/M1_i05.jpg",
+     "label": "內文 05"
+    },
+    {
+     "src": "aNueNue/M1/M1_i06.jpg",
+     "label": "內文 06"
+    },
+    {
+     "src": "aNueNue/M1/M1_i07.jpg",
+     "label": "內文 07"
+    },
+    {
+     "src": "aNueNue/M1/M1_i08.jpg",
+     "label": "內文 08"
+    },
+    {
+     "src": "aNueNue/M1/M1_i09.jpg",
+     "label": "內文 09"
+    },
+    {
+     "src": "aNueNue/M1/M1_i10.jpg",
+     "label": "內文 10"
+    },
+    {
+     "src": "aNueNue/M1/M1_i11.jpg",
+     "label": "內文 11"
+    }
+   ],
+   "listings": [
+    {
+     "pf": "PChome",
+     "id": "DEBJ3L-A900JYX39",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900JYX39",
+     "name": "Anuenue M1E (配件包調音器保護貼)",
+     "newName": "Anuenue M1E (配件包調音器保護貼)",
+     "stock": 10
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ3L-A900JYX3A",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900JYX3A",
+     "name": "Anuenue M1 (配件包調音器保護貼)",
+     "newName": "Anuenue M1 (配件包調音器保護貼)",
+     "stock": 8
+    },
+    {
+     "pf": "MOMO",
+     "id": "11378781",
+     "url": "https://www.momoshop.com.tw/product/11378781",
+     "name": "【aNueNue】M1 原創合板系列 36吋 旅行木吉他(原廠保固公司貨 五大配件加贈調音器)",
+     "newName": "【aNueNue】M1 原創合板系列 36吋 旅行木吉他(原廠保固公司貨 附五大配件＋調音器)",
+     "stock": 1
+    }
+   ]
+  },
+  {
+   "key": "aNueNue|M2",
+   "brand": "aNueNue",
+   "model": "M2",
+   "style": "手繪插畫手帳",
+   "file": "M2",
+   "main": 6,
+   "images": [
+    {
+     "src": "aNueNue/M2/M2_m01.jpg",
+     "label": "主圖"
+    },
+    {
+     "src": "aNueNue/M2/M2_m02.jpg",
+     "label": "白底"
+    },
+    {
+     "src": "aNueNue/M2/M2_m03.jpg",
+     "label": "三大重點"
+    },
+    {
+     "src": "aNueNue/M2/M2_m04.jpg",
+     "label": "細節"
+    },
+    {
+     "src": "aNueNue/M2/M2_m05.jpg",
+     "label": "內容物"
+    },
+    {
+     "src": "aNueNue/M2/M2_m06.jpg",
+     "label": "規格"
+    },
+    {
+     "src": "aNueNue/M2/M2_i01.jpg",
+     "label": "內文 01"
+    },
+    {
+     "src": "aNueNue/M2/M2_i02.jpg",
+     "label": "內文 02"
+    },
+    {
+     "src": "aNueNue/M2/M2_i03.jpg",
+     "label": "內文 03"
+    },
+    {
+     "src": "aNueNue/M2/M2_i04.jpg",
+     "label": "內文 04"
+    },
+    {
+     "src": "aNueNue/M2/M2_i05.jpg",
+     "label": "內文 05"
+    },
+    {
+     "src": "aNueNue/M2/M2_i06.jpg",
+     "label": "內文 06"
+    },
+    {
+     "src": "aNueNue/M2/M2_i07.jpg",
+     "label": "內文 07"
+    },
+    {
+     "src": "aNueNue/M2/M2_i08.jpg",
+     "label": "內文 08"
+    },
+    {
+     "src": "aNueNue/M2/M2_i09.jpg",
+     "label": "內文 09"
+    },
+    {
+     "src": "aNueNue/M2/M2_i10.jpg",
+     "label": "內文 10"
+    },
+    {
+     "src": "aNueNue/M2/M2_i11.jpg",
+     "label": "內文 11"
+    }
+   ],
+   "listings": [
+    {
+     "pf": "PChome",
+     "id": "DEBJ3L-A900JYX2R",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900JYX2R",
+     "name": "Anuenue M2 (配件包調音器保護貼)",
+     "newName": "Anuenue M2 (配件包調音器保護貼)",
+     "stock": 9
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ3L-A900JYX2Z",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900JYX2Z",
+     "name": "Anuenue M2E (配件包調音器保護貼)",
+     "newName": "Anuenue M2E (配件包調音器保護貼)",
+     "stock": 10
+    }
+   ]
+  },
+  {
+   "key": "aNueNue|M3",
+   "brand": "aNueNue",
+   "model": "M3",
+   "style": "彩虹旅行",
+   "file": "M3",
+   "main": 6,
+   "images": [
+    {
+     "src": "aNueNue/M3/M3_m01.jpg",
+     "label": "主圖"
+    },
+    {
+     "src": "aNueNue/M3/M3_m02.jpg",
+     "label": "白底"
+    },
+    {
+     "src": "aNueNue/M3/M3_m03.jpg",
+     "label": "三大重點"
+    },
+    {
+     "src": "aNueNue/M3/M3_m04.jpg",
+     "label": "細節"
+    },
+    {
+     "src": "aNueNue/M3/M3_m05.jpg",
+     "label": "內容物"
+    },
+    {
+     "src": "aNueNue/M3/M3_m06.jpg",
+     "label": "規格"
+    },
+    {
+     "src": "aNueNue/M3/M3_i01.jpg",
+     "label": "內文 01"
+    },
+    {
+     "src": "aNueNue/M3/M3_i02.jpg",
+     "label": "內文 02"
+    },
+    {
+     "src": "aNueNue/M3/M3_i03.jpg",
+     "label": "內文 03"
+    },
+    {
+     "src": "aNueNue/M3/M3_i04.jpg",
+     "label": "內文 04"
+    },
+    {
+     "src": "aNueNue/M3/M3_i05.jpg",
+     "label": "內文 05"
+    },
+    {
+     "src": "aNueNue/M3/M3_i06.jpg",
+     "label": "內文 06"
+    },
+    {
+     "src": "aNueNue/M3/M3_i07.jpg",
+     "label": "內文 07"
+    },
+    {
+     "src": "aNueNue/M3/M3_i08.jpg",
+     "label": "內文 08"
+    },
+    {
+     "src": "aNueNue/M3/M3_i09.jpg",
+     "label": "內文 09"
+    },
+    {
+     "src": "aNueNue/M3/M3_i10.jpg",
+     "label": "內文 10"
+    },
+    {
+     "src": "aNueNue/M3/M3_i11.jpg",
+     "label": "內文 11"
+    }
+   ],
+   "listings": [
+    {
+     "pf": "PChome",
+     "id": "DMAFJF-A900HI6IJ",
+     "url": "https://24h.pchome.com.tw/prod/DMAFJF-A900HI6IJ",
+     "name": "aNueNue M3 原創合板系列 36吋 旅行木吉他 原聲款",
+     "newName": "aNueNue M3 原創合板系列 36吋 旅行木吉他 原聲款",
+     "stock": 7
+    },
+    {
+     "pf": "PChome",
+     "id": "DMAFJF-A900HI6IK",
+     "url": "https://24h.pchome.com.tw/prod/DMAFJF-A900HI6IK",
+     "name": "aNueNue M3E 原創合板系列 36吋 旅行木吉他 電聲款",
+     "newName": "aNueNue M3E 原創合板系列 36吋 旅行木吉他 電聲款",
+     "stock": 10
+    },
+    {
+     "pf": "MOMO",
+     "id": "11445911",
+     "url": "https://www.momoshop.com.tw/product/11445911",
+     "name": "【aNueNue】M3E 原創合板系列 36吋 旅行木吉他 電聲款(原廠保固公司貨 五大配件加贈調音器)",
+     "newName": "【aNueNue】M3E 原創合板系列 36吋 旅行木吉他 電聲款(原廠保固公司貨 附五大配件＋調音器)",
+     "stock": 10
+    }
+   ]
+  },
+  {
+   "key": "aNueNue|M60E",
+   "brand": "aNueNue",
+   "model": "M60E",
+   "style": "北歐文青居家",
+   "file": "M60E",
+   "main": 6,
+   "images": [
+    {
+     "src": "aNueNue/M60E/M60E_m01.jpg",
+     "label": "主圖"
+    },
+    {
+     "src": "aNueNue/M60E/M60E_m02.jpg",
+     "label": "白底"
+    },
+    {
+     "src": "aNueNue/M60E/M60E_m03.jpg",
+     "label": "三大重點"
+    },
+    {
+     "src": "aNueNue/M60E/M60E_m04.jpg",
+     "label": "細節"
+    },
+    {
+     "src": "aNueNue/M60E/M60E_m05.jpg",
+     "label": "內容物"
+    },
+    {
+     "src": "aNueNue/M60E/M60E_m06.jpg",
+     "label": "規格"
+    },
+    {
+     "src": "aNueNue/M60E/M60E_i01.jpg",
+     "label": "內文 01"
+    },
+    {
+     "src": "aNueNue/M60E/M60E_i02.jpg",
+     "label": "內文 02"
+    },
+    {
+     "src": "aNueNue/M60E/M60E_i03.jpg",
+     "label": "內文 03"
+    },
+    {
+     "src": "aNueNue/M60E/M60E_i04.jpg",
+     "label": "內文 04"
+    },
+    {
+     "src": "aNueNue/M60E/M60E_i05.jpg",
+     "label": "內文 05"
+    },
+    {
+     "src": "aNueNue/M60E/M60E_i06.jpg",
+     "label": "內文 06"
+    },
+    {
+     "src": "aNueNue/M60E/M60E_i07.jpg",
+     "label": "內文 07"
+    },
+    {
+     "src": "aNueNue/M60E/M60E_i08.jpg",
+     "label": "內文 08"
+    },
+    {
+     "src": "aNueNue/M60E/M60E_i09.jpg",
+     "label": "內文 09"
+    },
+    {
+     "src": "aNueNue/M60E/M60E_i10.jpg",
+     "label": "內文 10"
+    },
+    {
+     "src": "aNueNue/M60E/M60E_i11.jpg",
+     "label": "內文 11"
+    }
+   ],
+   "listings": [
+    {
+     "pf": "PChome",
+     "id": "DMAFH3-A900HIUTZ",
+     "url": "https://24h.pchome.com.tw/prod/DMAFH3-A900HIUTZ",
+     "name": "aNueNue M60E 吉他旅行系列 36吋 旅行木吉他 電聲款",
+     "newName": "aNueNue M60E 吉他旅行系列 36吋 旅行木吉他 電聲款",
+     "stock": 10
+    },
+    {
+     "pf": "MOMO",
+     "id": "11445916",
+     "url": "https://www.momoshop.com.tw/product/11445916",
+     "name": "【aNueNue】M60E 吉他旅行系列 36吋 旅行木吉他 電聲款(原廠保固公司貨 五大配件加贈調音器)",
+     "newName": "【aNueNue】M60E 吉他旅行系列 36吋 旅行木吉他 電聲款(原廠保固公司貨 附五大配件＋調音器)",
+     "stock": 1
     }
    ]
   }
