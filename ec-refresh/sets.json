@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 15:40",
+ "updated": "2026-11-30 15:41",
  "sets": [
   {
    "key": "aNueNue|MY10",
@@ -5034,96 +5034,6 @@
    "variants": []
   },
   {
-   "key": "aNueNue|NINO520",
-   "brand": "aNueNue",
-   "model": "Nino 520",
-   "style": "手繪插畫手帳",
-   "file": "NINO520",
-   "main": 6,
-   "images": [
-    {
-     "src": "aNueNue/NINO520/NINO520_m01.jpg",
-     "label": "主圖"
-    },
-    {
-     "src": "aNueNue/NINO520/NINO520_m02.jpg",
-     "label": "白底"
-    },
-    {
-     "src": "aNueNue/NINO520/NINO520_m03.jpg",
-     "label": "三大重點"
-    },
-    {
-     "src": "aNueNue/NINO520/NINO520_m04.jpg",
-     "label": "細節"
-    },
-    {
-     "src": "aNueNue/NINO520/NINO520_m05.jpg",
-     "label": "內容物"
-    },
-    {
-     "src": "aNueNue/NINO520/NINO520_m06.jpg",
-     "label": "規格"
-    },
-    {
-     "src": "aNueNue/NINO520/NINO520_i01.jpg",
-     "label": "內文 01"
-    },
-    {
-     "src": "aNueNue/NINO520/NINO520_i02.jpg",
-     "label": "內文 02"
-    },
-    {
-     "src": "aNueNue/NINO520/NINO520_i03.jpg",
-     "label": "內文 03"
-    },
-    {
-     "src": "aNueNue/NINO520/NINO520_i04.jpg",
-     "label": "內文 04"
-    },
-    {
-     "src": "aNueNue/NINO520/NINO520_i05.jpg",
-     "label": "內文 05"
-    },
-    {
-     "src": "aNueNue/NINO520/NINO520_i06.jpg",
-     "label": "內文 06"
-    },
-    {
-     "src": "aNueNue/NINO520/NINO520_i07.jpg",
-     "label": "內文 07"
-    },
-    {
-     "src": "aNueNue/NINO520/NINO520_i08.jpg",
-     "label": "內文 08"
-    },
-    {
-     "src": "aNueNue/NINO520/NINO520_i09.jpg",
-     "label": "內文 09"
-    },
-    {
-     "src": "aNueNue/NINO520/NINO520_i10.jpg",
-     "label": "內文 10"
-    },
-    {
-     "src": "aNueNue/NINO520/NINO520_i11.jpg",
-     "label": "內文 11"
-    }
-   ],
-   "listings": [
-    {
-     "pf": "MOMO",
-     "id": "14869742",
-     "url": "https://www.momoshop.com.tw/product/14869742",
-     "name": "【aNueNue】Nino 520 小尼龍吉他 古典吉他(贈送原廠琴袋/調音器/配件包 原廠公司貨)",
-     "newName": "【aNueNue】Nino 520 小尼龍吉他 古典吉他(附原廠琴袋/調音器/配件包 原廠公司貨)",
-     "stock": 27,
-     "first": ""
-    }
-   ],
-   "variants": []
-  },
-  {
    "key": "aNueNue|MTK",
    "brand": "aNueNue",
    "model": "MTK",
@@ -5302,6 +5212,162 @@
     }
    ],
    "variants": []
+  },
+  {
+   "key": "aNueNue|NINO520",
+   "brand": "aNueNue",
+   "model": "Nino 520",
+   "style": "手繪插畫手帳",
+   "file": "NINO520",
+   "main": 6,
+   "images": [
+    {
+     "src": "aNueNue/NINO520/NINO520_m01.jpg",
+     "label": "主圖"
+    },
+    {
+     "src": "aNueNue/NINO520/NINO520_m02.jpg",
+     "label": "白底"
+    },
+    {
+     "src": "aNueNue/NINO520/NINO520_m03.jpg",
+     "label": "三大重點"
+    },
+    {
+     "src": "aNueNue/NINO520/NINO520_m04.jpg",
+     "label": "細節"
+    },
+    {
+     "src": "aNueNue/NINO520/NINO520_m05.jpg",
+     "label": "內容物"
+    },
+    {
+     "src": "aNueNue/NINO520/NINO520_m06.jpg",
+     "label": "規格"
+    },
+    {
+     "src": "aNueNue/NINO520/NINO520_i01.jpg",
+     "label": "內文 01"
+    },
+    {
+     "src": "aNueNue/NINO520/NINO520_i02.jpg",
+     "label": "內文 02"
+    },
+    {
+     "src": "aNueNue/NINO520/NINO520_i03.jpg",
+     "label": "內文 03"
+    },
+    {
+     "src": "aNueNue/NINO520/NINO520_i04.jpg",
+     "label": "內文 04"
+    },
+    {
+     "src": "aNueNue/NINO520/NINO520_i05.jpg",
+     "label": "內文 05"
+    },
+    {
+     "src": "aNueNue/NINO520/NINO520_i06.jpg",
+     "label": "內文 06"
+    },
+    {
+     "src": "aNueNue/NINO520/NINO520_i07.jpg",
+     "label": "內文 07"
+    },
+    {
+     "src": "aNueNue/NINO520/NINO520_i08.jpg",
+     "label": "內文 08"
+    },
+    {
+     "src": "aNueNue/NINO520/NINO520_i09.jpg",
+     "label": "內文 09"
+    },
+    {
+     "src": "aNueNue/NINO520/NINO520_i10.jpg",
+     "label": "內文 10"
+    },
+    {
+     "src": "aNueNue/NINO520/NINO520_i11.jpg",
+     "label": "內文 11"
+    }
+   ],
+   "listings": [
+    {
+     "pf": "MOMO",
+     "id": "14869742",
+     "url": "https://www.momoshop.com.tw/product/14869742",
+     "name": "【aNueNue】Nino 520 小尼龍吉他 古典吉他(贈送原廠琴袋/調音器/配件包 原廠公司貨)",
+     "newName": "【aNueNue】Nino 520 小尼龍吉他 古典吉他(附原廠琴袋/調音器/配件包 原廠公司貨)",
+     "stock": 27,
+     "first": ""
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ3G-A900JMMN3",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3G-A900JMMN3",
+     "name": "aNueNue N520 AC+調音器",
+     "newName": "aNueNue N520 AC+調音器",
+     "stock": 0,
+     "first": "aNueNue/NINO520/NINO520_v_AC.jpg"
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ3G-A900JMMNM",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3G-A900JMMNM",
+     "name": "aNueNue N520+調音器",
+     "newName": "aNueNue N520+調音器",
+     "stock": 0,
+     "first": ""
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ3G-A900JMMNM",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3G-A900JMMNM",
+     "name": "aNueNue N520+調音器",
+     "newName": "aNueNue N520+調音器",
+     "stock": 5,
+     "first": ""
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ3G-A900JMMNM",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3G-A900JMMNM",
+     "name": "aNueNue N520+調音器",
+     "newName": "aNueNue N520+調音器",
+     "stock": 5,
+     "first": ""
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ3G-A900JMMNM",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3G-A900JMMNM",
+     "name": "aNueNue N520+調音器",
+     "newName": "aNueNue N520+調音器",
+     "stock": 4,
+     "first": ""
+    }
+   ],
+   "variants": [
+    {
+     "code": "SP",
+     "name": "春日粉",
+     "src": "aNueNue/NINO520/NINO520_v_SP.jpg"
+    },
+    {
+     "code": "SB",
+     "name": "盛夏藍",
+     "src": "aNueNue/NINO520/NINO520_v_SB.jpg"
+    },
+    {
+     "code": "AC",
+     "name": "秋色松",
+     "src": "aNueNue/NINO520/NINO520_v_AC.jpg"
+    },
+    {
+     "code": "WW",
+     "name": "冬雪白",
+     "src": "aNueNue/NINO520/NINO520_v_WW.jpg"
+    }
+   ]
   }
  ]
 }
