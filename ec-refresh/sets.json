@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 14:45",
+ "updated": "2026-11-30 14:47",
  "sets": [
   {
    "key": "aNueNue|K1",
@@ -326,6 +326,158 @@
      "name": "【aNueNue】MC-10 色彩旅行吉他系列 原聲款(原廠保固公司貨 五大配件加贈調音器)",
      "newName": "【aNueNue】MC-10 色彩旅行吉他系列 原聲款(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 5
+    }
+   ]
+  },
+  {
+   "key": "aNueNue|UC10",
+   "brand": "aNueNue",
+   "model": "UC10",
+   "style": "馬卡龍色塊",
+   "file": "UC10",
+   "main": 6,
+   "images": [
+    {
+     "src": "aNueNue/UC10/UC10_m01.jpg",
+     "label": "主圖"
+    },
+    {
+     "src": "aNueNue/UC10/UC10_m02.jpg",
+     "label": "白底"
+    },
+    {
+     "src": "aNueNue/UC10/UC10_m03.jpg",
+     "label": "三大重點"
+    },
+    {
+     "src": "aNueNue/UC10/UC10_m04.jpg",
+     "label": "細節"
+    },
+    {
+     "src": "aNueNue/UC10/UC10_m05.jpg",
+     "label": "內容物"
+    },
+    {
+     "src": "aNueNue/UC10/UC10_m06.jpg",
+     "label": "規格"
+    },
+    {
+     "src": "aNueNue/UC10/UC10_i01.jpg",
+     "label": "內文 01"
+    },
+    {
+     "src": "aNueNue/UC10/UC10_i02.jpg",
+     "label": "內文 02"
+    },
+    {
+     "src": "aNueNue/UC10/UC10_i03.jpg",
+     "label": "內文 03"
+    },
+    {
+     "src": "aNueNue/UC10/UC10_i04.jpg",
+     "label": "內文 04"
+    },
+    {
+     "src": "aNueNue/UC10/UC10_i05.jpg",
+     "label": "內文 05"
+    },
+    {
+     "src": "aNueNue/UC10/UC10_i06.jpg",
+     "label": "內文 06"
+    },
+    {
+     "src": "aNueNue/UC10/UC10_i07.jpg",
+     "label": "內文 07"
+    },
+    {
+     "src": "aNueNue/UC10/UC10_i08.jpg",
+     "label": "內文 08"
+    },
+    {
+     "src": "aNueNue/UC10/UC10_i09.jpg",
+     "label": "內文 09"
+    },
+    {
+     "src": "aNueNue/UC10/UC10_i10.jpg",
+     "label": "內文 10"
+    },
+    {
+     "src": "aNueNue/UC10/UC10_i11.jpg",
+     "label": "內文 11"
+    }
+   ],
+   "listings": [
+    {
+     "pf": "PChome",
+     "id": "DEBJ3G-A900HZCE8",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3G-A900HZCE8",
+     "name": "aNueNue UC-10E AM 杏奶白 色彩系列 23吋 面單烏克麗麗 電聲款",
+     "newName": "aNueNue UC-10E AM 杏奶白 色彩系列 23吋 面單烏克麗麗 電聲款",
+     "stock": 8
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ3G-A900HZCGD",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3G-A900HZCGD",
+     "name": "aNueNue UC-10 LCE 珊瑚橘 色彩系列 23吋 面單烏克麗麗 電聲款",
+     "newName": "aNueNue UC-10 LCE 珊瑚橘 色彩系列 23吋 面單烏克麗麗 電聲款",
+     "stock": 10
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ3G-A900HZCI7",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3G-A900HZCI7",
+     "name": "aNueNue UC-10 BFE 森林綠 色彩系列 23吋 面單烏克麗麗 電聲款",
+     "newName": "aNueNue UC-10 BFE 森林綠 色彩系列 23吋 面單烏克麗麗 電聲款",
+     "stock": 10
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ3G-A900HZCID",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3G-A900HZCID",
+     "name": "aNueNue UC-10 BAE 阿羅納藍 色彩系列 23吋 面單烏克麗麗 電聲款",
+     "newName": "aNueNue UC-10 BAE 阿羅納藍 色彩系列 23吋 面單烏克麗麗 電聲款",
+     "stock": 10
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ3G-A900HZCIJ",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3G-A900HZCIJ",
+     "name": "aNueNue UC-10 QSE 寧靜灰 色彩系列 23吋 面單烏克麗麗 電聲款",
+     "newName": "aNueNue UC-10 QSE 寧靜灰 色彩系列 23吋 面單烏克麗麗 電聲款",
+     "stock": 10
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ3G-A900HZCJ3",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3G-A900HZCJ3",
+     "name": "aNueNue UC-10 BBE 暗夜黑 色彩系列 23吋 面單烏克麗麗 電聲款",
+     "newName": "aNueNue UC-10 BBE 暗夜黑 色彩系列 23吋 面單烏克麗麗 電聲款",
+     "stock": 10
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ3G-A900HZCJ7",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3G-A900HZCJ7",
+     "name": "aNueNue UC-10 IGE 冰湖綠 色彩系列 23吋 面單烏克麗麗 電聲款",
+     "newName": "aNueNue UC-10 IGE 冰湖綠 色彩系列 23吋 面單烏克麗麗 電聲款",
+     "stock": 10
+    },
+    {
+     "pf": "MOMO",
+     "id": "11327317",
+     "url": "https://www.momoshop.com.tw/product/11327317",
+     "name": "【aNueNue】UC 10 色彩烏克麗麗系列(原廠保固公司貨 五大配件加贈調音器)",
+     "newName": "【aNueNue】UC 10 色彩烏克麗麗系列(原廠保固公司貨 附五大配件＋調音器)",
+     "stock": 55
+    },
+    {
+     "pf": "MOMO",
+     "id": "11327201",
+     "url": "https://www.momoshop.com.tw/product/11327201",
+     "name": "【aNueNue】UC 10 色彩烏克麗麗系列 2023新版(原廠保固公司貨 五大配件加贈調音器)",
+     "newName": "【aNueNue】UC 10 色彩烏克麗麗系列 2023新版(原廠保固公司貨 附五大配件＋調音器)",
+     "stock": 32
     }
    ]
   }
