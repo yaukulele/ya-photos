@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 23:58",
+ "updated": "2026-12-01 03:11",
  "sets": [
   {
    "key": "aNueNue|AC60",
@@ -3210,7 +3210,7 @@
      "id": "DMAFH3-A900HM5R4",
      "url": "https://24h.pchome.com.tw/prod/DMAFH3-A900HM5R4",
      "name": "aNueNue L200 原創全單系列 41吋 彩虹人木吉他 原聲款(贈送原廠琴盒、原廠配件包、調音器、吉他保護貼)",
-     "newName": "【aNueNue】L200 41吋 附調音器・配件包・保護貼 全單 月亮雲杉木 木吉他",
+     "newName": "【aNueNue】L200 41吋 附木製琴盒・調音器・配件包・保護貼 全單 月亮雲杉木 木吉他",
      "stock": 10,
      "first": "aNueNue/L200/L200_f_DMAFH3A900HM5R4.jpg",
      "extra": "aNueNue/L200/L200_x_DMAFH3A900HM5R4.jpg",
@@ -3218,23 +3218,24 @@
       "text": [],
       "cert": "（未填）",
       "name": [
-       "前台品名有附「調音器、配件包、吉他保護貼」，後台名稱沒寫"
+       "前台品名有附「原廠琴盒、調音器、配件包、吉他保護貼」，後台名稱沒寫"
       ],
       "extras": [
+       "原廠琴盒",
        "調音器",
        "配件包",
        "吉他保護貼"
       ],
-      "suggestBack": "aNueNue L200 原創全單系列 41吋 彩虹人木吉他 原聲款（附調音器、配件包、吉他保護貼）",
+      "suggestBack": "aNueNue L200 原創全單系列 41吋 彩虹人木吉他 原聲款（附原廠琴盒、調音器、配件包、吉他保護貼）",
       "backName": "aNueNue L200 原創全單系列 41吋 彩虹人木吉他 原聲款",
       "frontName": "aNueNue L200 原創全單系列 41吋 彩虹人木吉他 原聲款(贈送原廠琴盒、原廠配件包、調音器、吉他保護貼)",
       "order": [
        "要寫「附」不寫贈／送"
       ],
-      "suggestName": "【aNueNue】L200 41吋 附調音器・配件包・保護貼 全單 月亮雲杉木 木吉他",
+      "suggestName": "【aNueNue】L200 41吋 附木製琴盒・調音器・配件包・保護貼 全單 月亮雲杉木 木吉他",
       "slogan": {
        "now": "",
-       "suggest": "附調音器 開箱就能彈"
+       "suggest": "附木製琴盒＋調音器 開箱就能彈"
       }
      }
     },
@@ -3243,7 +3244,7 @@
      "id": "DMAFH3-A900HM5R5",
      "url": "https://24h.pchome.com.tw/prod/DMAFH3-A900HM5R5",
      "name": "aNueNue L200E 原創全單系列 41吋 彩虹人木吉他 電聲款(贈送原廠琴盒、原廠配件包、調音器、吉他保護貼)",
-     "newName": "【aNueNue】L200E 41吋 附調音器・配件包・保護貼 全單 月亮雲杉木 木吉他 電聲款",
+     "newName": "【aNueNue】L200E 41吋 附木製琴盒・調音器・配件包・保護貼 全單 月亮雲杉木 木吉他 電聲款",
      "stock": 9,
      "first": "aNueNue/L200/L200_f_DMAFH3A900HM5R5.jpg",
      "extra": "aNueNue/L200/L200_x_DMAFH3A900HM5R5.jpg",
@@ -3251,23 +3252,24 @@
       "text": [],
       "cert": "（未填）",
       "name": [
-       "前台品名有附「調音器、配件包、吉他保護貼」，後台名稱沒寫"
+       "前台品名有附「原廠琴盒、調音器、配件包、吉他保護貼」，後台名稱沒寫"
       ],
       "extras": [
+       "原廠琴盒",
        "調音器",
        "配件包",
        "吉他保護貼"
       ],
-      "suggestBack": "aNueNue L200E 原創全單系列 41吋 彩虹人木吉他 電聲款（附調音器、配件包、吉他保護貼）",
+      "suggestBack": "aNueNue L200E 原創全單系列 41吋 彩虹人木吉他 電聲款（附原廠琴盒、調音器、配件包、吉他保護貼）",
       "backName": "aNueNue L200E 原創全單系列 41吋 彩虹人木吉他 電聲款",
       "frontName": "aNueNue L200E 原創全單系列 41吋 彩虹人木吉他 電聲款(贈送原廠琴盒、原廠配件包、調音器、吉他保護貼)",
       "order": [
        "要寫「附」不寫贈／送"
       ],
-      "suggestName": "【aNueNue】L200E 41吋 附調音器・配件包・保護貼 全單 月亮雲杉木 木吉他 電聲款",
+      "suggestName": "【aNueNue】L200E 41吋 附木製琴盒・調音器・配件包・保護貼 全單 月亮雲杉木 木吉他 電聲款",
       "slogan": {
        "now": "",
-       "suggest": "附調音器 開箱就能彈"
+       "suggest": "附木製琴盒＋調音器 開箱就能彈"
       }
      }
     },
@@ -3276,7 +3278,7 @@
      "id": "11455978",
      "url": "https://www.momoshop.com.tw/product/11455978",
      "name": "【aNueNue】L200E 原創全單系列 41吋 木吉他 電聲款(原廠保固公司貨 五大配件加贈調音器)",
-     "newName": "【aNueNue】L200E 41吋 附琴袋・調音器・彈片等7樣配件 全單 月亮雲杉木 木吉他 電聲款",
+     "newName": "【aNueNue】L200E 41吋 附木製琴盒・調音器・彈片等7樣配件 全單 月亮雲杉木 木吉他 電聲款",
      "stock": 9,
      "first": "aNueNue/L200/L200_f_11455978.jpg",
      "extra": "aNueNue/L200/L200_x_11455978.jpg",
@@ -3298,10 +3300,10 @@
       "order": [
        "要寫「附」不寫贈／送"
       ],
-      "suggestName": "【aNueNue】L200E 41吋 附琴袋・調音器・彈片等7樣配件 全單 月亮雲杉木 木吉他 電聲款",
+      "suggestName": "【aNueNue】L200E 41吋 附木製琴盒・調音器・彈片等7樣配件 全單 月亮雲杉木 木吉他 電聲款",
       "slogan": {
        "now": "Anuenue L系列原創面單",
-       "suggest": "附琴袋＋調音器 開箱就能彈"
+       "suggest": "附木製琴盒＋調音器 開箱就能彈"
       }
      }
     },
@@ -3310,7 +3312,7 @@
      "id": "11455977",
      "url": "https://www.momoshop.com.tw/product/11455977",
      "name": "【aNueNue】L200 原創全單系列 41吋 木吉他(原廠保固公司貨 五大配件加贈調音器)",
-     "newName": "【aNueNue】L200 41吋 附琴袋・調音器・彈片等7樣配件 全單 月亮雲杉木 木吉他",
+     "newName": "【aNueNue】L200 41吋 附木製琴盒・調音器・彈片等7樣配件 全單 月亮雲杉木 木吉他",
      "stock": 10,
      "first": "aNueNue/L200/L200_f_11455977.jpg",
      "extra": "aNueNue/L200/L200_x_11455977.jpg",
@@ -3332,10 +3334,10 @@
       "order": [
        "要寫「附」不寫贈／送"
       ],
-      "suggestName": "【aNueNue】L200 41吋 附琴袋・調音器・彈片等7樣配件 全單 月亮雲杉木 木吉他",
+      "suggestName": "【aNueNue】L200 41吋 附木製琴盒・調音器・彈片等7樣配件 全單 月亮雲杉木 木吉他",
       "slogan": {
        "now": "Anuenue L系列原創面單",
-       "suggest": "附琴袋＋調音器 開箱就能彈"
+       "suggest": "附木製琴盒＋調音器 開箱就能彈"
       }
      }
     }
@@ -5521,7 +5523,7 @@
      "id": "DMAFH3-A900HJ4LI",
      "url": "https://24h.pchome.com.tw/prod/DMAFH3-A900HJ4LI",
      "name": "aNueNue M200 原創全單系列 36吋 旅行木吉他 原聲款款(贈送原廠琴盒、原廠配件包、調音器、吉他保護貼)",
-     "newName": "【aNueNue】M200 36吋 附調音器・配件包・保護貼 全單 月亮雲杉木 木吉他",
+     "newName": "【aNueNue】M200 36吋 附木製琴盒・調音器・配件包・保護貼 全單 月亮雲杉木 木吉他",
      "stock": 10,
      "first": "aNueNue/M200/M200_f_DMAFH3A900HJ4LI.jpg",
      "extra": "aNueNue/M200/M200_x_DMAFH3A900HJ4LI.jpg",
@@ -5529,23 +5531,24 @@
       "text": [],
       "cert": "（未填）",
       "name": [
-       "前台品名有附「調音器、配件包、吉他保護貼」，後台名稱沒寫"
+       "前台品名有附「原廠琴盒、調音器、配件包、吉他保護貼」，後台名稱沒寫"
       ],
       "extras": [
+       "原廠琴盒",
        "調音器",
        "配件包",
        "吉他保護貼"
       ],
-      "suggestBack": "aNueNue M200 原創全單系列 36吋 旅行木吉他 原聲款（附調音器、配件包、吉他保護貼）",
+      "suggestBack": "aNueNue M200 原創全單系列 36吋 旅行木吉他 原聲款（附原廠琴盒、調音器、配件包、吉他保護貼）",
       "backName": "aNueNue M200 原創全單系列 36吋 旅行木吉他 原聲款",
       "frontName": "aNueNue M200 原創全單系列 36吋 旅行木吉他 原聲款款(贈送原廠琴盒、原廠配件包、調音器、吉他保護貼)",
       "order": [
        "要寫「附」不寫贈／送"
       ],
-      "suggestName": "【aNueNue】M200 36吋 附調音器・配件包・保護貼 全單 月亮雲杉木 木吉他",
+      "suggestName": "【aNueNue】M200 36吋 附木製琴盒・調音器・配件包・保護貼 全單 月亮雲杉木 木吉他",
       "slogan": {
        "now": "",
-       "suggest": "附調音器 開箱就能彈"
+       "suggest": "附木製琴盒＋調音器 開箱就能彈"
       }
      }
     },
@@ -5554,7 +5557,7 @@
      "id": "DMAFH3-A900HJ4LK",
      "url": "https://24h.pchome.com.tw/prod/DMAFH3-A900HJ4LK",
      "name": "aNueNue M200E 原創全單系列 36吋 旅行木吉他 電聲款(贈送原廠琴盒、原廠配件包、調音器、吉他保護貼)",
-     "newName": "【aNueNue】M200E 36吋 附調音器・配件包・保護貼 全單 月亮雲杉木 木吉他 電聲款",
+     "newName": "【aNueNue】M200E 36吋 附木製琴盒・調音器・配件包・保護貼 全單 月亮雲杉木 木吉他 電聲款",
      "stock": 9,
      "first": "aNueNue/M200/M200_f_DMAFH3A900HJ4LK.jpg",
      "extra": "aNueNue/M200/M200_x_DMAFH3A900HJ4LK.jpg",
@@ -5562,23 +5565,24 @@
       "text": [],
       "cert": "（未填）",
       "name": [
-       "前台品名有附「調音器、配件包、吉他保護貼」，後台名稱沒寫"
+       "前台品名有附「原廠琴盒、調音器、配件包、吉他保護貼」，後台名稱沒寫"
       ],
       "extras": [
+       "原廠琴盒",
        "調音器",
        "配件包",
        "吉他保護貼"
       ],
-      "suggestBack": "aNueNue M200E 原創全單系列 36吋 旅行木吉他 電聲款（附調音器、配件包、吉他保護貼）",
+      "suggestBack": "aNueNue M200E 原創全單系列 36吋 旅行木吉他 電聲款（附原廠琴盒、調音器、配件包、吉他保護貼）",
       "backName": "aNueNue M200E 原創全單系列 36吋 旅行木吉他 電聲款",
       "frontName": "aNueNue M200E 原創全單系列 36吋 旅行木吉他 電聲款(贈送原廠琴盒、原廠配件包、調音器、吉他保護貼)",
       "order": [
        "要寫「附」不寫贈／送"
       ],
-      "suggestName": "【aNueNue】M200E 36吋 附調音器・配件包・保護貼 全單 月亮雲杉木 木吉他 電聲款",
+      "suggestName": "【aNueNue】M200E 36吋 附木製琴盒・調音器・配件包・保護貼 全單 月亮雲杉木 木吉他 電聲款",
       "slogan": {
        "now": "",
-       "suggest": "附調音器 開箱就能彈"
+       "suggest": "附木製琴盒＋調音器 開箱就能彈"
       }
      }
     },
@@ -5587,7 +5591,7 @@
      "id": "11445921",
      "url": "https://www.momoshop.com.tw/product/11445921",
      "name": "【aNueNue】M200E 原創全單系列 36吋 旅行木吉他 電聲款(原廠保固公司貨 五大配件加贈調音器)",
-     "newName": "【aNueNue】M200E 36吋 附琴袋・調音器・彈片等7樣配件 全單 月亮雲杉木 木吉他 電聲款",
+     "newName": "【aNueNue】M200E 36吋 附木製琴盒・調音器・彈片等7樣配件 全單 月亮雲杉木 木吉他 電聲款",
      "stock": 9,
      "first": "aNueNue/M200/M200_f_11445921.jpg",
      "extra": "aNueNue/M200/M200_x_11445921.jpg",
@@ -5609,10 +5613,10 @@
       "order": [
        "要寫「附」不寫贈／送"
       ],
-      "suggestName": "【aNueNue】M200E 36吋 附琴袋・調音器・彈片等7樣配件 全單 月亮雲杉木 木吉他 電聲款",
+      "suggestName": "【aNueNue】M200E 36吋 附木製琴盒・調音器・彈片等7樣配件 全單 月亮雲杉木 木吉他 電聲款",
       "slogan": {
        "now": "Anuenue M系列原創全單",
-       "suggest": "附琴袋＋調音器 開箱就能彈"
+       "suggest": "附木製琴盒＋調音器 開箱就能彈"
       }
      }
     },
@@ -5621,7 +5625,7 @@
      "id": "11395525",
      "url": "https://www.momoshop.com.tw/product/11395525",
      "name": "【aNueNue】M200 原創全單系列 36吋 旅行木吉他(原廠保固公司貨 五大配件加贈調音器)",
-     "newName": "【aNueNue】M200 36吋 附琴袋・調音器・彈片等7樣配件 全單 月亮雲杉木 木吉他",
+     "newName": "【aNueNue】M200 36吋 附木製琴盒・調音器・彈片等7樣配件 全單 月亮雲杉木 木吉他",
      "stock": 10,
      "first": "aNueNue/M200/M200_f_11395525.jpg",
      "extra": "aNueNue/M200/M200_x_11395525.jpg",
@@ -5643,10 +5647,10 @@
       "order": [
        "要寫「附」不寫贈／送"
       ],
-      "suggestName": "【aNueNue】M200 36吋 附琴袋・調音器・彈片等7樣配件 全單 月亮雲杉木 木吉他",
+      "suggestName": "【aNueNue】M200 36吋 附木製琴盒・調音器・彈片等7樣配件 全單 月亮雲杉木 木吉他",
       "slogan": {
        "now": "Anuenue M系列原創全單",
-       "suggest": "附琴袋＋調音器 開箱就能彈"
+       "suggest": "附木製琴盒＋調音器 開箱就能彈"
       }
      }
     }
