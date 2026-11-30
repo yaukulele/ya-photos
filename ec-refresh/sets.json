@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 15:21",
+ "updated": "2026-11-30 15:25",
  "sets": [
   {
    "key": "aNueNue|MC10",
@@ -3478,6 +3478,350 @@
      "name": "【aNueNue】SS1 面單系列 21吋烏克麗麗(原廠保固公司貨 五大配件加贈調音器)",
      "newName": "【aNueNue】SS1 面單系列 21吋烏克麗麗(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 9
+    }
+   ]
+  },
+  {
+   "key": "aNueNue|AC60",
+   "brand": "aNueNue",
+   "model": "AC60",
+   "style": "夏威夷海島",
+   "file": "AC60",
+   "main": 6,
+   "images": [
+    {
+     "src": "aNueNue/AC60/AC60_m01.jpg",
+     "label": "主圖"
+    },
+    {
+     "src": "aNueNue/AC60/AC60_m02.jpg",
+     "label": "白底"
+    },
+    {
+     "src": "aNueNue/AC60/AC60_m03.jpg",
+     "label": "三大重點"
+    },
+    {
+     "src": "aNueNue/AC60/AC60_m04.jpg",
+     "label": "細節"
+    },
+    {
+     "src": "aNueNue/AC60/AC60_m05.jpg",
+     "label": "內容物"
+    },
+    {
+     "src": "aNueNue/AC60/AC60_m06.jpg",
+     "label": "規格"
+    },
+    {
+     "src": "aNueNue/AC60/AC60_i01.jpg",
+     "label": "內文 01"
+    },
+    {
+     "src": "aNueNue/AC60/AC60_i02.jpg",
+     "label": "內文 02"
+    },
+    {
+     "src": "aNueNue/AC60/AC60_i03.jpg",
+     "label": "內文 03"
+    },
+    {
+     "src": "aNueNue/AC60/AC60_i04.jpg",
+     "label": "內文 04"
+    },
+    {
+     "src": "aNueNue/AC60/AC60_i05.jpg",
+     "label": "內文 05"
+    },
+    {
+     "src": "aNueNue/AC60/AC60_i06.jpg",
+     "label": "內文 06"
+    },
+    {
+     "src": "aNueNue/AC60/AC60_i07.jpg",
+     "label": "內文 07"
+    },
+    {
+     "src": "aNueNue/AC60/AC60_i08.jpg",
+     "label": "內文 08"
+    },
+    {
+     "src": "aNueNue/AC60/AC60_i09.jpg",
+     "label": "內文 09"
+    },
+    {
+     "src": "aNueNue/AC60/AC60_i10.jpg",
+     "label": "內文 10"
+    },
+    {
+     "src": "aNueNue/AC60/AC60_i11.jpg",
+     "label": "內文 11"
+    }
+   ],
+   "listings": [
+    {
+     "pf": "PChome",
+     "id": "DMAFG7-A900HKUPP",
+     "url": "https://24h.pchome.com.tw/prod/DMAFG7-A900HKUPP",
+     "name": "aNueNue AC60 夏威夷夢系列 23吋 全單烏克麗麗 原聲款",
+     "newName": "aNueNue AC60 夏威夷夢系列 23吋 全單烏克麗麗 原聲款",
+     "stock": 10
+    },
+    {
+     "pf": "PChome",
+     "id": "DMAFG7-A900HKUR9",
+     "url": "https://24h.pchome.com.tw/prod/DMAFG7-A900HKUR9",
+     "name": "aNueNue AC60E 夏威夷夢系列 23吋 全單烏克麗麗 電聲款",
+     "newName": "aNueNue AC60E 夏威夷夢系列 23吋 全單烏克麗麗 電聲款",
+     "stock": 10
+    },
+    {
+     "pf": "MOMO",
+     "id": "11543698",
+     "url": "https://www.momoshop.com.tw/product/11543698",
+     "name": "【aNueNue】AC60E 全單系列 23吋烏克麗麗 電聲款(原廠保固公司貨 五大配件加贈調音器)",
+     "newName": "【aNueNue】AC60E 全單系列 23吋烏克麗麗 電聲款(原廠保固公司貨 附五大配件＋調音器)",
+     "stock": 8
+    },
+    {
+     "pf": "MOMO",
+     "id": "11402232",
+     "url": "https://www.momoshop.com.tw/product/11402232",
+     "name": "【aNueNue】AC60 全單系列 23吋烏克麗麗(原廠保固公司貨 五大配件加贈調音器)",
+     "newName": "【aNueNue】AC60 全單系列 23吋烏克麗麗(原廠保固公司貨 附五大配件＋調音器)",
+     "stock": 12
+    }
+   ]
+  },
+  {
+   "key": "aNueNue|AMM2",
+   "brand": "aNueNue",
+   "model": "AMM2",
+   "style": "北歐文青居家",
+   "file": "AMM2",
+   "main": 6,
+   "images": [
+    {
+     "src": "aNueNue/AMM2/AMM2_m01.jpg",
+     "label": "主圖"
+    },
+    {
+     "src": "aNueNue/AMM2/AMM2_m02.jpg",
+     "label": "白底"
+    },
+    {
+     "src": "aNueNue/AMM2/AMM2_m03.jpg",
+     "label": "三大重點"
+    },
+    {
+     "src": "aNueNue/AMM2/AMM2_m04.jpg",
+     "label": "細節"
+    },
+    {
+     "src": "aNueNue/AMM2/AMM2_m05.jpg",
+     "label": "內容物"
+    },
+    {
+     "src": "aNueNue/AMM2/AMM2_m06.jpg",
+     "label": "規格"
+    },
+    {
+     "src": "aNueNue/AMM2/AMM2_i01.jpg",
+     "label": "內文 01"
+    },
+    {
+     "src": "aNueNue/AMM2/AMM2_i02.jpg",
+     "label": "內文 02"
+    },
+    {
+     "src": "aNueNue/AMM2/AMM2_i03.jpg",
+     "label": "內文 03"
+    },
+    {
+     "src": "aNueNue/AMM2/AMM2_i04.jpg",
+     "label": "內文 04"
+    },
+    {
+     "src": "aNueNue/AMM2/AMM2_i05.jpg",
+     "label": "內文 05"
+    },
+    {
+     "src": "aNueNue/AMM2/AMM2_i06.jpg",
+     "label": "內文 06"
+    },
+    {
+     "src": "aNueNue/AMM2/AMM2_i07.jpg",
+     "label": "內文 07"
+    },
+    {
+     "src": "aNueNue/AMM2/AMM2_i08.jpg",
+     "label": "內文 08"
+    },
+    {
+     "src": "aNueNue/AMM2/AMM2_i09.jpg",
+     "label": "內文 09"
+    },
+    {
+     "src": "aNueNue/AMM2/AMM2_i10.jpg",
+     "label": "內文 10"
+    },
+    {
+     "src": "aNueNue/AMM2/AMM2_i11.jpg",
+     "label": "內文 11"
+    }
+   ],
+   "listings": [
+    {
+     "pf": "PChome",
+     "id": "DMAFG7-A900HLGTL",
+     "url": "https://24h.pchome.com.tw/prod/DMAFG7-A900HLGTL",
+     "name": "aNueNue AMM2 全單非洲桃花心木系列 23吋 烏克麗麗 原聲款",
+     "newName": "aNueNue AMM2 全單非洲桃花心木系列 23吋 烏克麗麗 原聲款",
+     "stock": 10
+    },
+    {
+     "pf": "PChome",
+     "id": "DMAFG7-A900HLXYK",
+     "url": "https://24h.pchome.com.tw/prod/DMAFG7-A900HLXYK",
+     "name": "aNueNue AMM2E 全單非洲桃花心木系列 23吋 烏克麗麗 電聲款",
+     "newName": "aNueNue AMM2E 全單非洲桃花心木系列 23吋 烏克麗麗 電聲款",
+     "stock": 10
+    },
+    {
+     "pf": "MOMO",
+     "id": "12992989",
+     "url": "https://www.momoshop.com.tw/product/12992989",
+     "name": "【aNueNue】AMM2 全單系列 23吋烏克麗麗 電聲款(原廠保固公司貨 五大配件加贈調音器)",
+     "newName": "【aNueNue】AMM2 全單系列 23吋烏克麗麗 電聲款(原廠保固公司貨 附五大配件＋調音器)",
+     "stock": 1
+    }
+   ]
+  },
+  {
+   "key": "aNueNue|LYRA",
+   "brand": "aNueNue",
+   "model": "Lyra",
+   "style": "馬卡龍色塊",
+   "file": "LYRA",
+   "main": 6,
+   "images": [
+    {
+     "src": "aNueNue/LYRA/LYRA_m01.jpg",
+     "label": "主圖"
+    },
+    {
+     "src": "aNueNue/LYRA/LYRA_m02.jpg",
+     "label": "白底"
+    },
+    {
+     "src": "aNueNue/LYRA/LYRA_m03.jpg",
+     "label": "三大重點"
+    },
+    {
+     "src": "aNueNue/LYRA/LYRA_m04.jpg",
+     "label": "細節"
+    },
+    {
+     "src": "aNueNue/LYRA/LYRA_m05.jpg",
+     "label": "內容物"
+    },
+    {
+     "src": "aNueNue/LYRA/LYRA_m06.jpg",
+     "label": "規格"
+    },
+    {
+     "src": "aNueNue/LYRA/LYRA_i01.jpg",
+     "label": "內文 01"
+    },
+    {
+     "src": "aNueNue/LYRA/LYRA_i02.jpg",
+     "label": "內文 02"
+    },
+    {
+     "src": "aNueNue/LYRA/LYRA_i03.jpg",
+     "label": "內文 03"
+    },
+    {
+     "src": "aNueNue/LYRA/LYRA_i04.jpg",
+     "label": "內文 04"
+    },
+    {
+     "src": "aNueNue/LYRA/LYRA_i05.jpg",
+     "label": "內文 05"
+    },
+    {
+     "src": "aNueNue/LYRA/LYRA_i06.jpg",
+     "label": "內文 06"
+    },
+    {
+     "src": "aNueNue/LYRA/LYRA_i07.jpg",
+     "label": "內文 07"
+    },
+    {
+     "src": "aNueNue/LYRA/LYRA_i08.jpg",
+     "label": "內文 08"
+    },
+    {
+     "src": "aNueNue/LYRA/LYRA_i09.jpg",
+     "label": "內文 09"
+    },
+    {
+     "src": "aNueNue/LYRA/LYRA_i10.jpg",
+     "label": "內文 10"
+    },
+    {
+     "src": "aNueNue/LYRA/LYRA_i11.jpg",
+     "label": "內文 11"
+    }
+   ],
+   "listings": [
+    {
+     "pf": "PChome",
+     "id": "DEBJ3G-A900JCPIC",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3G-A900JCPIC",
+     "name": "aNueNue Lyra + 調音器",
+     "newName": "aNueNue Lyra + 調音器",
+     "stock": 0
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ3G-A900JCPIC",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3G-A900JCPIC",
+     "name": "aNueNue Lyra + 調音器",
+     "newName": "aNueNue Lyra + 調音器",
+     "stock": 5
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ3G-A900JCPIC",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3G-A900JCPIC",
+     "name": "aNueNue Lyra + 調音器",
+     "newName": "aNueNue Lyra + 調音器",
+     "stock": 2
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ3G-A900JCPIC",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3G-A900JCPIC",
+     "name": "aNueNue Lyra + 調音器",
+     "newName": "aNueNue Lyra + 調音器",
+     "stock": 5
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ3G-A900JCPIC",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3G-A900JCPIC",
+     "name": "aNueNue Lyra + 調音器",
+     "newName": "aNueNue Lyra + 調音器",
+     "stock": 2
+    },
+    {
+     "pf": "MOMO",
+     "id": "14579555",
+     "url": "https://www.momoshop.com.tw/product/14579555",
+     "name": "【aNueNue】Lyra 複合玻璃纖維烏克麗麗 (附六大配件好禮 含琴袋)",
+     "newName": "【aNueNue】Lyra 複合玻璃纖維烏克麗麗 (附六大配件好禮 含琴袋)",
+     "stock": 24
     }
    ]
   }
