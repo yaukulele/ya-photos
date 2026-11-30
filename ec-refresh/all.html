@@ -19,6 +19,10 @@ h1{font-size:22px;margin:4px 0}.lead{color:var(--mute);font-size:13px;margin:0 0
 .ck{display:flex;flex-direction:column;gap:4px;flex:none;font-size:14px}
 .ck label{white-space:nowrap;cursor:pointer}.ck input[type=text]{font:inherit;font-size:12px;width:150px;border:1px solid var(--line);border-radius:6px;padding:3px 6px}
 .zoom{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:20}.zoom img{max-width:96vw;max-height:96vh}.zoom.on{display:flex}
+.gb{font:inherit;font-size:12px;padding:2px 8px;border:1px solid var(--acc);color:var(--acc);background:#fff;border-radius:6px;cursor:pointer}
+#gal{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;z-index:30;overflow-y:auto}#gal.on{display:block}
+#gal .gw{max-width:760px;margin:0 auto;padding:16px;background:#fff;min-height:100%}#gal .gh{font-size:14px;margin-bottom:10px;word-break:break-all}
+#gal .gg img{display:block;width:100%;height:auto;margin:0 0 6px;border:0;border-radius:0;cursor:default}
 .out{width:100%;min-height:120px;font:13px monospace;display:none;margin-top:6px}
 @media(max-width:600px){.row{flex-wrap:wrap}.ck{flex-direction:row;flex-wrap:wrap}.ck input[type=text]{width:100%}}
 </style></head><body><div class="wrap">
@@ -36,9 +40,10 @@ h1{font-size:22px;margin:4px 0}.lead{color:var(--mute);font-size:13px;margin:0 0
 <div id="list"></div><div id="more" style="text-align:center;padding:12px"></div>
 </div>
 <div class="zoom" id="zoom"><img alt=""></div>
+<div id="gal"><div class="gw"><div class="gh"></div><div class="gg"></div></div></div>
 <script>
 const API_KEY='AIzaSyBFIekk-vqXwYlnwBSRqJ6LtIq1vgInOaI',DB='https://order-system-dddca-default-rtdb.firebaseio.com',ROOT='ecListingTodo';
-let TOK=null,ITEMS=[],ST={},LIMIT=200;
+let TOK=null,ITEMS=[],ST={},GAL={},LIMIT=200;
 async function token(){
   if(TOK&&TOK.exp>Date.now())return TOK.t;
   let rt=null;try{rt=localStorage.getItem('ecimg_rt')}catch(e){}
@@ -68,7 +73,7 @@ function render(){
   $('list').innerHTML=L.slice(0,LIMIT).map(x=>{const r=ST[x.k]||{};
     return `<div class="row ${r.off?'off':''} ${r.ref?'ref':''} ${r.keep?'keep':''}" data-k="${esc(x.k)}">${x.pic?`<img loading="lazy" referrerpolicy="no-referrer" src="${esc(x.pic)}" alt="">`:'<div style="width:72px;height:72px;background:#eee;border-radius:6px;flex:none"></div>'}
     <div class="info"><span class="pf ${x.pf}">${x.pf}</span> <a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.id)}</a> <b>${esc(x.brand)}</b>
-    <div class="nm">${esc(x.name)}</div><div class="sm">$${(x.price||0).toLocaleString()}　庫存 ${x.stock}${r.at?'　最後勾選 '+esc(r.at):''}</div></div>
+    <div class="nm">${esc(x.name)}</div><div class="sm">$${(x.price||0).toLocaleString()}　庫存 ${x.stock}${r.at?'　最後勾選 '+esc(r.at):''}　<button class="gb" data-g="${esc(x.k)}">看賣場圖${GAL[x.k]?'（'+GAL[x.k].length+'）':''}</button></div></div>
     <div class="ck"><label><input type="checkbox" data-f="off" ${r.off?'checked':''}> 要下架</label><label><input type="checkbox" data-f="ref" ${r.ref?'checked':''}> 要換新圖</label><label><input type="checkbox" data-f="keep" ${r.keep?'checked':''}> 不用動</label>
     <input type="text" data-f="note" placeholder="備註" value="${esc(r.note||'')}"></div></div>`}).join('');
   $('more').innerHTML=L.length>LIMIT?`<button id="mb" style="font:inherit;padding:8px 16px;border-radius:8px;border:1px solid var(--line);background:#fff">再顯示 200 個（共 ${L.length}）</button>`:'';
@@ -83,9 +88,13 @@ function render(){
 ['fb','fp','fs','fc'].forEach(i=>$(i).onchange=()=>{LIMIT=200;render()});$('q').oninput=()=>{LIMIT=200;render()};
 $('exp').onclick=()=>{const L=ITEMS.filter(x=>{const r=ST[x.k]||{};return r.off||r.ref||r.keep}).map(x=>{const r=ST[x.k];return `${x.pf}\t${x.id}\t${[r.off&&'下架',r.ref&&'換新圖',r.keep&&'不用動'].filter(Boolean).join('+')}\t${x.name}\t${r.note||''}`});
   const o=$('out');o.style.display='block';o.value=L.join('\n')||'還沒有勾任何賣場';o.select();try{navigator.clipboard.writeText(o.value)}catch(e){}};
-document.addEventListener('click',e=>{if(e.target.matches('.row img')){const z=$('zoom');z.querySelector('img').src=e.target.src;z.classList.add('on')}else if(e.target.closest('#zoom'))$('zoom').classList.remove('on')});
+document.addEventListener('click',e=>{if(e.target.matches('.gb')){const k=e.target.dataset.g,x=ITEMS.find(i=>i.k===k),g=GAL[k]||(x&&x.pic?[x.pic]:[]);
+    const v=$('gal');v.querySelector('.gh').innerHTML=`<span class="pf ${x.pf}">${x.pf}</span> <a href="${esc(x.url)}" target="_blank" rel="noopener">開賣場</a>　${esc(x.name)}<div class="sm">${g.length} 張${x.pf==='MOMO'?'（MOMO 只抓得到主圖，內文要點「開賣場」看）':'（主圖＋內文）'}　點空白處關閉</div>`;
+    v.querySelector('.gg').innerHTML=g.map(u=>`<img loading="lazy" referrerpolicy="no-referrer" src="${esc(u)}" alt="">`).join('')||'<p>沒有抓到圖</p>';v.classList.add('on');v.scrollTop=0;return}
+  if(e.target.closest('#gal')&&!e.target.closest('a')){$('gal').classList.remove('on');return}
+  if(e.target.matches('.row img')){const z=$('zoom');z.querySelector('img').src=e.target.src;z.classList.add('on')}else if(e.target.closest('#zoom'))$('zoom').classList.remove('on')});
 (async()=>{
-  const d=await (await fetch('all.json?'+Date.now())).json();ITEMS=d.items;$('upd').textContent=d.updated;
+  const d=await (await fetch('all.json?'+Date.now())).json();ITEMS=d.items;try{GAL=await (await fetch('gal.json?'+Date.now())).json()}catch(e){}$('upd').textContent=d.updated;
   const bs={};ITEMS.forEach(x=>bs[x.brand]=(bs[x.brand]||0)+1);
   Object.entries(bs).sort((a,b)=>b[1]-a[1]).forEach(([b,n])=>{const o=document.createElement('option');o.value=b;o.textContent=`${b}（${n}）`;$('fb').appendChild(o)});
   try{const r=await fetch(`${DB}/${ROOT}.json?auth=${await token()}`);const j=await r.json()||{};for(const[k,v] of Object.entries(j))ST[decodeURIComponent(k)]=v;}catch(e){}
