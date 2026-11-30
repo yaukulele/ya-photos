@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>全品項賣場 下架／換圖</title><meta name="robots" content="noindex">
+<style>
+:root{--bg:#f6f4ef;--card:#fff;--ink:#2a2723;--mute:#7a746a;--line:#e4dfd5;--ok:#2f7d4f;--bad:#b23a2a;--warn:#b8741a;--acc:#1f4e79}
+*{box-sizing:border-box;min-width:0}html,body{overflow-x:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 -apple-system,"PingFang TC","Microsoft JhengHei",sans-serif}
+.wrap{max-width:1100px;margin:0 auto;padding:16px}
+h1{font-size:22px;margin:4px 0}.lead{color:var(--mute);font-size:13px;margin:0 0 10px}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:8px 0;display:flex;flex-wrap:wrap;gap:6px;border-bottom:1px solid var(--line);margin-bottom:10px}
+.bar select,.bar input,.bar button{font:inherit;font-size:14px;border:1px solid var(--line);background:var(--card);border-radius:8px;padding:6px 10px;color:var(--ink)}
+.bar input[type=search]{flex:1;min-width:140px}
+.stat{font-size:13px;color:var(--mute);align-self:center}
+.row{display:flex;gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin-bottom:6px}
+.row.off{border-color:var(--bad);background:#fff6f4}.row.ref{border-color:var(--acc);background:#f2f7fc}.row.off.ref{background:linear-gradient(90deg,#fff6f4,#f2f7fc)}
+.row img{width:72px;height:72px;object-fit:cover;border-radius:6px;border:1px solid var(--line);background:#eee;flex:none;cursor:zoom-in}
+.info{flex:1}.nm{font-size:13px;word-break:break-all}.sm{font-size:12px;color:var(--mute)}
+.pf{font-size:11px;padding:1px 6px;border-radius:4px;color:#fff}.pf.PChome{background:#c8102e}.pf.MOMO{background:#e4007f}
+.ck{display:flex;flex-direction:column;gap:4px;flex:none;font-size:14px}
+.ck label{white-space:nowrap;cursor:pointer}.ck input[type=text]{font:inherit;font-size:12px;width:150px;border:1px solid var(--line);border-radius:6px;padding:3px 6px}
+.zoom{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:20}.zoom img{max-width:96vw;max-height:96vh}.zoom.on{display:flex}
+.out{width:100%;min-height:120px;font:13px monospace;display:none;margin-top:6px}
+@media(max-width:600px){.row{flex-wrap:wrap}.ck{flex-direction:row;flex-wrap:wrap}.ck input[type=text]{width:100%}}
+</style></head><body><div class="wrap">
+<h1>全品項賣場　下架／換新圖 勾選</h1>
+<p class="lead">PChome＋MOMO 目前上架中的全部賣場（同一賣場多規格算一個）。勾「要下架」或「要換新圖」，可寫備註，勾選即時存雲端，大家看到同一份。資料日期：<span id="upd"></span>。<a href="index.html">→ 換新圖檢查與交接頁</a></p>
+<div class="bar">
+ <select id="fb"><option value="">全部品牌</option></select>
+ <select id="fp"><option value="">兩平台</option><option>PChome</option><option>MOMO</option></select>
+ <select id="fs"><option value="">含庫存 0</option><option value="1">只看有庫存</option><option value="0">只看庫存 0</option></select>
+ <select id="fc"><option value="">全部</option><option value="off">已勾要下架</option><option value="ref">已勾要換新圖</option><option value="none">還沒勾</option></select>
+ <input type="search" id="q" placeholder="搜品名／編號">
+ <button id="exp">匯出已勾清單</button><span class="stat" id="stat"></span>
+ <textarea class="out" id="out" readonly></textarea>
+</div>
+<div id="list"></div><div id="more" style="text-align:center;padding:12px"></div>
+</div>
+<div class="zoom" id="zoom"><img alt=""></div>
+<script>
+const API_KEY='AIzaSyBFIekk-vqXwYlnwBSRqJ6LtIq1vgInOaI',DB='https://order-system-dddca-default-rtdb.firebaseio.com',ROOT='ecListingTodo';
+let TOK=null,ITEMS=[],ST={},LIMIT=200;
+async function token(){
+  if(TOK&&TOK.exp>Date.now())return TOK.t;
+  let rt=null;try{rt=localStorage.getItem('ecimg_rt')}catch(e){}
+  let d;
+  if(rt){const r=await fetch('https://securetoken.googleapis.com/v1/token?key='+API_KEY,{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:'grant_type=refresh_token&refresh_token='+encodeURIComponent(rt)});if(r.ok){const j=await r.json();d={t:j.id_token,rt:j.refresh_token,exp:Date.now()+3000e3}}}
+  if(!d){const r=await fetch('https://identitytoolkit.googleapis.com/v1/accounts:signUp?key='+API_KEY,{method:'POST',headers:{'Content-Type':'application/json'},body:'{"returnSecureToken":true}'});const j=await r.json();d={t:j.idToken,rt:j.refreshToken,exp:Date.now()+3000e3}}
+  try{localStorage.setItem('ecimg_rt',d.rt)}catch(e){}
+  TOK=d;return d.t;
+}
+const fkey=k=>encodeURIComponent(k.replace(/[.#$\[\]\/]/g,'_'));
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+async function save(k,patch){const r=ST[k]={...(ST[k]||{}),...patch,at:new Date().toLocaleString('zh-TW',{hour12:false})};
+  await fetch(`${DB}/${ROOT}/${fkey(k)}.json?auth=${await token()}`,{method:'PATCH',body:JSON.stringify({off:!!r.off,ref:!!r.ref,note:r.note||'',at:r.at})});}
+function filtered(){
+  const b=$('fb').value,p=$('fp').value,s=$('fs').value,c=$('fc').value,q=$('q').value.trim().toLowerCase();
+  return ITEMS.filter(x=>{const r=ST[x.k]||{};
+    if(b&&x.brand!==b)return false; if(p&&x.pf!==p)return false;
+    if(s==='1'&&!(x.stock>0))return false; if(s==='0'&&x.stock>0)return false;
+    if(c==='off'&&!r.off)return false; if(c==='ref'&&!r.ref)return false; if(c==='none'&&(r.off||r.ref))return false;
+    if(q&&!(x.name+' '+x.id+' '+(x.back||'')).toLowerCase().includes(q))return false; return true;});
+}
+function $(i){return document.getElementById(i)}
+function render(){
+  const L=filtered();const nOff=Object.values(ST).filter(r=>r.off).length,nRef=Object.values(ST).filter(r=>r.ref).length;
+  $('stat').textContent=`${L.length} 個｜已勾下架 ${nOff}、換新圖 ${nRef}`;
+  $('list').innerHTML=L.slice(0,LIMIT).map(x=>{const r=ST[x.k]||{};
+    return `<div class="row ${r.off?'off':''} ${r.ref?'ref':''}" data-k="${esc(x.k)}">${x.pic?`<img loading="lazy" referrerpolicy="no-referrer" src="${esc(x.pic)}" alt="">`:'<div style="width:72px;height:72px;background:#eee;border-radius:6px;flex:none"></div>'}
+    <div class="info"><span class="pf ${x.pf}">${x.pf}</span> <a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.id)}</a> <b>${esc(x.brand)}</b>
+    <div class="nm">${esc(x.name)}</div><div class="sm">$${(x.price||0).toLocaleString()}　庫存 ${x.stock}${r.at?'　最後勾選 '+esc(r.at):''}</div></div>
+    <div class="ck"><label><input type="checkbox" data-f="off" ${r.off?'checked':''}> 要下架</label><label><input type="checkbox" data-f="ref" ${r.ref?'checked':''}> 要換新圖</label>
+    <input type="text" data-f="note" placeholder="備註" value="${esc(r.note||'')}"></div></div>`}).join('');
+  $('more').innerHTML=L.length>LIMIT?`<button id="mb" style="font:inherit;padding:8px 16px;border-radius:8px;border:1px solid var(--line);background:#fff">再顯示 200 個（共 ${L.length}）</button>`:'';
+  if($('mb'))$('mb').onclick=()=>{LIMIT+=200;render()};
+  document.querySelectorAll('.row').forEach(el=>{const k=el.dataset.k;
+    el.querySelectorAll('input[type=checkbox]').forEach(c=>c.onchange=async()=>{await save(k,{[c.dataset.f]:c.checked});el.classList.toggle(c.dataset.f,c.checked);
+      const nOff=Object.values(ST).filter(r=>r.off).length,nRef=Object.values(ST).filter(r=>r.ref).length;$('stat').textContent=`${filtered().length} 個｜已勾下架 ${nOff}、換新圖 ${nRef}`});
+    const t=el.querySelector('input[type=text]');let tm;t.oninput=()=>{clearTimeout(tm);tm=setTimeout(()=>save(k,{note:t.value}),600)};});
+}
+['fb','fp','fs','fc'].forEach(i=>$(i).onchange=()=>{LIMIT=200;render()});$('q').oninput=()=>{LIMIT=200;render()};
+$('exp').onclick=()=>{const L=ITEMS.filter(x=>(ST[x.k]||{}).off||(ST[x.k]||{}).ref).map(x=>{const r=ST[x.k];return `${x.pf}\t${x.id}\t${r.off?'下架':''}${r.off&&r.ref?'+':''}${r.ref?'換新圖':''}\t${x.name}\t${r.note||''}`});
+  const o=$('out');o.style.display='block';o.value=L.join('\n')||'還沒有勾任何賣場';o.select();try{navigator.clipboard.writeText(o.value)}catch(e){}};
+document.addEventListener('click',e=>{if(e.target.matches('.row img')){const z=$('zoom');z.querySelector('img').src=e.target.src;z.classList.add('on')}else if(e.target.closest('#zoom'))$('zoom').classList.remove('on')});
+(async()=>{
+  const d=await (await fetch('all.json?'+Date.now())).json();ITEMS=d.items;$('upd').textContent=d.updated;
+  const bs={};ITEMS.forEach(x=>bs[x.brand]=(bs[x.brand]||0)+1);
+  Object.entries(bs).sort((a,b)=>b[1]-a[1]).forEach(([b,n])=>{const o=document.createElement('option');o.value=b;o.textContent=`${b}（${n}）`;$('fb').appendChild(o)});
+  try{const r=await fetch(`${DB}/${ROOT}.json?auth=${await token()}`);const j=await r.json()||{};for(const[k,v] of Object.entries(j))ST[decodeURIComponent(k)]=v;}catch(e){}
+  render();
+})();
+</script></body></html>
