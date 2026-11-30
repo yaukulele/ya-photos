@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 15:55",
+ "updated": "2026-11-30 16:02",
  "sets": [
   {
    "key": "aNueNue|AC60",
@@ -76,6 +76,14 @@
     {
      "src": "aNueNue/AC60/AC60_i11.jpg",
      "label": "內文 11"
+    },
+    {
+     "src": "aNueNue/AC60/AC60_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "aNueNue/AC60/AC60_i13.jpg",
+     "label": "內文 13"
     }
    ],
    "listings": [
@@ -197,6 +205,14 @@
     {
      "src": "aNueNue/AMM2/AMM2_i11.jpg",
      "label": "內文 11"
+    },
+    {
+     "src": "aNueNue/AMM2/AMM2_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "aNueNue/AMM2/AMM2_i13.jpg",
+     "label": "內文 13"
     }
    ],
    "listings": [
@@ -308,6 +324,14 @@
     {
      "src": "aNueNue/AT30/AT30_i11.jpg",
      "label": "內文 11"
+    },
+    {
+     "src": "aNueNue/AT30/AT30_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "aNueNue/AT30/AT30_i13.jpg",
+     "label": "內文 13"
     }
    ],
    "listings": [
@@ -409,6 +433,14 @@
     {
      "src": "aNueNue/B1/B1_i11.jpg",
      "label": "內文 11"
+    },
+    {
+     "src": "aNueNue/B1/B1_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "aNueNue/B1/B1_i13.jpg",
+     "label": "內文 13"
     }
    ],
    "listings": [
@@ -510,6 +542,14 @@
     {
      "src": "aNueNue/B2/B2_i11.jpg",
      "label": "內文 11"
+    },
+    {
+     "src": "aNueNue/B2/B2_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "aNueNue/B2/B2_i13.jpg",
+     "label": "內文 13"
     }
    ],
    "listings": [
@@ -611,6 +651,14 @@
     {
      "src": "aNueNue/B3/B3_i11.jpg",
      "label": "內文 11"
+    },
+    {
+     "src": "aNueNue/B3/B3_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "aNueNue/B3/B3_i13.jpg",
+     "label": "內文 13"
     }
    ],
    "listings": [
@@ -680,6 +728,14 @@
     {
      "src": "aNueNue/BAG_LUX/BAG_LUX_i05.jpg",
      "label": "內文 05"
+    },
+    {
+     "src": "aNueNue/BAG_LUX/BAG_LUX_i06.jpg",
+     "label": "內文 06"
+    },
+    {
+     "src": "aNueNue/BAG_LUX/BAG_LUX_i07.jpg",
+     "label": "內文 07"
     }
    ],
    "listings": [
@@ -779,6 +835,14 @@
     {
      "src": "aNueNue/BAG_STD/BAG_STD_i05.jpg",
      "label": "內文 05"
+    },
+    {
+     "src": "aNueNue/BAG_STD/BAG_STD_i06.jpg",
+     "label": "內文 06"
+    },
+    {
+     "src": "aNueNue/BAG_STD/BAG_STD_i07.jpg",
+     "label": "內文 07"
     }
    ],
    "listings": [
@@ -900,6 +964,14 @@
     {
      "src": "aNueNue/C3/C3_i11.jpg",
      "label": "內文 11"
+    },
+    {
+     "src": "aNueNue/C3/C3_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "aNueNue/C3/C3_i13.jpg",
+     "label": "內文 13"
     }
    ],
    "listings": [
@@ -1021,6 +1093,14 @@
     {
      "src": "aNueNue/C4/C4_i11.jpg",
      "label": "內文 11"
+    },
+    {
+     "src": "aNueNue/C4/C4_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "aNueNue/C4/C4_i13.jpg",
+     "label": "內文 13"
     }
    ],
    "listings": [
@@ -1110,6 +1190,14 @@
     {
      "src": "aNueNue/FILM/FILM_i05.jpg",
      "label": "內文 05"
+    },
+    {
+     "src": "aNueNue/FILM/FILM_i06.jpg",
+     "label": "內文 06"
+    },
+    {
+     "src": "aNueNue/FILM/FILM_i07.jpg",
+     "label": "內文 07"
     }
    ],
    "listings": [
@@ -1201,6 +1289,14 @@
     {
      "src": "aNueNue/K1/K1_i11.jpg",
      "label": "內文 11"
+    },
+    {
+     "src": "aNueNue/K1/K1_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "aNueNue/K1/K1_i13.jpg",
+     "label": "內文 13"
     }
    ],
    "listings": [
@@ -1322,6 +1418,14 @@
     {
      "src": "aNueNue/K3/K3_i11.jpg",
      "label": "內文 11"
+    },
+    {
+     "src": "aNueNue/K3/K3_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "aNueNue/K3/K3_i13.jpg",
+     "label": "內文 13"
     }
    ],
    "listings": [
@@ -1443,6 +1547,14 @@
     {
      "src": "aNueNue/L10/L10_i11.jpg",
      "label": "內文 11"
+    },
+    {
+     "src": "aNueNue/L10/L10_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "aNueNue/L10/L10_i13.jpg",
+     "label": "內文 13"
     }
    ],
    "listings": [
@@ -1574,6 +1686,14 @@
     {
      "src": "aNueNue/L100/L100_i11.jpg",
      "label": "內文 11"
+    },
+    {
+     "src": "aNueNue/L100/L100_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "aNueNue/L100/L100_i13.jpg",
+     "label": "內文 13"
     }
    ],
    "listings": [
@@ -1695,6 +1815,14 @@
     {
      "src": "aNueNue/L20/L20_i11.jpg",
      "label": "內文 11"
+    },
+    {
+     "src": "aNueNue/L20/L20_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "aNueNue/L20/L20_i13.jpg",
+     "label": "內文 13"
     }
    ],
    "listings": [
@@ -1806,6 +1934,14 @@
     {
      "src": "aNueNue/L200/L200_i11.jpg",
      "label": "內文 11"
+    },
+    {
+     "src": "aNueNue/L200/L200_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "aNueNue/L200/L200_i13.jpg",
+     "label": "內文 13"
     }
    ],
    "listings": [
@@ -1927,6 +2063,14 @@
     {
      "src": "aNueNue/L30/L30_i11.jpg",
      "label": "內文 11"
+    },
+    {
+     "src": "aNueNue/L30/L30_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "aNueNue/L30/L30_i13.jpg",
+     "label": "內文 13"
     }
    ],
    "listings": [
@@ -2038,6 +2182,14 @@
     {
      "src": "aNueNue/LF23/LF23_i11.jpg",
      "label": "內文 11"
+    },
+    {
+     "src": "aNueNue/LF23/LF23_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "aNueNue/LF23/LF23_i13.jpg",
+     "label": "內文 13"
     }
    ],
    "listings": [
@@ -2159,6 +2311,14 @@
     {
      "src": "aNueNue/LF230/LF230_i11.jpg",
      "label": "內文 11"
+    },
+    {
+     "src": "aNueNue/LF230/LF230_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "aNueNue/LF230/LF230_i13.jpg",
+     "label": "內文 13"
     }
    ],
    "listings": [
@@ -2260,6 +2420,14 @@
     {
      "src": "aNueNue/LF28/LF28_i11.jpg",
      "label": "內文 11"
+    },
+    {
+     "src": "aNueNue/LF28/LF28_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "aNueNue/LF28/LF28_i13.jpg",
+     "label": "內文 13"
     }
    ],
    "listings": [
@@ -2381,6 +2549,14 @@
     {
      "src": "aNueNue/LF280/LF280_i11.jpg",
      "label": "內文 11"
+    },
+    {
+     "src": "aNueNue/LF280/LF280_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "aNueNue/LF280/LF280_i13.jpg",
+     "label": "內文 13"
     }
    ],
    "listings": [
@@ -2482,6 +2658,14 @@
     {
      "src": "aNueNue/LYRA/LYRA_i11.jpg",
      "label": "內文 11"
+    },
+    {
+     "src": "aNueNue/LYRA/LYRA_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "aNueNue/LYRA/LYRA_i13.jpg",
+     "label": "內文 13"
     }
    ],
    "listings": [
@@ -2623,6 +2807,14 @@
     {
      "src": "aNueNue/M1/M1_i11.jpg",
      "label": "內文 11"
+    },
+    {
+     "src": "aNueNue/M1/M1_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "aNueNue/M1/M1_i13.jpg",
+     "label": "內文 13"
     }
    ],
    "listings": [
@@ -2734,6 +2926,14 @@
     {
      "src": "aNueNue/M100/M100_i11.jpg",
      "label": "內文 11"
+    },
+    {
+     "src": "aNueNue/M100/M100_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "aNueNue/M100/M100_i13.jpg",
+     "label": "內文 13"
     }
    ],
    "listings": [
@@ -2845,6 +3045,14 @@
     {
      "src": "aNueNue/M15/M15_i11.jpg",
      "label": "內文 11"
+    },
+    {
+     "src": "aNueNue/M15/M15_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "aNueNue/M15/M15_i13.jpg",
+     "label": "內文 13"
     }
    ],
    "listings": [
@@ -2966,6 +3174,14 @@
     {
      "src": "aNueNue/M2/M2_i11.jpg",
      "label": "內文 11"
+    },
+    {
+     "src": "aNueNue/M2/M2_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "aNueNue/M2/M2_i13.jpg",
+     "label": "內文 13"
     }
    ],
    "listings": [
@@ -3067,6 +3283,14 @@
     {
      "src": "aNueNue/M20/M20_i11.jpg",
      "label": "內文 11"
+    },
+    {
+     "src": "aNueNue/M20/M20_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "aNueNue/M20/M20_i13.jpg",
+     "label": "內文 13"
     }
    ],
    "listings": [
@@ -3158,6 +3382,14 @@
     {
      "src": "aNueNue/M200/M200_i11.jpg",
      "label": "內文 11"
+    },
+    {
+     "src": "aNueNue/M200/M200_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "aNueNue/M200/M200_i13.jpg",
+     "label": "內文 13"
     }
    ],
    "listings": [
@@ -3279,6 +3511,14 @@
     {
      "src": "aNueNue/M25/M25_i11.jpg",
      "label": "內文 11"
+    },
+    {
+     "src": "aNueNue/M25/M25_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "aNueNue/M25/M25_i13.jpg",
+     "label": "內文 13"
     }
    ],
    "listings": [
@@ -3400,6 +3640,14 @@
     {
      "src": "aNueNue/M3/M3_i11.jpg",
      "label": "內文 11"
+    },
+    {
+     "src": "aNueNue/M3/M3_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "aNueNue/M3/M3_i13.jpg",
+     "label": "內文 13"
     }
    ],
    "listings": [
@@ -3511,6 +3759,14 @@
     {
      "src": "aNueNue/M30/M30_i11.jpg",
      "label": "內文 11"
+    },
+    {
+     "src": "aNueNue/M30/M30_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "aNueNue/M30/M30_i13.jpg",
+     "label": "內文 13"
     }
    ],
    "listings": [
@@ -3555,7 +3811,8 @@
      "extra": "aNueNue/M30/M30_x_11445914.jpg"
     }
    ],
-   "variants": []
+   "variants": [],
+   "checks": null
   },
   {
    "key": "aNueNue|M60E",
@@ -3632,6 +3889,14 @@
     {
      "src": "aNueNue/M60E/M60E_i11.jpg",
      "label": "內文 11"
+    },
+    {
+     "src": "aNueNue/M60E/M60E_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "aNueNue/M60E/M60E_i13.jpg",
+     "label": "內文 13"
     }
    ],
    "listings": [
@@ -3656,7 +3921,8 @@
      "extra": "aNueNue/M60E/M60E_x_11445916.jpg"
     }
    ],
-   "variants": []
+   "variants": [],
+   "checks": null
   },
   {
    "key": "aNueNue|M88",
@@ -3733,6 +3999,14 @@
     {
      "src": "aNueNue/M88/M88_i11.jpg",
      "label": "內文 11"
+    },
+    {
+     "src": "aNueNue/M88/M88_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "aNueNue/M88/M88_i13.jpg",
+     "label": "內文 13"
     }
    ],
    "listings": [
@@ -3807,7 +4081,8 @@
      "extra": "aNueNue/M88/M88_x_11381001.jpg"
     }
    ],
-   "variants": []
+   "variants": [],
+   "checks": null
   },
   {
    "key": "aNueNue|MC10",
@@ -3884,6 +4159,14 @@
     {
      "src": "aNueNue/MC10/MC10_i11.jpg",
      "label": "內文 11"
+    },
+    {
+     "src": "aNueNue/MC10/MC10_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "aNueNue/MC10/MC10_i13.jpg",
+     "label": "內文 13"
     }
    ],
    "listings": [
@@ -4089,7 +4372,8 @@
      "name": "森林綠",
      "src": "aNueNue/MC10/MC10_v_BF.jpg"
     }
-   ]
+   ],
+   "checks": null
   },
   {
    "key": "aNueNue|MN14",
@@ -4166,6 +4450,14 @@
     {
      "src": "aNueNue/MN14/MN14_i11.jpg",
      "label": "內文 11"
+    },
+    {
+     "src": "aNueNue/MN14/MN14_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "aNueNue/MN14/MN14_i13.jpg",
+     "label": "內文 13"
     }
    ],
    "listings": [
@@ -4190,7 +4482,8 @@
      "extra": "aNueNue/MN14/MN14_x_11395507.jpg"
     }
    ],
-   "variants": []
+   "variants": [],
+   "checks": null
   },
   {
    "key": "aNueNue|MN214",
@@ -4267,6 +4560,14 @@
     {
      "src": "aNueNue/MN214/MN214_i11.jpg",
      "label": "內文 11"
+    },
+    {
+     "src": "aNueNue/MN214/MN214_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "aNueNue/MN214/MN214_i13.jpg",
+     "label": "內文 13"
     }
    ],
    "listings": [
@@ -4291,7 +4592,8 @@
      "extra": "aNueNue/MN214/MN214_x_11395528.jpg"
     }
    ],
-   "variants": []
+   "variants": [],
+   "checks": null
   },
   {
    "key": "aNueNue|MTK",
@@ -4368,6 +4670,14 @@
     {
      "src": "aNueNue/MTK/MTK_i11.jpg",
      "label": "內文 11"
+    },
+    {
+     "src": "aNueNue/MTK/MTK_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "aNueNue/MTK/MTK_i13.jpg",
+     "label": "內文 13"
     }
    ],
    "listings": [
@@ -4382,7 +4692,8 @@
      "extra": "aNueNue/MTK/MTK_x_13008196.jpg"
     }
    ],
-   "variants": []
+   "variants": [],
+   "checks": null
   },
   {
    "key": "aNueNue|MTKU",
@@ -4459,6 +4770,14 @@
     {
      "src": "aNueNue/MTKU/MTKU_i11.jpg",
      "label": "內文 11"
+    },
+    {
+     "src": "aNueNue/MTKU/MTKU_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "aNueNue/MTKU/MTKU_i13.jpg",
+     "label": "內文 13"
     }
    ],
    "listings": [
@@ -4473,7 +4792,8 @@
      "extra": "aNueNue/MTKU/MTKU_x_12992990.jpg"
     }
    ],
-   "variants": []
+   "variants": [],
+   "checks": null
   },
   {
    "key": "aNueNue|MY10",
@@ -4550,6 +4870,14 @@
     {
      "src": "aNueNue/MY10/MY10_i11.jpg",
      "label": "內文 11"
+    },
+    {
+     "src": "aNueNue/MY10/MY10_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "aNueNue/MY10/MY10_i13.jpg",
+     "label": "內文 13"
     }
    ],
    "listings": [
@@ -4594,7 +4922,8 @@
      "extra": ""
     }
    ],
-   "variants": []
+   "variants": [],
+   "checks": null
   },
   {
    "key": "aNueNue|NINO520",
@@ -4671,6 +5000,14 @@
     {
      "src": "aNueNue/NINO520/NINO520_i11.jpg",
      "label": "內文 11"
+    },
+    {
+     "src": "aNueNue/NINO520/NINO520_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "aNueNue/NINO520/NINO520_i13.jpg",
+     "label": "內文 13"
     }
    ],
    "listings": [
@@ -4756,7 +5093,8 @@
      "name": "冬雪白",
      "src": "aNueNue/NINO520/NINO520_v_WW.jpg"
     }
-   ]
+   ],
+   "checks": null
   },
   {
    "key": "aNueNue|S3",
@@ -4833,6 +5171,14 @@
     {
      "src": "aNueNue/S3/S3_i11.jpg",
      "label": "內文 11"
+    },
+    {
+     "src": "aNueNue/S3/S3_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "aNueNue/S3/S3_i13.jpg",
+     "label": "內文 13"
     }
    ],
    "listings": [
@@ -4877,7 +5223,8 @@
      "extra": "aNueNue/S3/S3_x_11402215.jpg"
     }
    ],
-   "variants": []
+   "variants": [],
+   "checks": null
   },
   {
    "key": "aNueNue|S4",
@@ -4954,6 +5301,14 @@
     {
      "src": "aNueNue/S4/S4_i11.jpg",
      "label": "內文 11"
+    },
+    {
+     "src": "aNueNue/S4/S4_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "aNueNue/S4/S4_i13.jpg",
+     "label": "內文 13"
     }
    ],
    "listings": [
@@ -4998,7 +5353,8 @@
      "extra": "aNueNue/S4/S4_x_11402217.jpg"
     }
    ],
-   "variants": []
+   "variants": [],
+   "checks": null
   },
   {
    "key": "aNueNue|SC",
@@ -5043,6 +5399,14 @@
     {
      "src": "aNueNue/SC/SC_i05.jpg",
      "label": "內文 05"
+    },
+    {
+     "src": "aNueNue/SC/SC_i06.jpg",
+     "label": "內文 06"
+    },
+    {
+     "src": "aNueNue/SC/SC_i07.jpg",
+     "label": "內文 07"
     }
    ],
    "listings": [
@@ -5087,7 +5451,8 @@
      "extra": ""
     }
    ],
-   "variants": []
+   "variants": [],
+   "checks": null
   },
   {
    "key": "aNueNue|SS1",
@@ -5164,6 +5529,14 @@
     {
      "src": "aNueNue/SS1/SS1_i11.jpg",
      "label": "內文 11"
+    },
+    {
+     "src": "aNueNue/SS1/SS1_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "aNueNue/SS1/SS1_i13.jpg",
+     "label": "內文 13"
     }
    ],
    "listings": [
@@ -5208,7 +5581,8 @@
      "extra": "aNueNue/SS1/SS1_x_11402207.jpg"
     }
    ],
-   "variants": []
+   "variants": [],
+   "checks": null
   },
   {
    "key": "aNueNue|SS2",
@@ -5285,6 +5659,14 @@
     {
      "src": "aNueNue/SS2/SS2_i11.jpg",
      "label": "內文 11"
+    },
+    {
+     "src": "aNueNue/SS2/SS2_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "aNueNue/SS2/SS2_i13.jpg",
+     "label": "內文 13"
     }
    ],
    "listings": [
@@ -5329,7 +5711,8 @@
      "extra": "aNueNue/SS2/SS2_x_11402208.jpg"
     }
    ],
-   "variants": []
+   "variants": [],
+   "checks": null
   },
   {
    "key": "aNueNue|STRAP_BIRD",
@@ -5374,6 +5757,14 @@
     {
      "src": "aNueNue/STRAP_BIRD/STRAP_BIRD_i05.jpg",
      "label": "內文 05"
+    },
+    {
+     "src": "aNueNue/STRAP_BIRD/STRAP_BIRD_i06.jpg",
+     "label": "內文 06"
+    },
+    {
+     "src": "aNueNue/STRAP_BIRD/STRAP_BIRD_i07.jpg",
+     "label": "內文 07"
     }
    ],
    "listings": [
@@ -5398,7 +5789,8 @@
      "extra": ""
     }
    ],
-   "variants": []
+   "variants": [],
+   "checks": null
   },
   {
    "key": "aNueNue|STRAP_RAINBOW",
@@ -5443,6 +5835,14 @@
     {
      "src": "aNueNue/STRAP_RAINBOW/STRAP_RAINBOW_i05.jpg",
      "label": "內文 05"
+    },
+    {
+     "src": "aNueNue/STRAP_RAINBOW/STRAP_RAINBOW_i06.jpg",
+     "label": "內文 06"
+    },
+    {
+     "src": "aNueNue/STRAP_RAINBOW/STRAP_RAINBOW_i07.jpg",
+     "label": "內文 07"
     }
    ],
    "listings": [
@@ -5457,7 +5857,8 @@
      "extra": ""
     }
    ],
-   "variants": []
+   "variants": [],
+   "checks": null
   },
   {
    "key": "aNueNue|STR_BLACK",
@@ -5502,6 +5903,14 @@
     {
      "src": "aNueNue/STR_BLACK/STR_BLACK_i05.jpg",
      "label": "內文 05"
+    },
+    {
+     "src": "aNueNue/STR_BLACK/STR_BLACK_i06.jpg",
+     "label": "內文 06"
+    },
+    {
+     "src": "aNueNue/STR_BLACK/STR_BLACK_i07.jpg",
+     "label": "內文 07"
     }
    ],
    "listings": [
@@ -5526,7 +5935,8 @@
      "extra": ""
     }
    ],
-   "variants": []
+   "variants": [],
+   "checks": null
   },
   {
    "key": "aNueNue|STR_BLUE",
@@ -5571,6 +5981,14 @@
     {
      "src": "aNueNue/STR_BLUE/STR_BLUE_i05.jpg",
      "label": "內文 05"
+    },
+    {
+     "src": "aNueNue/STR_BLUE/STR_BLUE_i06.jpg",
+     "label": "內文 06"
+    },
+    {
+     "src": "aNueNue/STR_BLUE/STR_BLUE_i07.jpg",
+     "label": "內文 07"
     }
    ],
    "listings": [
@@ -5605,7 +6023,8 @@
      "extra": ""
     }
    ],
-   "variants": []
+   "variants": [],
+   "checks": null
   },
   {
    "key": "aNueNue|STR_CLEAR",
@@ -5650,6 +6069,14 @@
     {
      "src": "aNueNue/STR_CLEAR/STR_CLEAR_i05.jpg",
      "label": "內文 05"
+    },
+    {
+     "src": "aNueNue/STR_CLEAR/STR_CLEAR_i06.jpg",
+     "label": "內文 06"
+    },
+    {
+     "src": "aNueNue/STR_CLEAR/STR_CLEAR_i07.jpg",
+     "label": "內文 07"
     }
    ],
    "listings": [
@@ -5674,7 +6101,8 @@
      "extra": ""
     }
    ],
-   "variants": []
+   "variants": [],
+   "checks": null
   },
   {
    "key": "aNueNue|STR_GREEN",
@@ -5719,6 +6147,14 @@
     {
      "src": "aNueNue/STR_GREEN/STR_GREEN_i05.jpg",
      "label": "內文 05"
+    },
+    {
+     "src": "aNueNue/STR_GREEN/STR_GREEN_i06.jpg",
+     "label": "內文 06"
+    },
+    {
+     "src": "aNueNue/STR_GREEN/STR_GREEN_i07.jpg",
+     "label": "內文 07"
     }
    ],
    "listings": [
@@ -5743,7 +6179,8 @@
      "extra": ""
     }
    ],
-   "variants": []
+   "variants": [],
+   "checks": null
   },
   {
    "key": "aNueNue|STR_PURPLE",
@@ -5788,6 +6225,14 @@
     {
      "src": "aNueNue/STR_PURPLE/STR_PURPLE_i05.jpg",
      "label": "內文 05"
+    },
+    {
+     "src": "aNueNue/STR_PURPLE/STR_PURPLE_i06.jpg",
+     "label": "內文 06"
+    },
+    {
+     "src": "aNueNue/STR_PURPLE/STR_PURPLE_i07.jpg",
+     "label": "內文 07"
     }
    ],
    "listings": [
@@ -5802,7 +6247,8 @@
      "extra": ""
     }
    ],
-   "variants": []
+   "variants": [],
+   "checks": null
   },
   {
    "key": "aNueNue|T4",
@@ -5879,6 +6325,14 @@
     {
      "src": "aNueNue/T4/T4_i11.jpg",
      "label": "內文 11"
+    },
+    {
+     "src": "aNueNue/T4/T4_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "aNueNue/T4/T4_i13.jpg",
+     "label": "內文 13"
     }
    ],
    "listings": [
@@ -5923,7 +6377,8 @@
      "extra": "aNueNue/T4/T4_x_11402220.jpg"
     }
    ],
-   "variants": []
+   "variants": [],
+   "checks": null
   },
   {
    "key": "aNueNue|TM2",
@@ -6000,6 +6455,14 @@
     {
      "src": "aNueNue/TM2/TM2_i11.jpg",
      "label": "內文 11"
+    },
+    {
+     "src": "aNueNue/TM2/TM2_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "aNueNue/TM2/TM2_i13.jpg",
+     "label": "內文 13"
     }
    ],
    "listings": [
@@ -6034,7 +6497,8 @@
      "extra": "aNueNue/TM2/TM2_x_11716994.jpg"
     }
    ],
-   "variants": []
+   "variants": [],
+   "checks": null
   },
   {
    "key": "aNueNue|U1",
@@ -6111,6 +6575,14 @@
     {
      "src": "aNueNue/U1/U1_i11.jpg",
      "label": "內文 11"
+    },
+    {
+     "src": "aNueNue/U1/U1_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "aNueNue/U1/U1_i13.jpg",
+     "label": "內文 13"
     }
    ],
    "listings": [
@@ -6125,7 +6597,8 @@
      "extra": "aNueNue/U1/U1_x_11402212.jpg"
     }
    ],
-   "variants": []
+   "variants": [],
+   "checks": null
   },
   {
    "key": "aNueNue|U2",
@@ -6202,6 +6675,14 @@
     {
      "src": "aNueNue/U2/U2_i11.jpg",
      "label": "內文 11"
+    },
+    {
+     "src": "aNueNue/U2/U2_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "aNueNue/U2/U2_i13.jpg",
+     "label": "內文 13"
     }
    ],
    "listings": [
@@ -6216,7 +6697,8 @@
      "extra": ""
     }
    ],
-   "variants": []
+   "variants": [],
+   "checks": null
   },
   {
    "key": "aNueNue|U3",
@@ -6293,6 +6775,14 @@
     {
      "src": "aNueNue/U3/U3_i11.jpg",
      "label": "內文 11"
+    },
+    {
+     "src": "aNueNue/U3/U3_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "aNueNue/U3/U3_i13.jpg",
+     "label": "內文 13"
     }
    ],
    "listings": [
@@ -6317,7 +6807,8 @@
      "extra": "aNueNue/U3/U3_x_11402214.jpg"
     }
    ],
-   "variants": []
+   "variants": [],
+   "checks": null
   },
   {
    "key": "aNueNue|UC10",
@@ -6394,6 +6885,14 @@
     {
      "src": "aNueNue/UC10/UC10_i11.jpg",
      "label": "內文 11"
+    },
+    {
+     "src": "aNueNue/UC10/UC10_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "aNueNue/UC10/UC10_i13.jpg",
+     "label": "內文 13"
     }
    ],
    "listings": [
@@ -6524,7 +7023,8 @@
      "name": "寧靜灰",
      "src": "aNueNue/UC10/UC10_v_QS.jpg"
     }
-   ]
+   ],
+   "checks": null
   }
  ]
 }
