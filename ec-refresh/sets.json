@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 14:39",
+ "updated": "2026-11-30 14:45",
  "sets": [
   {
    "key": "aNueNue|K1",
@@ -109,6 +109,222 @@
      "url": "https://www.momoshop.com.tw/product/11543687",
      "name": "【aNueNue】K1E 合板系列 21吋烏克麗麗 電聲款(原廠保固公司貨 贈送五大配件)",
      "newName": "【aNueNue】K1E 合板系列 21吋烏克麗麗 電聲款(原廠保固公司貨 附五大配件)",
+     "stock": 5
+    }
+   ]
+  },
+  {
+   "key": "aNueNue|MC10",
+   "brand": "aNueNue",
+   "model": "MC10",
+   "style": "手繪插畫手帳",
+   "file": "MC10",
+   "main": 6,
+   "images": [
+    {
+     "src": "aNueNue/MC10/MC10_m01.jpg",
+     "label": "主圖"
+    },
+    {
+     "src": "aNueNue/MC10/MC10_m02.jpg",
+     "label": "白底"
+    },
+    {
+     "src": "aNueNue/MC10/MC10_m03.jpg",
+     "label": "三大重點"
+    },
+    {
+     "src": "aNueNue/MC10/MC10_m04.jpg",
+     "label": "細節"
+    },
+    {
+     "src": "aNueNue/MC10/MC10_m05.jpg",
+     "label": "內容物"
+    },
+    {
+     "src": "aNueNue/MC10/MC10_m06.jpg",
+     "label": "規格"
+    },
+    {
+     "src": "aNueNue/MC10/MC10_i01.jpg",
+     "label": "內文 01"
+    },
+    {
+     "src": "aNueNue/MC10/MC10_i02.jpg",
+     "label": "內文 02"
+    },
+    {
+     "src": "aNueNue/MC10/MC10_i03.jpg",
+     "label": "內文 03"
+    },
+    {
+     "src": "aNueNue/MC10/MC10_i04.jpg",
+     "label": "內文 04"
+    },
+    {
+     "src": "aNueNue/MC10/MC10_i05.jpg",
+     "label": "內文 05"
+    },
+    {
+     "src": "aNueNue/MC10/MC10_i06.jpg",
+     "label": "內文 06"
+    },
+    {
+     "src": "aNueNue/MC10/MC10_i07.jpg",
+     "label": "內文 07"
+    },
+    {
+     "src": "aNueNue/MC10/MC10_i08.jpg",
+     "label": "內文 08"
+    },
+    {
+     "src": "aNueNue/MC10/MC10_i09.jpg",
+     "label": "內文 09"
+    },
+    {
+     "src": "aNueNue/MC10/MC10_i10.jpg",
+     "label": "內文 10"
+    },
+    {
+     "src": "aNueNue/MC10/MC10_i11.jpg",
+     "label": "內文 11"
+    }
+   ],
+   "listings": [
+    {
+     "pf": "PChome",
+     "id": "DMAFH3-A900HIEN9",
+     "url": "https://24h.pchome.com.tw/prod/DMAFH3-A900HIEN9",
+     "name": "aNueNue MC-10E BA 阿羅納藍 色彩旅行吉他系列 電聲款",
+     "newName": "aNueNue MC-10E BA 阿羅納藍 色彩旅行吉他系列 電聲款",
+     "stock": 10
+    },
+    {
+     "pf": "PChome",
+     "id": "DMAFH3-A900HIENG",
+     "url": "https://24h.pchome.com.tw/prod/DMAFH3-A900HIENG",
+     "name": "aNueNue MC-10E BB 暗夜黑 色彩旅行吉他系列 電聲款",
+     "newName": "aNueNue MC-10E BB 暗夜黑 色彩旅行吉他系列 電聲款",
+     "stock": 9
+    },
+    {
+     "pf": "PChome",
+     "id": "DMAFJF-A900HI6K4",
+     "url": "https://24h.pchome.com.tw/prod/DMAFJF-A900HI6K4",
+     "name": "aNueNue MC-10 BA 阿羅納藍 色彩旅行吉他系列 原聲款",
+     "newName": "aNueNue MC-10 BA 阿羅納藍 色彩旅行吉他系列 原聲款",
+     "stock": 4
+    },
+    {
+     "pf": "PChome",
+     "id": "DMAFJF-A900HI6K5",
+     "url": "https://24h.pchome.com.tw/prod/DMAFJF-A900HI6K5",
+     "name": "aNueNue MC-10 AM 杏奶白 色彩旅行吉他系列 原聲款",
+     "newName": "aNueNue MC-10 AM 杏奶白 色彩旅行吉他系列 原聲款",
+     "stock": 2
+    },
+    {
+     "pf": "PChome",
+     "id": "DMAFJF-A900HI6L9",
+     "url": "https://24h.pchome.com.tw/prod/DMAFJF-A900HI6L9",
+     "name": "aNueNue MC-10 IG 冰湖綠 色彩旅行吉他系列 原聲款",
+     "newName": "aNueNue MC-10 IG 冰湖綠 色彩旅行吉他系列 原聲款",
+     "stock": 10
+    },
+    {
+     "pf": "PChome",
+     "id": "DMAFJF-A900HI6LP",
+     "url": "https://24h.pchome.com.tw/prod/DMAFJF-A900HI6LP",
+     "name": "aNueNue MC-10 LC 活珊瑚橘 色彩旅行吉他系列 原聲款",
+     "newName": "aNueNue MC-10 LC 活珊瑚橘 色彩旅行吉他系列 原聲款",
+     "stock": 8
+    },
+    {
+     "pf": "PChome",
+     "id": "DMAFJF-A900HI6LU",
+     "url": "https://24h.pchome.com.tw/prod/DMAFJF-A900HI6LU",
+     "name": "aNueNue MC-10 BB 暗夜黑 色彩旅行吉他系列 原聲款",
+     "newName": "aNueNue MC-10 BB 暗夜黑 色彩旅行吉他系列 原聲款",
+     "stock": 7
+    },
+    {
+     "pf": "PChome",
+     "id": "DMAFJF-A900HI6M8",
+     "url": "https://24h.pchome.com.tw/prod/DMAFJF-A900HI6M8",
+     "name": "aNueNue MC-10 BF 森林綠 色彩旅行吉他系列 原聲款",
+     "newName": "aNueNue MC-10 BF 森林綠 色彩旅行吉他系列 原聲款",
+     "stock": 8
+    },
+    {
+     "pf": "PChome",
+     "id": "DMAFJF-A900HIENF",
+     "url": "https://24h.pchome.com.tw/prod/DMAFJF-A900HIENF",
+     "name": "aNueNue MC-10E BF 森林綠 色彩旅行吉他系列 電聲款",
+     "newName": "aNueNue MC-10E BF 森林綠 色彩旅行吉他系列 電聲款",
+     "stock": 10
+    },
+    {
+     "pf": "PChome",
+     "id": "DMAFJF-A900HIENU",
+     "url": "https://24h.pchome.com.tw/prod/DMAFJF-A900HIENU",
+     "name": "aNueNue MC-10E AM 杏奶白 色彩旅行吉他系列 電聲款",
+     "newName": "aNueNue MC-10E AM 杏奶白 色彩旅行吉他系列 電聲款",
+     "stock": 7
+    },
+    {
+     "pf": "PChome",
+     "id": "DMAFJF-A900HIENY",
+     "url": "https://24h.pchome.com.tw/prod/DMAFJF-A900HIENY",
+     "name": "aNueNue MC-10E LC 活珊瑚橘 色彩旅行吉他系列 電聲款",
+     "newName": "aNueNue MC-10E LC 活珊瑚橘 色彩旅行吉他系列 電聲款",
+     "stock": 10
+    },
+    {
+     "pf": "PChome",
+     "id": "DMAFJF-A900HIEOX",
+     "url": "https://24h.pchome.com.tw/prod/DMAFJF-A900HIEOX",
+     "name": "aNueNue MC-10E IG 冰湖綠 色彩旅行吉他系列 電聲款",
+     "newName": "aNueNue MC-10E IG 冰湖綠 色彩旅行吉他系列 電聲款",
+     "stock": 10
+    },
+    {
+     "pf": "MOMO",
+     "id": "11445926",
+     "url": "https://www.momoshop.com.tw/product/11445926",
+     "name": "【aNueNue】MC-10E 色彩旅行吉他系列 2023新版 電聲款(原廠保固公司貨 五大配件加贈調音器)",
+     "newName": "【aNueNue】MC-10E 色彩旅行吉他系列 2023新版 電聲款(原廠保固公司貨 附五大配件＋調音器)",
+     "stock": 19
+    },
+    {
+     "pf": "MOMO",
+     "id": "11445925",
+     "url": "https://www.momoshop.com.tw/product/11445925",
+     "name": "【aNueNue】MC-10E 色彩旅行吉他系列 電聲款(原廠保固公司貨 五大配件加贈調音器)",
+     "newName": "【aNueNue】MC-10E 色彩旅行吉他系列 電聲款(原廠保固公司貨 附五大配件＋調音器)",
+     "stock": 48
+    },
+    {
+     "pf": "MOMO",
+     "id": "13470742",
+     "url": "https://www.momoshop.com.tw/product/13470742",
+     "name": "【aNueNue】MC10 色彩旅行吉他系列(原廠公司貨 商品皆有保固一年)",
+     "newName": "【aNueNue】MC10 色彩旅行吉他系列(原廠公司貨 商品皆有保固一年)",
+     "stock": 39
+    },
+    {
+     "pf": "MOMO",
+     "id": "11327319",
+     "url": "https://www.momoshop.com.tw/product/11327319",
+     "name": "【aNueNue】MC-10 色彩旅行吉他系列 2023新版 原聲款(原廠保固公司貨 五大配件加贈調音器)",
+     "newName": "【aNueNue】MC-10 色彩旅行吉他系列 2023新版 原聲款(原廠保固公司貨 附五大配件＋調音器)",
+     "stock": 45
+    },
+    {
+     "pf": "MOMO",
+     "id": "11327318",
+     "url": "https://www.momoshop.com.tw/product/11327318",
+     "name": "【aNueNue】MC-10 色彩旅行吉他系列 原聲款(原廠保固公司貨 五大配件加贈調音器)",
+     "newName": "【aNueNue】MC-10 色彩旅行吉他系列 原聲款(原廠保固公司貨 附五大配件＋調音器)",
      "stock": 5
     }
    ]
