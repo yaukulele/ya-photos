@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 18:33",
+ "updated": "2026-12-02 19:59",
  "sets": [
   {
    "key": "Veelah|V1NAVY",
@@ -23374,101 +23374,6 @@
    }
   },
   {
-   "key": "aNueNue|FILM",
-   "brand": "aNueNue",
-   "model": "樂器保護貼",
-   "style": "馬卡龍色塊",
-   "file": "FILM",
-   "main": 4,
-   "images": [
-    {
-     "src": "aNueNue/FILM/FILM_m01.jpg",
-     "label": "主圖"
-    },
-    {
-     "src": "aNueNue/FILM/FILM_m02.jpg",
-     "label": "白底"
-    },
-    {
-     "src": "aNueNue/FILM/FILM_m03.jpg",
-     "label": "三大重點"
-    },
-    {
-     "src": "aNueNue/FILM/FILM_m04.jpg",
-     "label": "細節"
-    },
-    {
-     "src": "aNueNue/FILM/FILM_i00a.jpg",
-     "label": "內文 00"
-    },
-    {
-     "src": "aNueNue/FILM/FILM_i00b.jpg",
-     "label": "內文 00"
-    },
-    {
-     "src": "aNueNue/FILM/FILM_i00c.jpg",
-     "label": "內文 00"
-    },
-    {
-     "src": "aNueNue/FILM/FILM_i00d.jpg",
-     "label": "內文 00"
-    },
-    {
-     "src": "aNueNue/FILM/FILM_i03.jpg",
-     "label": "內文 03"
-    },
-    {
-     "src": "aNueNue/FILM/FILM_i04.jpg",
-     "label": "內文 04"
-    },
-    {
-     "src": "aNueNue/FILM/FILM_i05.jpg",
-     "label": "內文 05"
-    },
-    {
-     "src": "aNueNue/FILM/FILM_i06.jpg",
-     "label": "內文 06"
-    },
-    {
-     "src": "aNueNue/FILM/FILM_i07.jpg",
-     "label": "內文 07"
-    },
-    {
-     "src": "aNueNue/FILM/FILM_i08.jpg",
-     "label": "內文 08"
-    }
-   ],
-   "listings": [
-    {
-     "pf": "MOMO",
-     "id": "12013002",
-     "url": "https://www.momoshop.com.tw/product/12013002",
-     "name": "【aNueNue】吉他、貝斯 樂器保護貼",
-     "newName": "【aNueNue】樂器保護貼 配件",
-     "stock": 47,
-     "first": "",
-     "extra": "",
-     "audit": {
-      "text": [],
-      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
-      "name": [],
-      "extras": [],
-      "order": [],
-      "suggestName": "【aNueNue】樂器保護貼 配件",
-      "slogan": {
-       "now": "木吉他電吉他貝斯樂器保護貼",
-       "suggest": "新手入門首選 好彈好上手"
-      }
-     }
-    }
-   ],
-   "variants": [],
-   "checks": {
-    "contact": true,
-    "floor": true
-   }
-  },
-  {
    "key": "Yamaha|RS02CB",
    "brand": "Yamaha",
    "model": "RS02CB",
@@ -23611,6 +23516,105 @@
       "slogan": {
        "now": "蜂蜜金外觀，復古優雅的極致",
        "suggest": "附琴袋＋調音器 開箱就能彈"
+      }
+     }
+    }
+   ],
+   "variants": [],
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
+  },
+  {
+   "key": "aNueNue|FILM",
+   "brand": "aNueNue",
+   "model": "樂器保護貼",
+   "style": "馬卡龍色塊",
+   "file": "FILM",
+   "main": 4,
+   "images": [
+    {
+     "src": "aNueNue/FILM/FILM_m01.jpg",
+     "label": "主圖"
+    },
+    {
+     "src": "aNueNue/FILM/FILM_m02.jpg",
+     "label": "白底"
+    },
+    {
+     "src": "aNueNue/FILM/FILM_m03.jpg",
+     "label": "三大重點"
+    },
+    {
+     "src": "aNueNue/FILM/FILM_m04.jpg",
+     "label": "細節"
+    },
+    {
+     "src": "aNueNue/FILM/FILM_i00a.jpg",
+     "label": "內文 00"
+    },
+    {
+     "src": "aNueNue/FILM/FILM_i00b.jpg",
+     "label": "內文 00"
+    },
+    {
+     "src": "aNueNue/FILM/FILM_i00c.jpg",
+     "label": "內文 00"
+    },
+    {
+     "src": "aNueNue/FILM/FILM_i00d.jpg",
+     "label": "內文 00"
+    },
+    {
+     "src": "aNueNue/FILM/FILM_i02b.jpg",
+     "label": "內文 02"
+    },
+    {
+     "src": "aNueNue/FILM/FILM_i03.jpg",
+     "label": "內文 03"
+    },
+    {
+     "src": "aNueNue/FILM/FILM_i04.jpg",
+     "label": "內文 04"
+    },
+    {
+     "src": "aNueNue/FILM/FILM_i05.jpg",
+     "label": "內文 05"
+    },
+    {
+     "src": "aNueNue/FILM/FILM_i06.jpg",
+     "label": "內文 06"
+    },
+    {
+     "src": "aNueNue/FILM/FILM_i07.jpg",
+     "label": "內文 07"
+    },
+    {
+     "src": "aNueNue/FILM/FILM_i08.jpg",
+     "label": "內文 08"
+    }
+   ],
+   "listings": [
+    {
+     "pf": "MOMO",
+     "id": "12013002",
+     "url": "https://www.momoshop.com.tw/product/12013002",
+     "name": "【aNueNue】吉他、貝斯 樂器保護貼",
+     "newName": "【aNueNue】樂器保護貼 配件",
+     "stock": 47,
+     "first": "",
+     "extra": "",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [],
+      "extras": [],
+      "order": [],
+      "suggestName": "【aNueNue】樂器保護貼 配件",
+      "slogan": {
+       "now": "木吉他電吉他貝斯樂器保護貼",
+       "suggest": "新手入門首選 好彈好上手"
       }
      }
     }
