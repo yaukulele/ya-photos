@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 19:59",
+ "updated": "2026-12-02 20:31",
  "sets": [
   {
    "key": "Veelah|V1NAVY",
@@ -16031,666 +16031,6 @@
    }
   },
   {
-   "key": "Veelah|VMCMM",
-   "brand": "Veelah",
-   "model": "VMCMM",
-   "style": "西班牙熱情",
-   "file": "VMCMM",
-   "main": 6,
-   "images": [
-    {
-     "src": "Veelah/VMCMM/VMCMM_m01.jpg",
-     "label": "主圖"
-    },
-    {
-     "src": "Veelah/VMCMM/VMCMM_m02.jpg",
-     "label": "白底"
-    },
-    {
-     "src": "Veelah/VMCMM/VMCMM_m03.jpg",
-     "label": "三大重點"
-    },
-    {
-     "src": "Veelah/VMCMM/VMCMM_m04.jpg",
-     "label": "細節"
-    },
-    {
-     "src": "Veelah/VMCMM/VMCMM_m05.jpg",
-     "label": "內容物"
-    },
-    {
-     "src": "Veelah/VMCMM/VMCMM_m06.jpg",
-     "label": "規格"
-    },
-    {
-     "src": "Veelah/VMCMM/VMCMM_i00a.jpg",
-     "label": "內文 00"
-    },
-    {
-     "src": "Veelah/VMCMM/VMCMM_i00b.jpg",
-     "label": "內文 00"
-    },
-    {
-     "src": "Veelah/VMCMM/VMCMM_i00c.jpg",
-     "label": "內文 00"
-    },
-    {
-     "src": "Veelah/VMCMM/VMCMM_i02.jpg",
-     "label": "內文 02"
-    },
-    {
-     "src": "Veelah/VMCMM/VMCMM_i03.jpg",
-     "label": "內文 03"
-    },
-    {
-     "src": "Veelah/VMCMM/VMCMM_i04.jpg",
-     "label": "內文 04"
-    },
-    {
-     "src": "Veelah/VMCMM/VMCMM_i05.jpg",
-     "label": "內文 05"
-    },
-    {
-     "src": "Veelah/VMCMM/VMCMM_i06.jpg",
-     "label": "內文 06"
-    },
-    {
-     "src": "Veelah/VMCMM/VMCMM_i07.jpg",
-     "label": "內文 07"
-    },
-    {
-     "src": "Veelah/VMCMM/VMCMM_i08.jpg",
-     "label": "內文 08"
-    },
-    {
-     "src": "Veelah/VMCMM/VMCMM_i09.jpg",
-     "label": "內文 09"
-    },
-    {
-     "src": "Veelah/VMCMM/VMCMM_i10.jpg",
-     "label": "內文 10"
-    },
-    {
-     "src": "Veelah/VMCMM/VMCMM_i11.jpg",
-     "label": "內文 11"
-    },
-    {
-     "src": "Veelah/VMCMM/VMCMM_i12.jpg",
-     "label": "內文 12"
-    },
-    {
-     "src": "Veelah/VMCMM/VMCMM_i13.jpg",
-     "label": "內文 13"
-    },
-    {
-     "src": "Veelah/VMCMM/VMCMM_i14.jpg",
-     "label": "內文 14"
-    }
-   ],
-   "listings": [
-    {
-     "pf": "PChome",
-     "id": "DEBJ3L-A900K5NYD",
-     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900K5NYD",
-     "name": "Veelah VMCMM (調音器、彈片、原廠琴袋)",
-     "newName": "【Veelah】VMCMM 附琴袋・調音器・彈片 合板 桃花心木 木吉他",
-     "stock": 9,
-     "first": "Veelah/VMCMM/VMCMM_f_DEBJ3LA900K5NYD.jpg",
-     "extra": "Veelah/VMCMM/VMCMM_x_DEBJ3LA900K5NYD.jpg",
-     "audit": {
-      "text": [],
-      "cert": "（未填）",
-      "name": [],
-      "extras": [
-       "原廠琴袋",
-       "調音器",
-       "彈片"
-      ],
-      "backName": "Veelah VMCMM (調音器、彈片、原廠琴袋)",
-      "frontName": "Veelah VMCMM (調音器、彈片、原廠琴袋)",
-      "order": [],
-      "suggestName": "【Veelah】VMCMM 附琴袋・調音器・彈片 合板 桃花心木 木吉他",
-      "slogan": {
-       "now": "專為旅行與生活打造的「溫暖小原音」",
-       "suggest": "附琴袋＋調音器 開箱就能彈"
-      }
-     }
-    },
-    {
-     "pf": "PChome",
-     "id": "DEBJ3L-A900K5NYF",
-     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900K5NYF",
-     "name": "Veelah VMCMM (背帶、彈片、原廠琴袋)",
-     "newName": "【Veelah】VMCMM 附琴袋・彈片・背帶 合板 桃花心木 木吉他",
-     "stock": 10,
-     "first": "Veelah/VMCMM/VMCMM_f_DEBJ3LA900K5NYF.jpg",
-     "extra": "Veelah/VMCMM/VMCMM_x_DEBJ3LA900K5NYF.jpg",
-     "audit": {
-      "text": [],
-      "cert": "（未填）",
-      "name": [],
-      "extras": [
-       "原廠琴袋",
-       "彈片",
-       "背帶"
-      ],
-      "backName": "Veelah VMCMM (背帶、彈片、原廠琴袋)",
-      "frontName": "Veelah VMCMM (背帶、彈片、原廠琴袋)",
-      "order": [],
-      "suggestName": "【Veelah】VMCMM 附琴袋・彈片・背帶 合板 桃花心木 木吉他",
-      "slogan": {
-       "now": "專為旅行與生活打造的「溫暖小原音」",
-       "suggest": "附琴袋＋背帶 開箱就能彈"
-      }
-     }
-    },
-    {
-     "pf": "PChome",
-     "id": "DEBJ3L-A900K5NYN",
-     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900K5NYN",
-     "name": "Veelah VMCMM (移調夾、彈片、原廠琴袋)",
-     "newName": "【Veelah】VMCMM 附琴袋・移調夾・彈片 合板 桃花心木 木吉他",
-     "stock": 10,
-     "first": "Veelah/VMCMM/VMCMM_f_DEBJ3LA900K5NYN.jpg",
-     "extra": "Veelah/VMCMM/VMCMM_x_DEBJ3LA900K5NYN.jpg",
-     "audit": {
-      "text": [],
-      "cert": "（未填）",
-      "name": [],
-      "extras": [
-       "原廠琴袋",
-       "移調夾",
-       "彈片"
-      ],
-      "backName": "Veelah VMCMM (移調夾、彈片、原廠琴袋)",
-      "frontName": "Veelah VMCMM (移調夾、彈片、原廠琴袋)",
-      "order": [],
-      "suggestName": "【Veelah】VMCMM 附琴袋・移調夾・彈片 合板 桃花心木 木吉他",
-      "slogan": {
-       "now": "專為旅行與生活打造的「溫暖小原音」",
-       "suggest": "附琴袋＋移調夾 開箱就能彈"
-      }
-     }
-    },
-    {
-     "pf": "PChome",
-     "id": "DEBJ3L-A900K5NYO",
-     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900K5NYO",
-     "name": "Veelah VMCMM-E (導線、彈片、原廠琴袋)",
-     "newName": "【Veelah】VMCMME 附琴袋・彈片・導線 合板 桃花心木 木吉他 電聲款",
-     "stock": 10,
-     "first": "Veelah/VMCMM/VMCMM_f_DEBJ3LA900K5NYO.jpg",
-     "extra": "Veelah/VMCMM/VMCMM_x_DEBJ3LA900K5NYO.jpg",
-     "audit": {
-      "text": [],
-      "cert": "（未填）",
-      "name": [],
-      "extras": [
-       "原廠琴袋",
-       "彈片",
-       "導線"
-      ],
-      "backName": "Veelah VMCMM-E (導線、彈片、原廠琴袋)",
-      "frontName": "Veelah VMCMM-E (導線、彈片、原廠琴袋)",
-      "order": [],
-      "suggestName": "【Veelah】VMCMME 附琴袋・彈片・導線 合板 桃花心木 木吉他 電聲款",
-      "slogan": {
-       "now": "專為旅行與生活打造的「溫暖小原音」",
-       "suggest": "附琴袋＋導線 開箱就能彈"
-      }
-     }
-    },
-    {
-     "pf": "PChome",
-     "id": "DEBJ3L-A900K5NZ1",
-     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900K5NZ1",
-     "name": "Veelah VMCMM-E (移調夾、彈片、原廠琴袋)",
-     "newName": "【Veelah】VMCMME 附琴袋・移調夾・彈片 合板 桃花心木 木吉他 電聲款",
-     "stock": 10,
-     "first": "Veelah/VMCMM/VMCMM_f_DEBJ3LA900K5NZ1.jpg",
-     "extra": "Veelah/VMCMM/VMCMM_x_DEBJ3LA900K5NZ1.jpg",
-     "audit": {
-      "text": [],
-      "cert": "（未填）",
-      "name": [],
-      "extras": [
-       "原廠琴袋",
-       "移調夾",
-       "彈片"
-      ],
-      "backName": "Veelah VMCMM-E (移調夾、彈片、原廠琴袋)",
-      "frontName": "Veelah VMCMM-E (移調夾、彈片、原廠琴袋)",
-      "order": [],
-      "suggestName": "【Veelah】VMCMME 附琴袋・移調夾・彈片 合板 桃花心木 木吉他 電聲款",
-      "slogan": {
-       "now": "專為旅行與生活打造的「溫暖小原音」",
-       "suggest": "附琴袋＋移調夾 開箱就能彈"
-      }
-     }
-    },
-    {
-     "pf": "PChome",
-     "id": "DEBJ3L-A900K5NZ2",
-     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900K5NZ2",
-     "name": "Veelah VMCMM-E (調音器、彈片、原廠琴袋)",
-     "newName": "【Veelah】VMCMME 附琴袋・調音器・彈片 合板 桃花心木 木吉他 電聲款",
-     "stock": 10,
-     "first": "Veelah/VMCMM/VMCMM_f_DEBJ3LA900K5NZ2.jpg",
-     "extra": "Veelah/VMCMM/VMCMM_x_DEBJ3LA900K5NZ2.jpg",
-     "audit": {
-      "text": [],
-      "cert": "（未填）",
-      "name": [],
-      "extras": [
-       "原廠琴袋",
-       "調音器",
-       "彈片"
-      ],
-      "backName": "Veelah VMCMM-E (調音器、彈片、原廠琴袋)",
-      "frontName": "Veelah VMCMM-E (調音器、彈片、原廠琴袋)",
-      "order": [],
-      "suggestName": "【Veelah】VMCMME 附琴袋・調音器・彈片 合板 桃花心木 木吉他 電聲款",
-      "slogan": {
-       "now": "專為旅行與生活打造的「溫暖小原音」",
-       "suggest": "附琴袋＋調音器 開箱就能彈"
-      }
-     }
-    },
-    {
-     "pf": "PChome",
-     "id": "DEBJ3L-A900K5NZ3",
-     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900K5NZ3",
-     "name": "Veelah VMCMM-E (背帶、彈片、原廠琴袋)",
-     "newName": "【Veelah】VMCMME 附琴袋・彈片・背帶 合板 桃花心木 木吉他 電聲款",
-     "stock": 10,
-     "first": "Veelah/VMCMM/VMCMM_f_DEBJ3LA900K5NZ3.jpg",
-     "extra": "Veelah/VMCMM/VMCMM_x_DEBJ3LA900K5NZ3.jpg",
-     "audit": {
-      "text": [],
-      "cert": "（未填）",
-      "name": [],
-      "extras": [
-       "原廠琴袋",
-       "彈片",
-       "背帶"
-      ],
-      "backName": "Veelah VMCMM-E (背帶、彈片、原廠琴袋)",
-      "frontName": "Veelah VMCMM-E (背帶、彈片、原廠琴袋)",
-      "order": [],
-      "suggestName": "【Veelah】VMCMME 附琴袋・彈片・背帶 合板 桃花心木 木吉他 電聲款",
-      "slogan": {
-       "now": "專為旅行與生活打造的「溫暖小原音」",
-       "suggest": "附琴袋＋背帶 開箱就能彈"
-      }
-     }
-    },
-    {
-     "pf": "MOMO",
-     "id": "12480869",
-     "url": "https://www.momoshop.com.tw/product/12480869",
-     "name": "【Veelah】VMCMM 桃花心合版系列 41吋 木吉他(贈調音器、彈片 原廠公司貨保固一年)",
-     "newName": "【Veelah】VMCMM 附調音器・彈片 合板 桃花心木 木吉他",
-     "stock": 10,
-     "first": "Veelah/VMCMM/VMCMM_f_12480869.jpg",
-     "extra": "Veelah/VMCMM/VMCMM_x_12480869.jpg",
-     "audit": {
-      "text": [],
-      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
-      "name": [
-       "品名用「贈／送」，要改「附」（新品名欄已改好）"
-      ],
-      "extras": [
-       "調音器",
-       "彈片"
-      ],
-      "order": [
-       "要寫「附」不寫贈／送"
-      ],
-      "suggestName": "【Veelah】VMCMM 附調音器・彈片 合板 桃花心木 木吉他",
-      "slogan": {
-       "now": "Veelah 合版桃花心木系列",
-       "suggest": "附調音器 開箱就能彈"
-      }
-     }
-    }
-   ],
-   "variants": [],
-   "checks": {
-    "contact": true,
-    "floor": true
-   }
-  },
-  {
-   "key": "Veelah|VMCSM",
-   "brand": "Veelah",
-   "model": "VMCSM",
-   "style": "西班牙熱情",
-   "file": "VMCSM",
-   "main": 6,
-   "images": [
-    {
-     "src": "Veelah/VMCSM/VMCSM_m01.jpg",
-     "label": "主圖"
-    },
-    {
-     "src": "Veelah/VMCSM/VMCSM_m02.jpg",
-     "label": "白底"
-    },
-    {
-     "src": "Veelah/VMCSM/VMCSM_m03.jpg",
-     "label": "三大重點"
-    },
-    {
-     "src": "Veelah/VMCSM/VMCSM_m04.jpg",
-     "label": "細節"
-    },
-    {
-     "src": "Veelah/VMCSM/VMCSM_m05.jpg",
-     "label": "內容物"
-    },
-    {
-     "src": "Veelah/VMCSM/VMCSM_m06.jpg",
-     "label": "規格"
-    },
-    {
-     "src": "Veelah/VMCSM/VMCSM_i00a.jpg",
-     "label": "內文 00"
-    },
-    {
-     "src": "Veelah/VMCSM/VMCSM_i00b.jpg",
-     "label": "內文 00"
-    },
-    {
-     "src": "Veelah/VMCSM/VMCSM_i00c.jpg",
-     "label": "內文 00"
-    },
-    {
-     "src": "Veelah/VMCSM/VMCSM_i02.jpg",
-     "label": "內文 02"
-    },
-    {
-     "src": "Veelah/VMCSM/VMCSM_i03.jpg",
-     "label": "內文 03"
-    },
-    {
-     "src": "Veelah/VMCSM/VMCSM_i04.jpg",
-     "label": "內文 04"
-    },
-    {
-     "src": "Veelah/VMCSM/VMCSM_i05.jpg",
-     "label": "內文 05"
-    },
-    {
-     "src": "Veelah/VMCSM/VMCSM_i06.jpg",
-     "label": "內文 06"
-    },
-    {
-     "src": "Veelah/VMCSM/VMCSM_i07.jpg",
-     "label": "內文 07"
-    },
-    {
-     "src": "Veelah/VMCSM/VMCSM_i08.jpg",
-     "label": "內文 08"
-    },
-    {
-     "src": "Veelah/VMCSM/VMCSM_i09.jpg",
-     "label": "內文 09"
-    },
-    {
-     "src": "Veelah/VMCSM/VMCSM_i10.jpg",
-     "label": "內文 10"
-    },
-    {
-     "src": "Veelah/VMCSM/VMCSM_i11.jpg",
-     "label": "內文 11"
-    },
-    {
-     "src": "Veelah/VMCSM/VMCSM_i12.jpg",
-     "label": "內文 12"
-    },
-    {
-     "src": "Veelah/VMCSM/VMCSM_i13.jpg",
-     "label": "內文 13"
-    },
-    {
-     "src": "Veelah/VMCSM/VMCSM_i14.jpg",
-     "label": "內文 14"
-    }
-   ],
-   "listings": [
-    {
-     "pf": "PChome",
-     "id": "DEBJ3L-A900K5NYJ",
-     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900K5NYJ",
-     "name": "Veelah VMCSM (調音器、彈片、原廠琴袋)",
-     "newName": "【Veelah】VMCSM 附琴袋・調音器・彈片 合板 雲杉木 木吉他",
-     "stock": 9,
-     "first": "Veelah/VMCSM/VMCSM_f_DEBJ3LA900K5NYJ.jpg",
-     "extra": "Veelah/VMCSM/VMCSM_x_DEBJ3LA900K5NYJ.jpg",
-     "audit": {
-      "text": [],
-      "cert": "（未填）",
-      "name": [],
-      "extras": [
-       "原廠琴袋",
-       "調音器",
-       "彈片"
-      ],
-      "backName": "Veelah VMCSM (調音器、彈片、原廠琴袋)",
-      "frontName": "Veelah VMCSM (調音器、彈片、原廠琴袋)",
-      "order": [],
-      "suggestName": "【Veelah】VMCSM 附琴袋・調音器・彈片 合板 雲杉木 木吉他",
-      "slogan": {
-       "now": "專為旅行與生活打造的「明亮小原音」",
-       "suggest": "附琴袋＋調音器 開箱就能彈"
-      }
-     }
-    },
-    {
-     "pf": "PChome",
-     "id": "DEBJ3L-A900K5NYW",
-     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900K5NYW",
-     "name": "Veelah VMCSM (移調夾、彈片、原廠琴袋)",
-     "newName": "【Veelah】VMCSM 附琴袋・移調夾・彈片 合板 雲杉木 木吉他",
-     "stock": 10,
-     "first": "Veelah/VMCSM/VMCSM_f_DEBJ3LA900K5NYW.jpg",
-     "extra": "Veelah/VMCSM/VMCSM_x_DEBJ3LA900K5NYW.jpg",
-     "audit": {
-      "text": [],
-      "cert": "（未填）",
-      "name": [],
-      "extras": [
-       "原廠琴袋",
-       "移調夾",
-       "彈片"
-      ],
-      "backName": "Veelah VMCSM (移調夾、彈片、原廠琴袋)",
-      "frontName": "Veelah VMCSM (移調夾、彈片、原廠琴袋)",
-      "order": [],
-      "suggestName": "【Veelah】VMCSM 附琴袋・移調夾・彈片 合板 雲杉木 木吉他",
-      "slogan": {
-       "now": "專為旅行與生活打造的「明亮小原音」",
-       "suggest": "附琴袋＋移調夾 開箱就能彈"
-      }
-     }
-    },
-    {
-     "pf": "PChome",
-     "id": "DEBJ3L-A900K5NYZ",
-     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900K5NYZ",
-     "name": "Veelah VMCSM-E (導線、彈片、原廠琴袋)",
-     "newName": "【Veelah】VMCSME 附琴袋・彈片・導線 合板 雲杉木 木吉他 電聲款",
-     "stock": 10,
-     "first": "Veelah/VMCSM/VMCSM_f_DEBJ3LA900K5NYZ.jpg",
-     "extra": "Veelah/VMCSM/VMCSM_x_DEBJ3LA900K5NYZ.jpg",
-     "audit": {
-      "text": [],
-      "cert": "（未填）",
-      "name": [],
-      "extras": [
-       "原廠琴袋",
-       "彈片",
-       "導線"
-      ],
-      "backName": "Veelah VMCSM-E (導線、彈片、原廠琴袋)",
-      "frontName": "Veelah VMCSM-E (導線、彈片、原廠琴袋)",
-      "order": [],
-      "suggestName": "【Veelah】VMCSME 附琴袋・彈片・導線 合板 雲杉木 木吉他 電聲款",
-      "slogan": {
-       "now": "專為旅行與生活打造的「明亮小原音」",
-       "suggest": "附琴袋＋導線 開箱就能彈"
-      }
-     }
-    },
-    {
-     "pf": "PChome",
-     "id": "DEBJ3L-A900K5NZC",
-     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900K5NZC",
-     "name": "Veelah VMCSM (背帶、彈片、原廠琴袋)",
-     "newName": "【Veelah】VMCSM 附琴袋・彈片・背帶 合板 雲杉木 木吉他",
-     "stock": 10,
-     "first": "Veelah/VMCSM/VMCSM_f_DEBJ3LA900K5NZC.jpg",
-     "extra": "Veelah/VMCSM/VMCSM_x_DEBJ3LA900K5NZC.jpg",
-     "audit": {
-      "text": [],
-      "cert": "（未填）",
-      "name": [],
-      "extras": [
-       "原廠琴袋",
-       "彈片",
-       "背帶"
-      ],
-      "backName": "Veelah VMCSM (背帶、彈片、原廠琴袋)",
-      "frontName": "Veelah VMCSM (背帶、彈片、原廠琴袋)",
-      "order": [],
-      "suggestName": "【Veelah】VMCSM 附琴袋・彈片・背帶 合板 雲杉木 木吉他",
-      "slogan": {
-       "now": "專為旅行與生活打造的「明亮小原音」",
-       "suggest": "附琴袋＋背帶 開箱就能彈"
-      }
-     }
-    },
-    {
-     "pf": "PChome",
-     "id": "DEBJ3L-A900K5NZD",
-     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900K5NZD",
-     "name": "Veelah VMCSM-E (背帶、彈片、原廠琴袋)",
-     "newName": "【Veelah】VMCSME 附琴袋・彈片・背帶 合板 雲杉木 木吉他 電聲款",
-     "stock": 10,
-     "first": "Veelah/VMCSM/VMCSM_f_DEBJ3LA900K5NZD.jpg",
-     "extra": "Veelah/VMCSM/VMCSM_x_DEBJ3LA900K5NZD.jpg",
-     "audit": {
-      "text": [],
-      "cert": "（未填）",
-      "name": [],
-      "extras": [
-       "原廠琴袋",
-       "彈片",
-       "背帶"
-      ],
-      "backName": "Veelah VMCSM-E (背帶、彈片、原廠琴袋)",
-      "frontName": "Veelah VMCSM-E (背帶、彈片、原廠琴袋)",
-      "order": [],
-      "suggestName": "【Veelah】VMCSME 附琴袋・彈片・背帶 合板 雲杉木 木吉他 電聲款",
-      "slogan": {
-       "now": "專為旅行與生活打造的「明亮小原音」",
-       "suggest": "附琴袋＋背帶 開箱就能彈"
-      }
-     }
-    },
-    {
-     "pf": "PChome",
-     "id": "DEBJ3L-A900K5NZE",
-     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900K5NZE",
-     "name": "Veelah VMCSM-E (調音器、彈片、原廠琴袋)",
-     "newName": "【Veelah】VMCSME 附琴袋・調音器・彈片 合板 雲杉木 木吉他 電聲款",
-     "stock": 10,
-     "first": "Veelah/VMCSM/VMCSM_f_DEBJ3LA900K5NZE.jpg",
-     "extra": "Veelah/VMCSM/VMCSM_x_DEBJ3LA900K5NZE.jpg",
-     "audit": {
-      "text": [],
-      "cert": "（未填）",
-      "name": [],
-      "extras": [
-       "原廠琴袋",
-       "調音器",
-       "彈片"
-      ],
-      "backName": "Veelah VMCSM-E (調音器、彈片、原廠琴袋)",
-      "frontName": "Veelah VMCSM-E (調音器、彈片、原廠琴袋)",
-      "order": [],
-      "suggestName": "【Veelah】VMCSME 附琴袋・調音器・彈片 合板 雲杉木 木吉他 電聲款",
-      "slogan": {
-       "now": "專為旅行與生活打造的「明亮小原音」",
-       "suggest": "附琴袋＋調音器 開箱就能彈"
-      }
-     }
-    },
-    {
-     "pf": "PChome",
-     "id": "DEBJ3L-A900K5NZL",
-     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900K5NZL",
-     "name": "Veelah VMCSM-E (移調夾、彈片、原廠琴袋)",
-     "newName": "【Veelah】VMCSME 附琴袋・移調夾・彈片 合板 雲杉木 木吉他 電聲款",
-     "stock": 10,
-     "first": "Veelah/VMCSM/VMCSM_f_DEBJ3LA900K5NZL.jpg",
-     "extra": "Veelah/VMCSM/VMCSM_x_DEBJ3LA900K5NZL.jpg",
-     "audit": {
-      "text": [],
-      "cert": "（未填）",
-      "name": [],
-      "extras": [
-       "原廠琴袋",
-       "移調夾",
-       "彈片"
-      ],
-      "backName": "Veelah VMCSM-E (移調夾、彈片、原廠琴袋)",
-      "frontName": "Veelah VMCSM-E (移調夾、彈片、原廠琴袋)",
-      "order": [],
-      "suggestName": "【Veelah】VMCSME 附琴袋・移調夾・彈片 合板 雲杉木 木吉他 電聲款",
-      "slogan": {
-       "now": "專為旅行與生活打造的「明亮小原音」",
-       "suggest": "附琴袋＋移調夾 開箱就能彈"
-      }
-     }
-    },
-    {
-     "pf": "MOMO",
-     "id": "12480871",
-     "url": "https://www.momoshop.com.tw/product/12480871",
-     "name": "【Veelah】VMCSM 雲杉合版系列 41吋 木吉他(贈調音器、彈片 原廠公司貨保固一年)",
-     "newName": "【Veelah】VMCSM 附調音器・彈片 合板 雲杉木 木吉他",
-     "stock": 10,
-     "first": "Veelah/VMCSM/VMCSM_f_12480871.jpg",
-     "extra": "Veelah/VMCSM/VMCSM_x_12480871.jpg",
-     "audit": {
-      "text": [],
-      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
-      "name": [
-       "品名用「贈／送」，要改「附」（新品名欄已改好）"
-      ],
-      "extras": [
-       "調音器",
-       "彈片"
-      ],
-      "order": [
-       "要寫「附」不寫贈／送"
-      ],
-      "suggestName": "【Veelah】VMCSM 附調音器・彈片 合板 雲杉木 木吉他",
-      "slogan": {
-       "now": "Veelah 合版雲杉木系列",
-       "suggest": "附調音器 開箱就能彈"
-      }
-     }
-    }
-   ],
-   "variants": [],
-   "checks": {
-    "contact": true,
-    "floor": true
-   }
-  },
-  {
    "key": "Veelah|VOMM",
    "brand": "Veelah",
    "model": "VOMM",
@@ -23619,6 +22959,666 @@
       "slogan": {
        "now": "木吉他電吉他貝斯樂器保護貼",
        "suggest": "新手入門首選 好彈好上手"
+      }
+     }
+    }
+   ],
+   "variants": [],
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
+  },
+  {
+   "key": "Veelah|VMCMM",
+   "brand": "Veelah",
+   "model": "VMCMM",
+   "style": "西班牙熱情",
+   "file": "VMCMM",
+   "main": 6,
+   "images": [
+    {
+     "src": "Veelah/VMCMM/VMCMM_m01.jpg",
+     "label": "主圖"
+    },
+    {
+     "src": "Veelah/VMCMM/VMCMM_m02.jpg",
+     "label": "白底"
+    },
+    {
+     "src": "Veelah/VMCMM/VMCMM_m03.jpg",
+     "label": "三大重點"
+    },
+    {
+     "src": "Veelah/VMCMM/VMCMM_m04.jpg",
+     "label": "細節"
+    },
+    {
+     "src": "Veelah/VMCMM/VMCMM_m05.jpg",
+     "label": "內容物"
+    },
+    {
+     "src": "Veelah/VMCMM/VMCMM_m06.jpg",
+     "label": "規格"
+    },
+    {
+     "src": "Veelah/VMCMM/VMCMM_i00a.jpg",
+     "label": "內文 00"
+    },
+    {
+     "src": "Veelah/VMCMM/VMCMM_i00b.jpg",
+     "label": "內文 00"
+    },
+    {
+     "src": "Veelah/VMCMM/VMCMM_i00c.jpg",
+     "label": "內文 00"
+    },
+    {
+     "src": "Veelah/VMCMM/VMCMM_i02.jpg",
+     "label": "內文 02"
+    },
+    {
+     "src": "Veelah/VMCMM/VMCMM_i03.jpg",
+     "label": "內文 03"
+    },
+    {
+     "src": "Veelah/VMCMM/VMCMM_i04.jpg",
+     "label": "內文 04"
+    },
+    {
+     "src": "Veelah/VMCMM/VMCMM_i05.jpg",
+     "label": "內文 05"
+    },
+    {
+     "src": "Veelah/VMCMM/VMCMM_i06.jpg",
+     "label": "內文 06"
+    },
+    {
+     "src": "Veelah/VMCMM/VMCMM_i07.jpg",
+     "label": "內文 07"
+    },
+    {
+     "src": "Veelah/VMCMM/VMCMM_i08.jpg",
+     "label": "內文 08"
+    },
+    {
+     "src": "Veelah/VMCMM/VMCMM_i09.jpg",
+     "label": "內文 09"
+    },
+    {
+     "src": "Veelah/VMCMM/VMCMM_i10.jpg",
+     "label": "內文 10"
+    },
+    {
+     "src": "Veelah/VMCMM/VMCMM_i11.jpg",
+     "label": "內文 11"
+    },
+    {
+     "src": "Veelah/VMCMM/VMCMM_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "Veelah/VMCMM/VMCMM_i13.jpg",
+     "label": "內文 13"
+    },
+    {
+     "src": "Veelah/VMCMM/VMCMM_i14.jpg",
+     "label": "內文 14"
+    }
+   ],
+   "listings": [
+    {
+     "pf": "PChome",
+     "id": "DEBJ3L-A900K5NYD",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900K5NYD",
+     "name": "Veelah VMCMM (調音器、彈片、原廠琴袋)",
+     "newName": "【Veelah】VMCMM 附琴袋・調音器・彈片 合板 桃花心木 木吉他",
+     "stock": 9,
+     "first": "Veelah/VMCMM/VMCMM_f_DEBJ3LA900K5NYD.jpg",
+     "extra": "Veelah/VMCMM/VMCMM_x_DEBJ3LA900K5NYD.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "彈片"
+      ],
+      "backName": "Veelah VMCMM (調音器、彈片、原廠琴袋)",
+      "frontName": "Veelah VMCMM (調音器、彈片、原廠琴袋)",
+      "order": [],
+      "suggestName": "【Veelah】VMCMM 附琴袋・調音器・彈片 合板 桃花心木 木吉他",
+      "slogan": {
+       "now": "專為旅行與生活打造的「溫暖小原音」",
+       "suggest": "附琴袋＋調音器 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ3L-A900K5NYF",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900K5NYF",
+     "name": "Veelah VMCMM (背帶、彈片、原廠琴袋)",
+     "newName": "【Veelah】VMCMM 附琴袋・彈片・背帶 合板 桃花心木 木吉他",
+     "stock": 10,
+     "first": "Veelah/VMCMM/VMCMM_f_DEBJ3LA900K5NYF.jpg",
+     "extra": "Veelah/VMCMM/VMCMM_x_DEBJ3LA900K5NYF.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "原廠琴袋",
+       "彈片",
+       "背帶"
+      ],
+      "backName": "Veelah VMCMM (背帶、彈片、原廠琴袋)",
+      "frontName": "Veelah VMCMM (背帶、彈片、原廠琴袋)",
+      "order": [],
+      "suggestName": "【Veelah】VMCMM 附琴袋・彈片・背帶 合板 桃花心木 木吉他",
+      "slogan": {
+       "now": "專為旅行與生活打造的「溫暖小原音」",
+       "suggest": "附琴袋＋背帶 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ3L-A900K5NYN",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900K5NYN",
+     "name": "Veelah VMCMM (移調夾、彈片、原廠琴袋)",
+     "newName": "【Veelah】VMCMM 附琴袋・移調夾・彈片 合板 桃花心木 木吉他",
+     "stock": 10,
+     "first": "Veelah/VMCMM/VMCMM_f_DEBJ3LA900K5NYN.jpg",
+     "extra": "Veelah/VMCMM/VMCMM_x_DEBJ3LA900K5NYN.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "原廠琴袋",
+       "移調夾",
+       "彈片"
+      ],
+      "backName": "Veelah VMCMM (移調夾、彈片、原廠琴袋)",
+      "frontName": "Veelah VMCMM (移調夾、彈片、原廠琴袋)",
+      "order": [],
+      "suggestName": "【Veelah】VMCMM 附琴袋・移調夾・彈片 合板 桃花心木 木吉他",
+      "slogan": {
+       "now": "專為旅行與生活打造的「溫暖小原音」",
+       "suggest": "附琴袋＋移調夾 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ3L-A900K5NYO",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900K5NYO",
+     "name": "Veelah VMCMM-E (導線、彈片、原廠琴袋)",
+     "newName": "【Veelah】VMCMME 附琴袋・彈片・導線 合板 桃花心木 木吉他 電聲款",
+     "stock": 10,
+     "first": "Veelah/VMCMM/VMCMM_f_DEBJ3LA900K5NYO.jpg",
+     "extra": "Veelah/VMCMM/VMCMM_x_DEBJ3LA900K5NYO.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "原廠琴袋",
+       "彈片",
+       "導線"
+      ],
+      "backName": "Veelah VMCMM-E (導線、彈片、原廠琴袋)",
+      "frontName": "Veelah VMCMM-E (導線、彈片、原廠琴袋)",
+      "order": [],
+      "suggestName": "【Veelah】VMCMME 附琴袋・彈片・導線 合板 桃花心木 木吉他 電聲款",
+      "slogan": {
+       "now": "專為旅行與生活打造的「溫暖小原音」",
+       "suggest": "附琴袋＋導線 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ3L-A900K5NZ1",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900K5NZ1",
+     "name": "Veelah VMCMM-E (移調夾、彈片、原廠琴袋)",
+     "newName": "【Veelah】VMCMME 附琴袋・移調夾・彈片 合板 桃花心木 木吉他 電聲款",
+     "stock": 10,
+     "first": "Veelah/VMCMM/VMCMM_f_DEBJ3LA900K5NZ1.jpg",
+     "extra": "Veelah/VMCMM/VMCMM_x_DEBJ3LA900K5NZ1.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "原廠琴袋",
+       "移調夾",
+       "彈片"
+      ],
+      "backName": "Veelah VMCMM-E (移調夾、彈片、原廠琴袋)",
+      "frontName": "Veelah VMCMM-E (移調夾、彈片、原廠琴袋)",
+      "order": [],
+      "suggestName": "【Veelah】VMCMME 附琴袋・移調夾・彈片 合板 桃花心木 木吉他 電聲款",
+      "slogan": {
+       "now": "專為旅行與生活打造的「溫暖小原音」",
+       "suggest": "附琴袋＋移調夾 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ3L-A900K5NZ2",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900K5NZ2",
+     "name": "Veelah VMCMM-E (調音器、彈片、原廠琴袋)",
+     "newName": "【Veelah】VMCMME 附琴袋・調音器・彈片 合板 桃花心木 木吉他 電聲款",
+     "stock": 10,
+     "first": "Veelah/VMCMM/VMCMM_f_DEBJ3LA900K5NZ2.jpg",
+     "extra": "Veelah/VMCMM/VMCMM_x_DEBJ3LA900K5NZ2.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "彈片"
+      ],
+      "backName": "Veelah VMCMM-E (調音器、彈片、原廠琴袋)",
+      "frontName": "Veelah VMCMM-E (調音器、彈片、原廠琴袋)",
+      "order": [],
+      "suggestName": "【Veelah】VMCMME 附琴袋・調音器・彈片 合板 桃花心木 木吉他 電聲款",
+      "slogan": {
+       "now": "專為旅行與生活打造的「溫暖小原音」",
+       "suggest": "附琴袋＋調音器 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ3L-A900K5NZ3",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900K5NZ3",
+     "name": "Veelah VMCMM-E (背帶、彈片、原廠琴袋)",
+     "newName": "【Veelah】VMCMME 附琴袋・彈片・背帶 合板 桃花心木 木吉他 電聲款",
+     "stock": 10,
+     "first": "Veelah/VMCMM/VMCMM_f_DEBJ3LA900K5NZ3.jpg",
+     "extra": "Veelah/VMCMM/VMCMM_x_DEBJ3LA900K5NZ3.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "原廠琴袋",
+       "彈片",
+       "背帶"
+      ],
+      "backName": "Veelah VMCMM-E (背帶、彈片、原廠琴袋)",
+      "frontName": "Veelah VMCMM-E (背帶、彈片、原廠琴袋)",
+      "order": [],
+      "suggestName": "【Veelah】VMCMME 附琴袋・彈片・背帶 合板 桃花心木 木吉他 電聲款",
+      "slogan": {
+       "now": "專為旅行與生活打造的「溫暖小原音」",
+       "suggest": "附琴袋＋背帶 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "MOMO",
+     "id": "12480869",
+     "url": "https://www.momoshop.com.tw/product/12480869",
+     "name": "【Veelah】VMCMM 桃花心合版系列 41吋 木吉他(贈調音器、彈片 原廠公司貨保固一年)",
+     "newName": "【Veelah】VMCMM 附調音器・彈片 合板 桃花心木 木吉他",
+     "stock": 10,
+     "first": "Veelah/VMCMM/VMCMM_f_12480869.jpg",
+     "extra": "Veelah/VMCMM/VMCMM_x_12480869.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "調音器",
+       "彈片"
+      ],
+      "order": [
+       "要寫「附」不寫贈／送"
+      ],
+      "suggestName": "【Veelah】VMCMM 附調音器・彈片 合板 桃花心木 木吉他",
+      "slogan": {
+       "now": "Veelah 合版桃花心木系列",
+       "suggest": "附調音器 開箱就能彈"
+      }
+     }
+    }
+   ],
+   "variants": [],
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
+  },
+  {
+   "key": "Veelah|VMCSM",
+   "brand": "Veelah",
+   "model": "VMCSM",
+   "style": "西班牙熱情",
+   "file": "VMCSM",
+   "main": 6,
+   "images": [
+    {
+     "src": "Veelah/VMCSM/VMCSM_m01.jpg",
+     "label": "主圖"
+    },
+    {
+     "src": "Veelah/VMCSM/VMCSM_m02.jpg",
+     "label": "白底"
+    },
+    {
+     "src": "Veelah/VMCSM/VMCSM_m03.jpg",
+     "label": "三大重點"
+    },
+    {
+     "src": "Veelah/VMCSM/VMCSM_m04.jpg",
+     "label": "細節"
+    },
+    {
+     "src": "Veelah/VMCSM/VMCSM_m05.jpg",
+     "label": "內容物"
+    },
+    {
+     "src": "Veelah/VMCSM/VMCSM_m06.jpg",
+     "label": "規格"
+    },
+    {
+     "src": "Veelah/VMCSM/VMCSM_i00a.jpg",
+     "label": "內文 00"
+    },
+    {
+     "src": "Veelah/VMCSM/VMCSM_i00b.jpg",
+     "label": "內文 00"
+    },
+    {
+     "src": "Veelah/VMCSM/VMCSM_i00c.jpg",
+     "label": "內文 00"
+    },
+    {
+     "src": "Veelah/VMCSM/VMCSM_i02.jpg",
+     "label": "內文 02"
+    },
+    {
+     "src": "Veelah/VMCSM/VMCSM_i03.jpg",
+     "label": "內文 03"
+    },
+    {
+     "src": "Veelah/VMCSM/VMCSM_i04.jpg",
+     "label": "內文 04"
+    },
+    {
+     "src": "Veelah/VMCSM/VMCSM_i05.jpg",
+     "label": "內文 05"
+    },
+    {
+     "src": "Veelah/VMCSM/VMCSM_i06.jpg",
+     "label": "內文 06"
+    },
+    {
+     "src": "Veelah/VMCSM/VMCSM_i07.jpg",
+     "label": "內文 07"
+    },
+    {
+     "src": "Veelah/VMCSM/VMCSM_i08.jpg",
+     "label": "內文 08"
+    },
+    {
+     "src": "Veelah/VMCSM/VMCSM_i09.jpg",
+     "label": "內文 09"
+    },
+    {
+     "src": "Veelah/VMCSM/VMCSM_i10.jpg",
+     "label": "內文 10"
+    },
+    {
+     "src": "Veelah/VMCSM/VMCSM_i11.jpg",
+     "label": "內文 11"
+    },
+    {
+     "src": "Veelah/VMCSM/VMCSM_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "Veelah/VMCSM/VMCSM_i13.jpg",
+     "label": "內文 13"
+    },
+    {
+     "src": "Veelah/VMCSM/VMCSM_i14.jpg",
+     "label": "內文 14"
+    }
+   ],
+   "listings": [
+    {
+     "pf": "PChome",
+     "id": "DEBJ3L-A900K5NYJ",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900K5NYJ",
+     "name": "Veelah VMCSM (調音器、彈片、原廠琴袋)",
+     "newName": "【Veelah】VMCSM 附琴袋・調音器・彈片 合板 雲杉木 木吉他",
+     "stock": 9,
+     "first": "Veelah/VMCSM/VMCSM_f_DEBJ3LA900K5NYJ.jpg",
+     "extra": "Veelah/VMCSM/VMCSM_x_DEBJ3LA900K5NYJ.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "彈片"
+      ],
+      "backName": "Veelah VMCSM (調音器、彈片、原廠琴袋)",
+      "frontName": "Veelah VMCSM (調音器、彈片、原廠琴袋)",
+      "order": [],
+      "suggestName": "【Veelah】VMCSM 附琴袋・調音器・彈片 合板 雲杉木 木吉他",
+      "slogan": {
+       "now": "專為旅行與生活打造的「明亮小原音」",
+       "suggest": "附琴袋＋調音器 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ3L-A900K5NYW",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900K5NYW",
+     "name": "Veelah VMCSM (移調夾、彈片、原廠琴袋)",
+     "newName": "【Veelah】VMCSM 附琴袋・移調夾・彈片 合板 雲杉木 木吉他",
+     "stock": 10,
+     "first": "Veelah/VMCSM/VMCSM_f_DEBJ3LA900K5NYW.jpg",
+     "extra": "Veelah/VMCSM/VMCSM_x_DEBJ3LA900K5NYW.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "原廠琴袋",
+       "移調夾",
+       "彈片"
+      ],
+      "backName": "Veelah VMCSM (移調夾、彈片、原廠琴袋)",
+      "frontName": "Veelah VMCSM (移調夾、彈片、原廠琴袋)",
+      "order": [],
+      "suggestName": "【Veelah】VMCSM 附琴袋・移調夾・彈片 合板 雲杉木 木吉他",
+      "slogan": {
+       "now": "專為旅行與生活打造的「明亮小原音」",
+       "suggest": "附琴袋＋移調夾 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ3L-A900K5NYZ",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900K5NYZ",
+     "name": "Veelah VMCSM-E (導線、彈片、原廠琴袋)",
+     "newName": "【Veelah】VMCSME 附琴袋・彈片・導線 合板 雲杉木 木吉他 電聲款",
+     "stock": 10,
+     "first": "Veelah/VMCSM/VMCSM_f_DEBJ3LA900K5NYZ.jpg",
+     "extra": "Veelah/VMCSM/VMCSM_x_DEBJ3LA900K5NYZ.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "原廠琴袋",
+       "彈片",
+       "導線"
+      ],
+      "backName": "Veelah VMCSM-E (導線、彈片、原廠琴袋)",
+      "frontName": "Veelah VMCSM-E (導線、彈片、原廠琴袋)",
+      "order": [],
+      "suggestName": "【Veelah】VMCSME 附琴袋・彈片・導線 合板 雲杉木 木吉他 電聲款",
+      "slogan": {
+       "now": "專為旅行與生活打造的「明亮小原音」",
+       "suggest": "附琴袋＋導線 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ3L-A900K5NZC",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900K5NZC",
+     "name": "Veelah VMCSM (背帶、彈片、原廠琴袋)",
+     "newName": "【Veelah】VMCSM 附琴袋・彈片・背帶 合板 雲杉木 木吉他",
+     "stock": 10,
+     "first": "Veelah/VMCSM/VMCSM_f_DEBJ3LA900K5NZC.jpg",
+     "extra": "Veelah/VMCSM/VMCSM_x_DEBJ3LA900K5NZC.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "原廠琴袋",
+       "彈片",
+       "背帶"
+      ],
+      "backName": "Veelah VMCSM (背帶、彈片、原廠琴袋)",
+      "frontName": "Veelah VMCSM (背帶、彈片、原廠琴袋)",
+      "order": [],
+      "suggestName": "【Veelah】VMCSM 附琴袋・彈片・背帶 合板 雲杉木 木吉他",
+      "slogan": {
+       "now": "專為旅行與生活打造的「明亮小原音」",
+       "suggest": "附琴袋＋背帶 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ3L-A900K5NZD",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900K5NZD",
+     "name": "Veelah VMCSM-E (背帶、彈片、原廠琴袋)",
+     "newName": "【Veelah】VMCSME 附琴袋・彈片・背帶 合板 雲杉木 木吉他 電聲款",
+     "stock": 10,
+     "first": "Veelah/VMCSM/VMCSM_f_DEBJ3LA900K5NZD.jpg",
+     "extra": "Veelah/VMCSM/VMCSM_x_DEBJ3LA900K5NZD.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "原廠琴袋",
+       "彈片",
+       "背帶"
+      ],
+      "backName": "Veelah VMCSM-E (背帶、彈片、原廠琴袋)",
+      "frontName": "Veelah VMCSM-E (背帶、彈片、原廠琴袋)",
+      "order": [],
+      "suggestName": "【Veelah】VMCSME 附琴袋・彈片・背帶 合板 雲杉木 木吉他 電聲款",
+      "slogan": {
+       "now": "專為旅行與生活打造的「明亮小原音」",
+       "suggest": "附琴袋＋背帶 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ3L-A900K5NZE",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900K5NZE",
+     "name": "Veelah VMCSM-E (調音器、彈片、原廠琴袋)",
+     "newName": "【Veelah】VMCSME 附琴袋・調音器・彈片 合板 雲杉木 木吉他 電聲款",
+     "stock": 10,
+     "first": "Veelah/VMCSM/VMCSM_f_DEBJ3LA900K5NZE.jpg",
+     "extra": "Veelah/VMCSM/VMCSM_x_DEBJ3LA900K5NZE.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "彈片"
+      ],
+      "backName": "Veelah VMCSM-E (調音器、彈片、原廠琴袋)",
+      "frontName": "Veelah VMCSM-E (調音器、彈片、原廠琴袋)",
+      "order": [],
+      "suggestName": "【Veelah】VMCSME 附琴袋・調音器・彈片 合板 雲杉木 木吉他 電聲款",
+      "slogan": {
+       "now": "專為旅行與生活打造的「明亮小原音」",
+       "suggest": "附琴袋＋調音器 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "PChome",
+     "id": "DEBJ3L-A900K5NZL",
+     "url": "https://24h.pchome.com.tw/prod/DEBJ3L-A900K5NZL",
+     "name": "Veelah VMCSM-E (移調夾、彈片、原廠琴袋)",
+     "newName": "【Veelah】VMCSME 附琴袋・移調夾・彈片 合板 雲杉木 木吉他 電聲款",
+     "stock": 10,
+     "first": "Veelah/VMCSM/VMCSM_f_DEBJ3LA900K5NZL.jpg",
+     "extra": "Veelah/VMCSM/VMCSM_x_DEBJ3LA900K5NZL.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [],
+      "extras": [
+       "原廠琴袋",
+       "移調夾",
+       "彈片"
+      ],
+      "backName": "Veelah VMCSM-E (移調夾、彈片、原廠琴袋)",
+      "frontName": "Veelah VMCSM-E (移調夾、彈片、原廠琴袋)",
+      "order": [],
+      "suggestName": "【Veelah】VMCSME 附琴袋・移調夾・彈片 合板 雲杉木 木吉他 電聲款",
+      "slogan": {
+       "now": "專為旅行與生活打造的「明亮小原音」",
+       "suggest": "附琴袋＋移調夾 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "MOMO",
+     "id": "12480871",
+     "url": "https://www.momoshop.com.tw/product/12480871",
+     "name": "【Veelah】VMCSM 雲杉合版系列 41吋 木吉他(贈調音器、彈片 原廠公司貨保固一年)",
+     "newName": "【Veelah】VMCSM 附調音器・彈片 合板 雲杉木 木吉他",
+     "stock": 10,
+     "first": "Veelah/VMCSM/VMCSM_f_12480871.jpg",
+     "extra": "Veelah/VMCSM/VMCSM_x_12480871.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "調音器",
+       "彈片"
+      ],
+      "order": [
+       "要寫「附」不寫贈／送"
+      ],
+      "suggestName": "【Veelah】VMCSM 附調音器・彈片 合板 雲杉木 木吉他",
+      "slogan": {
+       "now": "Veelah 合版雲杉木系列",
+       "suggest": "附調音器 開箱就能彈"
       }
      }
     }
