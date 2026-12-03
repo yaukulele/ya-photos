@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>aNueNue 控價 變價勾選</title>
+<style>
+:root{--bg:#f6f4ef;--card:#fff;--ink:#222;--mute:#888;--line:#e6e1d6;--acc:#b5652b;--ok:#2e7d4f;--bad:#c0392b;--warn:#b7860b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 -apple-system,"PingFang TC","Noto Sans TC",sans-serif}
+.wrap{max-width:980px;margin:0 auto;padding:14px}
+h1{font-size:20px;margin:6px 0 2px}.sub{color:var(--mute);font-size:13px;margin-bottom:10px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;position:sticky;top:0;background:var(--bg);padding:8px 0;z-index:5}
+.tabs button{border:1px solid var(--line);background:#fff;border-radius:18px;padding:6px 12px;font-size:14px;display:flex;align-items:center;justify-content:center;gap:6px}
+.tabs button.on{background:var(--acc);color:#fff;border-color:var(--acc)}.n{font-size:12px;opacity:.8}
+input.q{width:100%;padding:9px 12px;border:1px solid var(--line);border-radius:10px;font-size:15px;margin:4px 0 10px}
+.g{background:var(--card);border:1px solid var(--line);border-radius:14px;margin:12px 0;overflow:hidden}
+.gh{padding:10px 14px;background:#fbf8f2;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:6px 16px;align-items:baseline}
+.gh b{font-size:17px}.off{color:var(--acc);font-weight:700}.note{color:var(--warn);font-size:13px;width:100%}
+.comp{padding:8px 14px;border-bottom:1px solid var(--line);font-size:13px;color:#555}
+.comp a{color:#555;text-decoration:none;border:1px solid var(--line);border-radius:8px;padding:1px 7px;margin:2px 3px 2px 0;display:inline-block}
+.comp a.oos{opacity:.45;text-decoration:line-through}
+.r{display:grid;grid-template-columns:34px 64px 1fr auto;gap:8px;padding:10px 14px;border-bottom:1px solid #f0ece3;align-items:center}
+.r:last-child{border-bottom:0}.r.chk{background:#fff6ec}
+.pf{font-size:12px;font-weight:700;border-radius:6px;padding:2px 0;text-align:center;color:#fff}
+.pf.MOMO{background:#d6336c}.pf.PChome{background:#e8590c}.pf.官網{background:#5c7c4a}
+.nm{font-size:13px;color:#444;word-break:break-all}.nm a{color:#888;font-size:12px}
+.pr{text-align:right;white-space:nowrap}.cur{font-weight:700}.d{font-size:12px}.d.up{color:var(--ok)}.d.dn{color:var(--bad)}
+.np{width:86px;padding:5px 6px;border:1px solid var(--line);border-radius:8px;text-align:right;font-size:15px}
+input[type=checkbox]{width:22px;height:22px;accent-color:var(--acc)}
+.bar{position:sticky;bottom:0;background:#222;color:#fff;padding:10px 14px;border-radius:12px;display:flex;justify-content:space-between;align-items:center;margin-top:10px}
+.gbtn{margin-left:auto;font-size:13px;border:1px solid var(--acc);color:var(--acc);background:#fff;border-radius:14px;padding:3px 10px;display:inline-flex;align-items:center;justify-content:center}
+.empty{color:var(--mute);text-align:center;padding:40px}
+@media(max-width:600px){.r{grid-template-columns:30px 54px 1fr}.pr{grid-column:2/4;display:flex;gap:10px;justify-content:flex-end;align-items:center}}
+</style></head><body><div class="wrap">
+<h1>aNueNue 控價：變價勾選</h1>
+<div class="sub">官方建議價＝aNueNue 官方商城價（已跟經銷價目表核對）。別家價格＝12/3 從 MOMO／PChome／Yahoo 搜尋抓到的，劃線＝缺貨。<br>勾選才會變價；新價預設是官方價，可以直接改數字。勾完 Fiona 會先列清單給少爺最後確認才動。</div>
+<div class="tabs" id="tabs"></div>
+<input class="q" id="q" placeholder="搜尋型號或品名，例如 UC10、LF23、背帶">
+<div id="list"></div>
+<div class="bar"><span id="sum"></span><span id="sv" style="font-size:12px;opacity:.7"></span></div>
+</div>
+<script>
+const API_KEY='AIzaSyBFIekk-vqXwYlnwBSRqJ6LtIq1vgInOaI',DB='https://order-system-dddca-default-rtdb.firebaseio.com',ROOT='anuenuePrice';
+let TOK=null,ROWS=[],ST={},TAB='diff';
+async function token(){if(TOK&&TOK.exp>Date.now())return TOK.t;let rt=null;try{rt=localStorage.getItem('ecimg_rt')}catch(e){}let d;
+ if(rt){const r=await fetch('https://securetoken.googleapis.com/v1/token?key='+API_KEY,{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:'grant_type=refresh_token&refresh_token='+encodeURIComponent(rt)});if(r.ok){const j=await r.json();d={t:j.id_token,rt:j.refresh_token,exp:Date.now()+3000e3}}}
+ if(!d){const r=await fetch('https://identitytoolkit.googleapis.com/v1/accounts:signUp?key='+API_KEY,{method:'POST',headers:{'Content-Type':'application/json'},body:'{"returnSecureToken":true}'});const j=await r.json();d={t:j.idToken,rt:j.refreshToken,exp:Date.now()+3000e3}}
+ try{localStorage.setItem('ecimg_rt',d.rt)}catch(e){}TOK=d;return d.t}
+const fbGet=async p=>(await fetch(`${DB}/${ROOT}/${p}.json?auth=${await token()}`)).json();
+const fbPatch=async(p,b)=>{const r=await fetch(`${DB}/${ROOT}/${p}.json?auth=${await token()}`,{method:'PATCH',body:JSON.stringify(b)});if(!r.ok)throw new Error(r.status);return r.json()};
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fk=k=>k.replace(/[.#$\[\]\/]/g,'_');const fmt=n=>n==null?'':Number(n).toLocaleString();
+const cat=r=>r.off==null?'none':(r.cur===r.off?'same':'diff');
+const LBL={'@BIRDSTRAPG':'鳥背帶（吉他）','@BIRDSTRAPU':'鳥背帶（烏克）','@STRAP210':'彩虹掛勾背帶'};
+const gkey=r=>r.model?`${r.model}|${r.kind}|${r.off}`:'@none';
+const TABS=[['diff','跟官方不一樣'],['same','已經是官方價'],['none','官方查不到'],['chk','已勾選'],['all','全部']];
+function groups(L){const m=new Map();L.forEach(r=>{const k=gkey(r);if(!m.has(k))m.set(k,[]);m.get(k).push(r)});
+ return [...m.entries()].sort((a,b)=>a[0]==='@none'?1:b[0]==='@none'?-1:a[0].localeCompare(b[0]))}
+function render(){
+ const q=document.getElementById('q').value.trim().toLowerCase();
+ const inQ=r=>!q||(r.name+' '+r.model+' '+r.code).toLowerCase().includes(q);
+ const isChk=r=>ST[fk(r.id)]&&ST[fk(r.id)].chk;
+ const pass=r=>TAB==='all'||(TAB==='chk'?isChk(r):cat(r)===TAB);
+ const cnt={};ROWS.filter(inQ).forEach(r=>{cnt[cat(r)]=(cnt[cat(r)]||0)+1;if(isChk(r))cnt.chk=(cnt.chk||0)+1;cnt.all=(cnt.all||0)+1});
+ document.getElementById('tabs').innerHTML=TABS.map(([k,l])=>`<button data-t="${k}" class="${TAB===k?'on':''}">${l}<span class="n">${cnt[k]||0}</span></button>`).join('');
+ document.querySelectorAll('#tabs button').forEach(b=>b.onclick=()=>{TAB=b.dataset.t;render()});
+ const L=ROWS.filter(r=>inQ(r)&&pass(r));
+ document.getElementById('list').innerHTML=L.length?groups(L).map(([k,rs])=>gcard(k,rs)).join(''):'<div class="empty">這一區沒有東西</div>';
+ bind();summ();
+}
+function gcard(k,rs){const r0=rs[0];
+ const head=k==='@none'?`<b>官方查不到的</b><span class="note">官方商城、經銷表都沒有這款，或是品名認不出型號</span>`:
+  `<b>${esc(LBL[r0.model]||r0.model)}${r0.kind?' '+esc(r0.kind):''}</b><span>官方建議 <span class="off">${r0.off!=null?'$'+fmt(r0.off):'—'}</span></span>${r0.note?`<span class="note">${esc(r0.note)}</span>`:''}<button class="gbtn" data-g="${esc(k)}">這組全勾</button>`;
+ const cs=r0.comp||[];
+ const comp=k==='@none'?'':`<div class="comp">別家：${cs.length?cs.map(c=>`<a class="${c.oos?'oos':''}" href="${esc(c.u)}" target="_blank" title="${esc(c.t)}">${c.pf} $${fmt(c.p)}</a>`).join(''):'沒找到別家在賣'}</div>`;
+ return `<div class="g"><div class="gh">${head}</div>${comp}${rs.map(row).join('')}</div>`}
+function row(r){const s=ST[fk(r.id)]||{};const np=s.np??r.off??r.cur;const d=r.off!=null?r.off-r.cur:null;
+ return `<div class="r ${s.chk?'chk':''}"><input type="checkbox" data-id="${esc(r.id)}" ${s.chk?'checked':''}>
+ <span class="pf ${r.pf}">${r.pf}</span>
+ <div class="nm">${esc(r.name)}<br><a href="${esc(r.url)}" target="_blank">${esc(r.code)}</a>${r.note&&!r.model?' <span style="color:var(--warn)">'+esc(r.note)+'</span>':''}</div>
+ <div class="pr"><div>現價 <span class="cur">$${fmt(r.cur)}</span>${d?` <span class="d ${d>0?'up':'dn'}">${d>0?'低於官方 ':'高於官方 '}${fmt(Math.abs(d))}</span>`:''}</div>
+ <div>改成 <input class="np" inputmode="numeric" data-np="${esc(r.id)}" value="${np}"></div></div></div>`}
+function bind(){
+ document.querySelectorAll('input[data-id]').forEach(c=>c.onchange=()=>{const i=document.querySelector(`[data-np="${CSS.escape(c.dataset.id)}"]`);save(c.dataset.id,{chk:c.checked,np:+i.value.replace(/[^0-9]/g,'')})});
+ document.querySelectorAll('input[data-np]').forEach(i=>i.onchange=()=>save(i.dataset.np,{np:+i.value.replace(/[^0-9]/g,'')}));
+ document.querySelectorAll('.gbtn').forEach(b=>b.onclick=async()=>{const rs=ROWS.filter(r=>gkey(r)===b.dataset.g);
+  const p={};rs.forEach(r=>{const k=fk(r.id);const s=ST[k]||{};p[k]={...s,chk:true,np:s.np??r.off??r.cur,at:Date.now()};ST[k]=p[k]});render();await put(p)});
+}
+async function put(p){const sv=document.getElementById('sv');sv.textContent='儲存中…';try{await fbPatch('sel',p);sv.textContent='已存'}catch(e){sv.textContent='沒存到，請重整再試'}}
+async function save(id,v){const k=fk(id);ST[k]={...(ST[k]||{}),...v,at:Date.now()};render();await put({[k]:ST[k]})}
+function summ(){const c=ROWS.filter(r=>ST[fk(r.id)]&&ST[fk(r.id)].chk);const by={};c.forEach(r=>by[r.pf]=(by[r.pf]||0)+1);
+ document.getElementById('sum').textContent=`已勾 ${c.length} 個`+(c.length?'（'+Object.entries(by).map(([k,v])=>k+' '+v).join('、')+'）':'')}
+document.getElementById('q').oninput=render;
+(async()=>{ROWS=await (await fetch('rows.json?v='+Date.now())).json();try{ST=(await fbGet('sel'))||{}}catch(e){}render()})();
+</script></body></html>
