@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>aNueNue 新品名勾選</title>
+<style>
+:root{--bg:#f6f4ef;--line:#e6e1d6;--acc:#b5652b;--warn:#b7860b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#222;font:15px/1.5 -apple-system,"PingFang TC","Noto Sans TC",sans-serif}
+.wrap{max-width:900px;margin:0 auto;padding:14px}h1{font-size:20px;margin:6px 0 2px}.sub{color:#888;font-size:13px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;position:sticky;top:0;background:var(--bg);padding:8px 0;z-index:5}
+.tabs button{border:1px solid var(--line);background:#fff;border-radius:18px;padding:6px 12px;font-size:14px;display:flex;align-items:center;justify-content:center;gap:6px}
+.tabs button.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+input.q{width:100%;padding:9px 12px;border:1px solid var(--line);border-radius:10px;font-size:15px;margin:4px 0 6px}
+.c{background:#fff;border:1px solid var(--line);border-radius:14px;margin:10px 0;padding:12px 14px;display:grid;grid-template-columns:30px 1fr;gap:8px}
+.c.chk{background:#fff6ec}input[type=checkbox]{width:22px;height:22px;accent-color:var(--acc);margin-top:2px}
+.pf{font-size:12px;font-weight:700;border-radius:6px;padding:1px 8px;color:#fff;margin-right:6px}.pf.MOMO{background:#d6336c}.pf.PChome{background:#e8590c}
+.old{font-size:13px;color:#888;margin:4px 0}.old b{color:#aaa;font-weight:400}
+textarea{width:100%;border:1px solid var(--line);border-radius:8px;padding:7px 8px;font-size:15px;line-height:1.45;font-family:inherit;resize:vertical}
+.len{font-size:12px;color:#888;text-align:right}.len.bad{color:#c0392b;font-weight:700}
+.w{color:var(--warn);font-size:13px}.a{font-size:12px;color:#5c7c4a;margin-top:4px}
+.bar{position:sticky;bottom:0;background:#222;color:#fff;padding:10px 14px;border-radius:12px;display:flex;justify-content:space-between;margin-top:10px}
+.all{border:1px solid var(--acc);color:var(--acc);background:#fff;border-radius:14px;padding:4px 12px;font-size:13px;display:inline-flex;align-items:center;justify-content:center}
+</style></head><body><div class="wrap">
+<h1>aNueNue 新品名勾選（B 賣場：附全套）</h1>
+<div class="sub">格式：品牌 型號（附…）琴種 吋數 其他。上限 55 字（PChome 超過會被切）。可以直接改文字；勾選才會改。綠字是之後要開的 A 賣場（單琴）品名，參考用。</div>
+<div class="tabs" id="tabs"></div>
+<input class="q" id="q" placeholder="搜尋型號，例如 UC10、M100">
+<div><button class="all" id="allbtn">把目前這頁沒有提醒的全部勾起來</button></div>
+<div id="list"></div>
+<div class="bar"><span id="sum"></span><span id="sv" style="font-size:12px;opacity:.7"></span></div>
+</div>
+<script>
+const API_KEY='AIzaSyBFIekk-vqXwYlnwBSRqJ6LtIq1vgInOaI',DB='https://order-system-dddca-default-rtdb.firebaseio.com',ROOT='anuenueName';
+let TOK=null,ROWS=[],ST={},TAB='all';
+async function token(){if(TOK&&TOK.exp>Date.now())return TOK.t;let rt=null;try{rt=localStorage.getItem('ecimg_rt')}catch(e){}let d;
+ if(rt){const r=await fetch('https://securetoken.googleapis.com/v1/token?key='+API_KEY,{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:'grant_type=refresh_token&refresh_token='+encodeURIComponent(rt)});if(r.ok){const j=await r.json();d={t:j.id_token,rt:j.refresh_token,exp:Date.now()+3000e3}}}
+ if(!d){const r=await fetch('https://identitytoolkit.googleapis.com/v1/accounts:signUp?key='+API_KEY,{method:'POST',headers:{'Content-Type':'application/json'},body:'{"returnSecureToken":true}'});const j=await r.json();d={t:j.idToken,rt:j.refreshToken,exp:Date.now()+3000e3}}
+ try{localStorage.setItem('ecimg_rt',d.rt)}catch(e){}TOK=d;return d.t}
+const fbGet=async p=>(await fetch(`${DB}/${ROOT}/${p}.json?auth=${await token()}`)).json();
+const fbPatch=async(p,b)=>{const r=await fetch(`${DB}/${ROOT}/${p}.json?auth=${await token()}`,{method:'PATCH',body:JSON.stringify(b)});if(!r.ok)throw new Error(r.status);return r.json()};
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fk=k=>k.replace(/[.#$\[\]\/]/g,'_');
+const nm=r=>(ST[fk(r.id)]||{}).nm??r.B;
+const TABS=[['all','全部'],['warn','有提醒'],['chk','已勾'],['MOMO','MOMO'],['PChome','PChome']];
+function vis(){const q=document.getElementById('q').value.trim().toLowerCase();
+ return ROWS.filter(r=>(!q||(r.name+r.B+r.code).toLowerCase().includes(q))&&(TAB==='all'||(TAB==='warn'?r.warn.length:TAB==='chk'?(ST[fk(r.id)]||{}).chk:r.pf===TAB)))}
+function render(){
+ const cnt={all:ROWS.length,warn:ROWS.filter(r=>r.warn.length).length,chk:ROWS.filter(r=>(ST[fk(r.id)]||{}).chk).length,MOMO:ROWS.filter(r=>r.pf==='MOMO').length,PChome:ROWS.filter(r=>r.pf==='PChome').length};
+ document.getElementById('tabs').innerHTML=TABS.map(([k,l])=>`<button data-t="${k}" class="${TAB===k?'on':''}">${l} ${cnt[k]}</button>`).join('');
+ document.querySelectorAll('#tabs button').forEach(b=>b.onclick=()=>{TAB=b.dataset.t;render()});
+ document.getElementById('list').innerHTML=vis().map(r=>{const s=ST[fk(r.id)]||{};const n=nm(r);
+  return `<div class="c ${s.chk?'chk':''}"><input type="checkbox" data-id="${esc(r.id)}" ${s.chk?'checked':''}><div>
+  <div><span class="pf ${r.pf}">${r.pf}</span><a href="${esc(r.url)}" target="_blank" style="color:#888;font-size:12px">${esc(r.code)}</a></div>
+  <div class="old"><b>現在：</b>${esc(r.name)}</div>
+  <textarea rows="3" data-nm="${esc(r.id)}">${esc(n)}</textarea><div class="len ${n.length>55?'bad':''}" data-len="${esc(r.id)}">${n.length} 字</div>
+  ${r.warn.length?`<div class="w">提醒：${esc(r.warn.join('；'))}</div>`:''}
+  <div class="a">A 賣場（單琴）：${esc(r.A)}</div></div></div>`}).join('');
+ document.querySelectorAll('input[data-id]').forEach(c=>c.onchange=()=>save(c.dataset.id,{chk:c.checked,nm:document.querySelector(`[data-nm="${CSS.escape(c.dataset.id)}"]`).value.trim()}));
+ document.querySelectorAll('textarea').forEach(t=>{t.oninput=()=>{const l=document.querySelector(`[data-len="${CSS.escape(t.dataset.nm)}"]`);l.textContent=t.value.trim().length+' 字';l.className='len'+(t.value.trim().length>55?' bad':'')};t.onchange=()=>save(t.dataset.nm,{nm:t.value.trim()},true)});
+ const c=ROWS.filter(r=>(ST[fk(r.id)]||{}).chk).length;document.getElementById('sum').textContent=`已勾 ${c} 個`;
+}
+async function put(p){const sv=document.getElementById('sv');sv.textContent='儲存中…';try{await fbPatch('sel',p);sv.textContent='已存'}catch(e){sv.textContent='沒存到，請重整再試'}}
+async function save(id,v,quiet){const k=fk(id);ST[k]={...(ST[k]||{}),...v,at:Date.now()};if(!quiet)render();await put({[k]:ST[k]})}
+document.getElementById('allbtn').onclick=async()=>{const p={};vis().filter(r=>!r.warn.length).forEach(r=>{const k=fk(r.id);ST[k]={...(ST[k]||{}),chk:true,nm:nm(r),at:Date.now()};p[k]=ST[k]});render();await put(p)};
+document.getElementById('q').oninput=render;
+(async()=>{ROWS=await (await fetch('names.json?v='+Date.now())).json();try{ST=(await fbGet('sel'))||{}}catch(e){}render()})();
+</script></body></html>
