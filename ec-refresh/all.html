@@ -18,7 +18,7 @@ h1{font-size:22px;margin:4px 0}.lead{color:var(--mute);font-size:13px;margin:0 0
 .pf{font-size:11px;padding:1px 6px;border-radius:4px;color:#fff}.pf.PChome{background:#c8102e}.pf.MOMO{background:#e4007f}
 .ck{display:flex;flex-direction:column;gap:4px;flex:none;font-size:14px}
 .ck label{white-space:nowrap;cursor:pointer}.ck input[type=text]{font:inherit;font-size:12px;width:150px;border:1px solid var(--line);border-radius:6px;padding:3px 6px}
-.zoom{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:20}.zoom img{max-width:96vw;max-height:96vh}.zoom.on{display:flex}
+
 .gb{font:inherit;font-size:12px;padding:2px 8px;border:1px solid var(--acc);color:var(--acc);background:#fff;border-radius:6px;cursor:pointer}
 #gal{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;z-index:30;overflow-y:auto}#gal.on{display:block}
 #gal .gw{max-width:760px;margin:0 auto;padding:16px;background:#fff;min-height:100%}#gal .gh{font-size:14px;margin-bottom:10px;word-break:break-all}
@@ -39,7 +39,6 @@ h1{font-size:22px;margin:4px 0}.lead{color:var(--mute);font-size:13px;margin:0 0
 </div>
 <div id="list"></div><div id="more" style="text-align:center;padding:12px"></div>
 </div>
-<div class="zoom" id="zoom"><img alt=""></div>
 <div id="gal"><div class="gw"><div class="gh"></div><div class="gg"></div></div></div>
 <script>
 const API_KEY='AIzaSyBFIekk-vqXwYlnwBSRqJ6LtIq1vgInOaI',DB='https://order-system-dddca-default-rtdb.firebaseio.com',ROOT='ecListingTodo';
@@ -91,8 +90,7 @@ $('exp').onclick=()=>{const L=ITEMS.filter(x=>{const r=ST[x.k]||{};return r.off|
 document.addEventListener('click',e=>{if(e.target.matches('.gb')){const k=e.target.dataset.g,x=ITEMS.find(i=>i.k===k),g=GAL[k]||(x&&x.pic?[x.pic]:[]);
     const v=$('gal');v.querySelector('.gh').innerHTML=`<span class="pf ${x.pf}">${x.pf}</span> <a href="${esc(x.url)}" target="_blank" rel="noopener">開賣場</a>　${esc(x.name)}<div class="sm">${g.length} 張${x.pf==='MOMO'?'（MOMO 只抓得到主圖，內文要點「開賣場」看）':'（主圖＋內文）'}　點空白處關閉</div>`;
     v.querySelector('.gg').innerHTML=g.map(u=>`<img loading="lazy" referrerpolicy="no-referrer" src="${esc(u)}" alt="">`).join('')||'<p>沒有抓到圖</p>';v.classList.add('on');v.scrollTop=0;return}
-  if(e.target.closest('#gal')&&!e.target.closest('a')){$('gal').classList.remove('on');return}
-  if(e.target.matches('.row img')){const z=$('zoom');z.querySelector('img').src=e.target.src;z.classList.add('on')}else if(e.target.closest('#zoom'))$('zoom').classList.remove('on')});
+  if(e.target.closest('#gal')&&!e.target.closest('a')){$('gal').classList.remove('on');return}});
 (async()=>{
   const d=await (await fetch('all.json?'+Date.now())).json();ITEMS=d.items;try{GAL=await (await fetch('gal.json?'+Date.now())).json()}catch(e){}$('upd').textContent=d.updated;
   const bs={};ITEMS.forEach(x=>bs[x.brand]=(bs[x.brand]||0)+1);
@@ -100,4 +98,5 @@ document.addEventListener('click',e=>{if(e.target.matches('.gb')){const k=e.targ
   try{const r=await fetch(`${DB}/${ROOT}.json?auth=${await token()}`);const j=await r.json()||{};for(const[k,v] of Object.entries(j))ST[decodeURIComponent(k)]=v;}catch(e){}
   render();
 })();
-</script></body></html>
+</script>
+<script src="lb.js?v=1"></script><script>LB.init('.row img',null)</script></body></html>

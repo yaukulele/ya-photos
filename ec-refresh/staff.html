@@ -28,7 +28,7 @@ ol{margin:4px 0 0 18px;padding:0;font-size:13px}li{margin:3px 0}
 .fin label{font-weight:700;cursor:pointer}.fin input[type=checkbox]{transform:scale(1.4);margin-right:6px}
 .who{font-size:12px;color:var(--mute)}
 .empty{padding:30px;text-align:center;color:var(--mute)}
-.zoom{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:20}.zoom img{max-width:96vw;max-height:96vh}.zoom.on{display:flex}
+
 @media(max-width:600px){.cmp{grid-template-columns:48px 1fr}.cmp .copy{grid-column:2;justify-self:start}}
 </style></head><body><div class="wrap">
 <h1>工讀生作業頁　電商換圖／改品名</h1>
@@ -36,7 +36,6 @@ ol{margin:4px 0 0 18px;padding:0;font-size:13px}li{margin:3px 0}
 <div class="bar"><button data-t="todo" class="on">待做</button><button data-t="done">已完成</button>
 <input id="me" placeholder="你的名字（勾完成時會記）" style="flex:1;min-width:150px"></div>
 <div id="list"></div></div>
-<div class="zoom" id="zoom"><img alt=""></div>
 <script>
 const API_KEY='AIzaSyBFIekk-vqXwYlnwBSRqJ6LtIq1vgInOaI',DB='https://order-system-dddca-default-rtdb.firebaseio.com',ROOT='ecImgReview';
 let TOK=null,SETS=[],ST={},TAB='todo';const DEMO=location.hash==='#demo';
@@ -112,10 +111,10 @@ function render(){
     c.disabled=true;await fbPatch(k+'/staff',{[id]:v});
     const r=ST[k]=ST[k]||{};r.staff={...(r.staff||{}),[id]:v};render();});
 }
-document.addEventListener('click',e=>{if(e.target.matches('.imgs img')){const z=$('zoom');z.querySelector('img').src=e.target.src;z.classList.add('on')}else if(e.target.closest('#zoom'))$('zoom').classList.remove('on')});
 (async()=>{
   const d=await (await fetch('sets.json?'+Date.now())).json();SETS=d.sets||[];
   try{ST=(await fbGet(''))||{}}catch(e){ST={}}
   render();
 })();
-</script></body></html>
+</script>
+<script src="lb.js?v=1"></script><script>LB.init('.imgs img','.card')</script></body></html>

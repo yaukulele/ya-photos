@@ -32,7 +32,7 @@ h3{margin:0;font-size:18px}.sub{font-size:12px;color:var(--mute)}
 .copy{font:inherit;font-size:12px;border:1px solid var(--line);border-radius:6px;padding:2px 8px;background:#fff;margin-left:4px}
 .dl{display:inline-block;margin:4px 6px 0 0;font-size:13px;color:var(--acc)}
 .empty{padding:30px;text-align:center;color:var(--mute)}
-.zoom{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:20}.zoom img{max-width:96vw;max-height:96vh}.zoom.on{display:flex}
+
 .staffchk{margin-left:auto;font-size:13px}
 </style></head><body><div class="wrap">
 <h1>電商換新圖　檢查與交接</h1><p class="lead"><a href="all.html">→ 全品項賣場：勾要下架／要換新圖</a>　<a href="staff.html">→ 工讀生作業頁</a></p>
@@ -40,7 +40,6 @@ h3{margin:0;font-size:18px}.sub{font-size:12px;color:var(--mute)}
 <div class="tabs" id="tabs"></div>
 <div id="list"></div>
 </div>
-<div class="zoom" id="zoom"><img alt=""></div>
 <script>
 const API_KEY='AIzaSyBFIekk-vqXwYlnwBSRqJ6LtIq1vgInOaI',DB='https://order-system-dddca-default-rtdb.firebaseio.com',ROOT='ecImgReview';
 let TOK=null,SETS=[],ST={},TAB='wait';
@@ -125,11 +124,11 @@ function bind(){
     el.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{try{navigator.clipboard.writeText(b.dataset.c);b.textContent='已複製'}catch(e){}});
   });
 }
-document.addEventListener('click',e=>{if(e.target.matches('.gal img,.vimg')){const z=document.getElementById('zoom');z.querySelector('img').src=e.target.src;z.classList.add('on')}else if(e.target.closest('#zoom'))document.getElementById('zoom').classList.remove('on')});
 (async()=>{
   const d=await (await fetch('sets.json?'+Date.now())).json();SETS=d.sets||[];
   document.getElementById('upd').textContent=d.updated?'（圖片更新：'+d.updated+'）':'';
   try{ST=(await fbGet(''))||{}}catch(e){ST={}}
   render();
 })();
-</script></body></html>
+</script>
+<script src="lb.js?v=1"></script><script>LB.init('.gal img,.vimg','.card')</script></body></html>
