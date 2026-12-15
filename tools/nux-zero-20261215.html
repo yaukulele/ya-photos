@@ -1,10 +1,10 @@
 <!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>NUX 歸零勾選｜勾的＝留下</title>
 <style>
 :root{--ink:#2b2118;--mute:#7a6a5c;--line:#e8dfd3;--bg:#faf6f0;--keep:#1f7a4d;--zero:#b23a2a}
-*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;background:var(--bg);color:var(--ink);padding-bottom:120px}
+*{box-sizing:border-box}html,body{overflow-x:hidden}body{margin:0;font-family:-apple-system,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;background:var(--bg);color:var(--ink);padding-bottom:120px}
 header{padding:22px 18px 8px;max-width:820px;margin:auto}h1{font-size:22px;margin:0 0 6px}.lead{color:var(--mute);font-size:14px;line-height:1.6;margin:0}
 .rule{display:flex;gap:10px;margin:12px 0 0;font-size:13px}.rule span{padding:4px 10px;border-radius:999px;background:#fff;border:1px solid var(--line)}.rule .k{color:var(--keep);border-color:#bfe0cd}.rule .z{color:var(--zero);border-color:#efc9c2}
-main{max-width:820px;margin:auto;padding:0 12px}h2{font-size:16px;margin:26px 6px 10px;display:flex;align-items:center;gap:8px;line-height:1.4}h2 small{margin-left:auto;color:var(--mute);font-weight:400;font-size:13px;white-space:nowrap}
+main{max-width:820px;margin:auto;padding:0 12px}h2{font-size:16px;margin:26px 6px 10px;display:flex;flex-wrap:wrap;align-items:center;gap:8px;line-height:1.4}h2 small{margin-left:auto;color:var(--mute);font-weight:400;font-size:13px;white-space:nowrap}
 .sec{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:8px;background:var(--ink);color:#fff;font-size:14px;flex:none}
 .list{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
 .row{display:flex;align-items:flex-start;gap:12px;padding:12px 14px;border-top:1px solid var(--line);cursor:pointer;transition:background .15s}.row:first-child{border-top:0}
@@ -12,7 +12,7 @@ main{max-width:820px;margin:auto;padding:0 12px}h2{font-size:16px;margin:26px 6p
 .id{font:600 12px/22px ui-monospace,Menlo,monospace;color:var(--mute);width:30px;flex:none}
 .body{display:flex;flex-direction:column;gap:3px;min-width:0}.top{display:flex;gap:8px;align-items:center;font-size:12px}.top a{color:var(--mute);word-break:break-all}
 .p{padding:1px 8px;border-radius:6px;font-weight:600;font-size:11px}.p-MOMO{background:#fde7f1;color:#c2185b}.p-PC{background:#fdecea;color:#c62828}.p-WEB{background:#f1e9dd;color:#6d4c2f}
-.name{font-size:15px;line-height:1.4}.meta{font-size:12px;color:var(--mute)}.meta b{color:var(--ink)}.meta em{display:block;font-style:normal;color:#a0522d;margin-top:2px}
+.name{font-size:15px;line-height:1.4;overflow-wrap:anywhere}.meta{font-size:12px;color:var(--mute)}.meta b{color:var(--ink)}.meta em{display:block;font-style:normal;color:#a0522d;margin-top:2px}
 .state{font-size:12px;font-weight:600;margin-left:auto;align-self:center;color:var(--zero);white-space:nowrap}.row.on .state{color:var(--keep)}
 .bar{position:fixed;left:0;right:0;bottom:0;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-top:1px solid var(--line);padding:12px 16px calc(12px + env(safe-area-inset-bottom))}
 .bar .in{max-width:820px;margin:auto;display:flex;gap:12px;align-items:center}.cnt{font-size:14px;line-height:1.5}.cnt b{font-size:18px}
