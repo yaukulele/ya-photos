@@ -32,9 +32,9 @@ h1{font-size:22px;margin:4px 0}.lead{color:var(--mute);font-size:13px;margin:0 0
  <select id="fb"><option value="">全部品牌</option></select>
  <select id="fp"><option value="">兩平台</option><option>PChome</option><option>MOMO</option></select>
  <select id="fs"><option value="">含庫存 0</option><option value="1">只看有庫存</option><option value="0">只看庫存 0</option></select>
- <select id="fc"><option value="">全部</option><option value="off">已勾要下架</option><option value="ref">已勾要換新圖</option><option value="keep">已勾不用動</option><option value="none">還沒勾</option></select>
+ <select id="fc"><option value="">全部</option><option value="off">已勾要下架</option><option value="ref">已勾要換新圖</option><option value="keep">已勾不用動</option><option value="none">還沒勾</option><option value="unsent">已勾、還沒送交接頁</option><option value="sent">已送交接頁</option></select>
  <input type="search" id="q" placeholder="搜品名／編號">
- <button id="exp">匯出已勾清單</button><span class="stat" id="stat"></span>
+ <button id="send" style="background:var(--acc);color:#fff;border-color:var(--acc)">送到交接頁</button><button id="exp">匯出已勾清單</button><span class="stat" id="stat"></span>
  <textarea class="out" id="out" readonly></textarea>
 </div>
 <div id="list"></div><div id="more" style="text-align:center;padding:12px"></div>
@@ -56,13 +56,13 @@ const fkey=k=>encodeURIComponent(k.replace(/[.#$\[\]\/]/g,'_'));
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 async function save(k,patch){const r=ST[k]={...(ST[k]||{}),...patch,at:new Date().toLocaleString('zh-TW',{hour12:false})};
   await fetch(`${DB}/${ROOT}/${fkey(k)}.json?auth=${await token()}`,{method:'PATCH',body:JSON.stringify({off:!!r.off,ref:!!r.ref,keep:!!r.keep,note:r.note||'',at:r.at})});}
-function counts(){const v=Object.values(ST);return `已勾下架 ${v.filter(r=>r.off).length}、換新圖 ${v.filter(r=>r.ref).length}、不用動 ${v.filter(r=>r.keep).length}`}
+function counts(){const v=Object.values(ST);return `已勾下架 ${v.filter(r=>r.off).length}、換新圖 ${v.filter(r=>r.ref).length}、不用動 ${v.filter(r=>r.keep).length}｜已送交接頁 ${v.filter(r=>r.sent&&(r.off||r.ref||r.keep)).length}`}
 function filtered(){
   const b=$('fb').value,p=$('fp').value,s=$('fs').value,c=$('fc').value,q=$('q').value.trim().toLowerCase();
   return ITEMS.filter(x=>{const r=ST[x.k]||{};
     if(b&&x.brand!==b)return false; if(p&&x.pf!==p)return false;
     if(s==='1'&&!(x.stock>0))return false; if(s==='0'&&x.stock>0)return false;
-    if(c==='off'&&!r.off)return false; if(c==='ref'&&!r.ref)return false; if(c==='keep'&&!r.keep)return false; if(c==='none'&&(r.off||r.ref||r.keep))return false;
+    if(c==='off'&&!r.off)return false; if(c==='ref'&&!r.ref)return false; if(c==='keep'&&!r.keep)return false; if(c==='none'&&(r.off||r.ref||r.keep))return false; if(c==='unsent'&&!((r.off||r.ref||r.keep)&&!r.sent))return false; if(c==='sent'&&!r.sent)return false;
     if(q&&!(x.name+' '+x.id+' '+(x.back||'')).toLowerCase().includes(q))return false; return true;});
 }
 function $(i){return document.getElementById(i)}
@@ -72,7 +72,7 @@ function render(){
   $('list').innerHTML=L.slice(0,LIMIT).map(x=>{const r=ST[x.k]||{};
     return `<div class="row ${r.off?'off':''} ${r.ref?'ref':''} ${r.keep?'keep':''}" data-k="${esc(x.k)}">${x.pic?`<img loading="lazy" referrerpolicy="no-referrer" src="${esc(x.pic)}" alt="">`:'<div style="width:72px;height:72px;background:#eee;border-radius:6px;flex:none"></div>'}
     <div class="info"><span class="pf ${x.pf}">${x.pf}</span> <a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.id)}</a> <b>${esc(x.brand)}</b>
-    <div class="nm">${esc(x.name)}</div><div class="sm">$${(x.price||0).toLocaleString()}　庫存 ${x.stock}${r.at?'　最後勾選 '+esc(r.at):''}　<button class="gb" data-g="${esc(x.k)}">看賣場圖${GAL[x.k]?'（'+GAL[x.k].length+'）':''}</button></div></div>
+    <div class="nm">${esc(x.name)}</div><div class="sm">$${(x.price||0).toLocaleString()}　庫存 ${x.stock}${r.at?'　最後勾選 '+esc(r.at):''}${r.sent?'　<span style="color:var(--acc);font-weight:600">已送交接頁 '+esc(r.sent)+'</span>':''}　<button class="gb" data-g="${esc(x.k)}">看賣場圖${GAL[x.k]?'（'+GAL[x.k].length+'）':''}</button></div></div>
     <div class="ck"><label><input type="checkbox" data-f="off" ${r.off?'checked':''}> 要下架</label><label><input type="checkbox" data-f="ref" ${r.ref?'checked':''}> 要換新圖</label><label><input type="checkbox" data-f="keep" ${r.keep?'checked':''}> 不用動</label>
     <input type="text" data-f="note" placeholder="備註" value="${esc(r.note||'')}"></div></div>`}).join('');
   $('more').innerHTML=L.length>LIMIT?`<button id="mb" style="font:inherit;padding:8px 16px;border-radius:8px;border:1px solid var(--line);background:#fff">再顯示 200 個（共 ${L.length}）</button>`:'';
@@ -85,6 +85,19 @@ function render(){
     const t=el.querySelector('input[type=text]');let tm;t.oninput=()=>{clearTimeout(tm);tm=setTimeout(()=>save(k,{note:t.value}),600)};});
 }
 ['fb','fp','fs','fc'].forEach(i=>$(i).onchange=()=>{LIMIT=200;render()});$('q').oninput=()=>{LIMIT=200;render()};
+$('send').onclick=async()=>{
+  const L=filtered().filter(x=>{const r=ST[x.k]||{};return (r.off||r.ref||r.keep)&&!r.sent});
+  if(!L.length){alert('目前篩選範圍內，沒有「已勾、還沒送」的賣場。\n（可先用上面的品牌／平台／勾選狀態篩選，只送一部分）');return}
+  const n=f=>L.filter(x=>ST[x.k][f]).length;
+  if(!confirm(`把目前篩選範圍內已勾好的 ${L.length} 個送到交接頁？\n不用動 ${n('keep')}、要換新圖 ${n('ref')}、要下架 ${n('off')}\n\n（只送畫面上篩選出來的；還沒勾的不會送）`))return;
+  const at=new Date().toLocaleString('zh-TW',{hour12:false}),body={};
+  L.forEach(x=>{body[x.k.replace(/[.#$\[\]\/]/g,'_')+'/sent']=at});
+  const b=$('send');b.disabled=true;b.textContent='送出中…';
+  try{const r=await fetch(`${DB}/${ROOT}.json?auth=${await token()}`,{method:'PATCH',body:JSON.stringify(body)});if(!r.ok)throw new Error(r.status);
+    L.forEach(x=>{ST[x.k]={...ST[x.k],sent:at}});render();alert(`已送 ${L.length} 個到交接頁`);}
+  catch(e){alert('送出失敗，請再按一次（'+e.message+'）')}
+  b.disabled=false;b.textContent='送到交接頁';
+};
 $('exp').onclick=()=>{const L=ITEMS.filter(x=>{const r=ST[x.k]||{};return r.off||r.ref||r.keep}).map(x=>{const r=ST[x.k];return `${x.pf}\t${x.id}\t${[r.off&&'下架',r.ref&&'換新圖',r.keep&&'不用動'].filter(Boolean).join('+')}\t${x.name}\t${r.note||''}`});
   const o=$('out');o.style.display='block';o.value=L.join('\n')||'還沒有勾任何賣場';o.select();try{navigator.clipboard.writeText(o.value)}catch(e){}};
 document.addEventListener('click',e=>{if(e.target.matches('.gb')){const k=e.target.dataset.g,x=ITEMS.find(i=>i.k===k),g=GAL[k]||(x&&x.pic?[x.pic]:[]);

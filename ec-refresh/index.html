@@ -34,6 +34,9 @@ h3{margin:0;font-size:18px}.sub{font-size:12px;color:var(--mute)}
 .empty{padding:30px;text-align:center;color:var(--mute)}
 
 .staffchk{margin-left:auto;font-size:13px}
+.qrow{display:flex;gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin-bottom:6px}
+.qrow img{width:64px;height:64px;object-fit:cover;border-radius:6px;border:1px solid var(--line);background:#eee;flex:none;cursor:zoom-in}
+.qrow .nm{font-size:14px}.tabs .sep{width:100%;height:0}
 </style></head><body><div class="wrap">
 <h1>電商換新圖　檢查與交接</h1><p class="lead"><a href="all.html">→ 全品項賣場：勾要下架／要換新圖</a>　<a href="staff.html">→ 工讀生作業頁</a></p>
 <p class="lead">流程：圖做好會出現在「待檢查」→ 杰哥看過按「檢查過，可以換」（有問題按「退回重做」並寫原因）→ 我換 PChome（程式換）→ 「工讀生手動」分頁會出現 MOMO 要怎麼換的步驟和圖檔。勾選會即時存到雲端，所有人看到的是同一份。<span id="upd"></span></p>
@@ -42,7 +45,7 @@ h3{margin:0;font-size:18px}.sub{font-size:12px;color:var(--mute)}
 </div>
 <script>
 const API_KEY='AIzaSyBFIekk-vqXwYlnwBSRqJ6LtIq1vgInOaI',DB='https://order-system-dddca-default-rtdb.firebaseio.com',ROOT='ecImgReview';
-let TOK=null,SETS=[],ST={},TAB='wait';
+let TOK=null,SETS=[],ST={},TAB='wait',TODO={},ITEMS={};
 async function token(){
   if(TOK&&TOK.exp>Date.now())return TOK.t;
   let rt=null;try{rt=localStorage.getItem('ecimg_rt')}catch(e){}
@@ -64,10 +67,18 @@ function stage(s){const r=ST[fkey(s.key)]||{};
   if(mm.length&&!(r.staff&&mm.every(l=>r.staff[l.id])))return 'staff';
   return 'done';}
 const TABS=[['wait','待檢查'],['back','退回重做'],['ok','已勾，等我換 PChome'],['staff','工讀生手動'],['done','全部換好']];
+const QTABS=[['q_ref','從全品項送來：要換新圖','ref'],['q_off','要下架','off'],['q_keep','已確認不用動','keep']];
+function qList(f){return Object.entries(TODO).filter(([k,r])=>r&&r.sent&&r[f]).map(([k,r])=>({k,r,x:ITEMS[k]||{k,id:k.replace(/^(PC|MO)_/,''),pf:k.startsWith('MO_')?'MOMO':'PChome',name:''}})).sort((a,b)=>(a.x.brand||'').localeCompare(b.x.brand||'')||a.x.id.localeCompare(b.x.id))}
+function qRow({x,r}){return `<div class="qrow">${x.pic?`<img loading="lazy" referrerpolicy="no-referrer" src="${esc(x.pic)}" alt="">`:''}<div><span class="pf ${x.pf}">${x.pf}</span> <a href="${esc(x.url||'#')}" target="_blank" rel="noopener">${esc(x.id)}</a> <b>${esc(x.brand||'')}</b><button class="copy" data-c="${esc(x.id)}">複製編號</button><div class="nm">${esc(x.name)}</div><div class="sub">${x.price?'$'+x.price.toLocaleString()+'　':''}${x.stock!=null?'庫存 '+x.stock+'　':''}送來 ${esc(r.sent)}${r.note?'　備註：'+esc(r.note):''}</div></div></div>`}
 function render(){
   const cnt={};SETS.forEach(s=>{const g=stage(s);cnt[g]=(cnt[g]||0)+1});
-  document.getElementById('tabs').innerHTML=TABS.map(([k,l])=>`<button data-t="${k}" class="${TAB===k?'on':''}">${l}<span class="n">${cnt[k]||0}</span></button>`).join('');
+  QTABS.forEach(([k,,f])=>cnt[k]=qList(f).length);
+  const btn=([k,l])=>`<button data-t="${k}" class="${TAB===k?'on':''}">${l}<span class="n">${cnt[k]||0}</span></button>`;
+  document.getElementById('tabs').innerHTML=TABS.map(btn).join('')+'<span class="sep"></span>'+QTABS.map(btn).join('');
   document.querySelectorAll('#tabs button').forEach(b=>b.onclick=()=>{TAB=b.dataset.t;render()});
+  const q=QTABS.find(t=>t[0]===TAB);
+  if(q){const L=qList(q[2]);document.getElementById('list').innerHTML=(L.length?`<p class="lead">從「全品項賣場」頁按「送到交接頁」送來的 ${L.length} 個。要改勾選請回全品項頁改。</p>`+L.map(qRow).join(''):'<div class="empty">還沒有送來的賣場（到全品項頁勾好後按「送到交接頁」）</div>');
+    document.querySelectorAll('#list .copy').forEach(b=>b.onclick=()=>{try{navigator.clipboard.writeText(b.dataset.c);b.textContent='已複製'}catch(e){}});return}
   const L=SETS.filter(s=>stage(s)===TAB);
   document.getElementById('list').innerHTML=L.length?L.map(card).join(''):'<div class="empty">這一區目前沒有東西</div>';
   bind();
@@ -128,7 +139,9 @@ function bind(){
   const d=await (await fetch('sets.json?'+Date.now())).json();SETS=d.sets||[];
   document.getElementById('upd').textContent=d.updated?'（圖片更新：'+d.updated+'）':'';
   try{ST=(await fbGet(''))||{}}catch(e){ST={}}
+  try{const a=await (await fetch('all.json?'+Date.now())).json();(a.items||[]).forEach(x=>ITEMS[x.k]=x)}catch(e){}
+  try{const j=await (await fetch(`${DB}/ecListingTodo.json?auth=${await token()}`)).json()||{};for(const[k,v] of Object.entries(j))TODO[decodeURIComponent(k)]=v}catch(e){}
   render();
 })();
 </script>
-<script src="lb.js?v=1"></script><script>LB.init('.gal img,.vimg','.card')</script></body></html>
+<script src="lb.js?v=1"></script><script>LB.init('.gal img,.vimg,.qrow img','.card')</script></body></html>
