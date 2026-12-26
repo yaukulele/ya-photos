@@ -32,7 +32,7 @@ h1{font-size:22px;margin:4px 0}.lead{color:var(--mute);font-size:13px;margin:0 0
  <select id="fb"><option value="">全部品牌</option></select>
  <select id="fp"><option value="">兩平台</option><option>PChome</option><option>MOMO</option></select>
  <select id="fs"><option value="">含庫存 0</option><option value="1">只看有庫存</option><option value="0">只看庫存 0</option></select>
- <select id="fc"><option value="">全部</option><option value="off">已勾要下架</option><option value="ref">已勾要換新圖</option><option value="keep">已勾不用動</option><option value="none">還沒勾</option><option value="unsent">已勾、還沒送交接頁</option><option value="sent">已送交接頁</option></select>
+ <select id="fc"><option value="">全部</option><option value="off">已勾要下架</option><option value="ref">已勾要換新圖</option><option value="keep">已勾不用動</option><option value="keepold">勾不用動，但是舊圖（Amy 查）</option><option value="none">還沒勾</option><option value="unsent">已勾、還沒送交接頁</option><option value="sent">已送交接頁</option></select>
  <input type="search" id="q" placeholder="搜品名／編號">
  <button id="send" style="background:var(--acc);color:#fff;border-color:var(--acc)">送到交接頁</button><button id="exp">匯出已勾清單</button><span class="stat" id="stat"></span>
  <textarea class="out" id="out" readonly></textarea>
@@ -62,7 +62,7 @@ function filtered(){
   return ITEMS.filter(x=>{const r=ST[x.k]||{};
     if(b&&x.brand!==b)return false; if(p&&x.pf!==p)return false;
     if(s==='1'&&!(x.stock>0))return false; if(s==='0'&&x.stock>0)return false;
-    if(c==='off'&&!r.off)return false; if(c==='ref'&&!r.ref)return false; if(c==='keep'&&!r.keep)return false; if(c==='none'&&(r.off||r.ref||r.keep))return false; if(c==='unsent'&&!((r.off||r.ref||r.keep)&&!r.sent))return false; if(c==='sent'&&!r.sent)return false;
+    if(c==='off'&&!r.off)return false; if(c==='ref'&&!r.ref)return false; if(c==='keep'&&!r.keep)return false; if(c==='keepold'&&!(r.keep&&x.pd&&x.pd<'2026-11-15'))return false; if(c==='none'&&(r.off||r.ref||r.keep))return false; if(c==='unsent'&&!((r.off||r.ref||r.keep)&&!r.sent))return false; if(c==='sent'&&!r.sent)return false;
     if(q&&!(x.name+' '+x.id+' '+(x.back||'')).toLowerCase().includes(q))return false; return true;});
 }
 function $(i){return document.getElementById(i)}
@@ -71,7 +71,7 @@ function render(){
   $('stat').textContent=`${L.length} 個｜${counts()}`;
   $('list').innerHTML=L.slice(0,LIMIT).map(x=>{const r=ST[x.k]||{};
     return `<div class="row ${r.off?'off':''} ${r.ref?'ref':''} ${r.keep?'keep':''}" data-k="${esc(x.k)}">${x.pic?`<img loading="lazy" referrerpolicy="no-referrer" src="${esc(x.pic)}" alt="">`:'<div style="width:72px;height:72px;background:#eee;border-radius:6px;flex:none"></div>'}
-    <div class="info"><span class="pf ${x.pf}">${x.pf}</span> <a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.id)}</a> <b>${esc(x.brand)}</b>
+    <div class="info"><span class="pf ${x.pf}">${x.pf}</span> <a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.id)}</a> <b>${esc(x.brand)}</b>${r.keep&&x.pd&&x.pd<'2026-11-15'?` <span style="background:#f08c00;color:#fff;font-size:11px;padding:1px 6px;border-radius:4px">Amy：第一張是舊圖（${esc(x.pd)}）</span>`:''}
     <div class="nm">${esc(x.name)}</div><div class="sm">$${(x.price||0).toLocaleString()}　庫存 ${x.stock}${r.at?'　最後勾選 '+esc(r.at):''}${r.sent?'　<span style="color:var(--acc);font-weight:600">已送交接頁 '+esc(r.sent)+'</span>':''}　<button class="gb" data-g="${esc(x.k)}">看賣場圖${GAL[x.k]?'（'+GAL[x.k].length+'）':''}</button></div></div>
     <div class="ck"><label><input type="checkbox" data-f="off" ${r.off?'checked':''}> 要下架</label><label><input type="checkbox" data-f="ref" ${r.ref?'checked':''}> 要換新圖</label><label><input type="checkbox" data-f="keep" ${r.keep?'checked':''}> 不用動</label>
     <input type="text" data-f="note" placeholder="備註" value="${esc(r.note||'')}"></div></div>`}).join('');
