@@ -2,6 +2,74 @@
  "updated": "2026-12-26 15:34",
  "sets": [
   {
+   "key": "範例|嘟嘟屋首圖",
+   "brand": "範例",
+   "model": "第一張新排法＋新品名（參考嘟嘟屋）",
+   "style": "只換第一張，內文照舊風格圖",
+   "file": "sample_dudu",
+   "main": 6,
+   "images": [
+    {
+     "src": "_sample_dudu/LF23_v2_PChome.jpg",
+     "label": "A版 PChome第一張（照M2排法白底）"
+    },
+    {
+     "src": "_sample_dudu/LF23_v2_MOMO.jpg",
+     "label": "A版 MOMO第一張（同排法無字）"
+    },
+    {
+     "src": "_sample_dudu/LF23_PChome.jpg",
+     "label": "B版 PChome第一張（大型號+鉤子）"
+    },
+    {
+     "src": "_sample_dudu/LF23_MOMO.jpg",
+     "label": "B版 MOMO第一張（無字）"
+    },
+    {
+     "src": "_sample_dudu/CA401_PChome.jpg",
+     "label": "B版 CA401 PChome"
+    },
+    {
+     "src": "_sample_dudu/CA401_MOMO.jpg",
+     "label": "B版 CA401 MOMO"
+    }
+   ],
+   "listings": [
+    {
+     "pf": "MOMO",
+     "id": "14896021",
+     "url": "https://www.momoshop.com.tw/product/14896021",
+     "name": "【aNueNue】LF23 41吋 民謠吉他 正音孔面單板吉他 桃花心木背側(附配件包、調音器、吉他保護貼)",
+     "newName": "【aNueNue】附琴袋調音器保護貼!LF23 面單民謠吉他(西特卡雲杉單板/桃花心木側背/正音孔/41吋/原廠公司貨)",
+     "stock": "",
+     "first": "",
+     "extra": ""
+    },
+    {
+     "pf": "MOMO",
+     "id": "15957278",
+     "url": "https://www.momoshop.com.tw/product/15957278",
+     "name": "【KAWAI 河合】CA401 88鍵數位鋼琴 電鋼琴(附琴椅耳機/GFC木質鍵盤/SK-EX競賽級音色/黑・白・玫瑰木)",
+     "newName": "【KAWAI 河合】附琴椅+耳機!CA401 木質鍵盤數位鋼琴(GFC木質琴鍵/SK-EX競賽級音色/88鍵/黑白玫瑰木3色/原廠公司貨)",
+     "stock": "",
+     "first": "",
+     "extra": ""
+    },
+    {
+     "pf": "MOMO",
+     "id": "16013683",
+     "url": "https://www.momoshop.com.tw/product/16013683",
+     "name": "【ROLAND 樂蘭】TD-313 V-Drum 仿真電子鼓組 豪華6件組 原廠公司貨(附鼓毯 鼓椅 鼓棒 耳機 譜架 鼓棒袋)",
+     "newName": "【ROLAND 樂蘭】附鼓椅耳機等6件!TD-313 V-Drums 電子鼓(V31旗艦音源/藍牙放歌/網狀鼓皮/原廠公司貨)",
+     "stock": "",
+     "first": "",
+     "extra": ""
+    }
+   ],
+   "variants": [],
+   "checks": {}
+  },
+  {
    "key": "Veelah|V1NAVY",
    "brand": "Veelah",
    "model": "V1 Navy",
