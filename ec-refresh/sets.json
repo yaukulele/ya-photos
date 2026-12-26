@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26 15:29",
+ "updated": "2026-12-26 15:34",
  "sets": [
   {
    "key": "Veelah|V1NAVY",
@@ -22157,257 +22157,6 @@
    }
   },
   {
-   "key": "aNueNue|AC60",
-   "brand": "aNueNue",
-   "model": "AC60",
-   "style": "夏威夷海島",
-   "file": "AC60",
-   "main": 6,
-   "images": [
-    {
-     "src": "aNueNue/AC60/AC60_m01.jpg",
-     "label": "主圖"
-    },
-    {
-     "src": "aNueNue/AC60/AC60_m02.jpg",
-     "label": "白底"
-    },
-    {
-     "src": "aNueNue/AC60/AC60_m03.jpg",
-     "label": "三大重點"
-    },
-    {
-     "src": "aNueNue/AC60/AC60_m04.jpg",
-     "label": "細節"
-    },
-    {
-     "src": "aNueNue/AC60/AC60_m05.jpg",
-     "label": "內容物"
-    },
-    {
-     "src": "aNueNue/AC60/AC60_m06.jpg",
-     "label": "規格"
-    },
-    {
-     "src": "aNueNue/AC60/AC60_i00a.jpg",
-     "label": "內文 00"
-    },
-    {
-     "src": "aNueNue/AC60/AC60_i00b.jpg",
-     "label": "內文 00"
-    },
-    {
-     "src": "aNueNue/AC60/AC60_i00c.jpg",
-     "label": "內文 00"
-    },
-    {
-     "src": "aNueNue/AC60/AC60_i00d.jpg",
-     "label": "內文 00"
-    },
-    {
-     "src": "aNueNue/AC60/AC60_i02.jpg",
-     "label": "內文 02"
-    },
-    {
-     "src": "aNueNue/AC60/AC60_i03.jpg",
-     "label": "內文 03"
-    },
-    {
-     "src": "aNueNue/AC60/AC60_i04.jpg",
-     "label": "內文 04"
-    },
-    {
-     "src": "aNueNue/AC60/AC60_i05.jpg",
-     "label": "內文 05"
-    },
-    {
-     "src": "aNueNue/AC60/AC60_i06.jpg",
-     "label": "內文 06"
-    },
-    {
-     "src": "aNueNue/AC60/AC60_i07.jpg",
-     "label": "內文 07"
-    },
-    {
-     "src": "aNueNue/AC60/AC60_i08.jpg",
-     "label": "內文 08"
-    },
-    {
-     "src": "aNueNue/AC60/AC60_i09.jpg",
-     "label": "內文 09"
-    },
-    {
-     "src": "aNueNue/AC60/AC60_i10.jpg",
-     "label": "內文 10"
-    },
-    {
-     "src": "aNueNue/AC60/AC60_i11.jpg",
-     "label": "內文 11"
-    },
-    {
-     "src": "aNueNue/AC60/AC60_i12.jpg",
-     "label": "內文 12"
-    },
-    {
-     "src": "aNueNue/AC60/AC60_i13.jpg",
-     "label": "內文 13"
-    },
-    {
-     "src": "aNueNue/AC60/AC60_i14.jpg",
-     "label": "內文 14"
-    },
-    {
-     "src": "aNueNue/AC60/AC60_i15.jpg",
-     "label": "內文 15"
-    },
-    {
-     "src": "aNueNue/AC60/AC60_i16.jpg",
-     "label": "內文 16"
-    }
-   ],
-   "listings": [
-    {
-     "pf": "PChome",
-     "id": "DMAFG7-A900HKUPP",
-     "url": "https://24h.pchome.com.tw/prod/DMAFG7-A900HKUPP",
-     "name": "aNueNue AC60 夏威夷夢系列 23吋 全單烏克麗麗 原聲款(贈送原廠琴袋、原廠配件包、調音器)",
-     "newName": "【aNueNue】AC60 23吋 附琴袋・調音器・配件包 全單 台灣相思木 烏克麗麗",
-     "stock": 10,
-     "first": "aNueNue/AC60/AC60_f_DMAFG7A900HKUPP.jpg",
-     "extra": "aNueNue/AC60/AC60_x_DMAFG7A900HKUPP.jpg",
-     "audit": {
-      "text": [],
-      "cert": "（未填）",
-      "name": [
-       "前台品名有附「原廠琴袋、調音器、配件包」，後台名稱沒寫"
-      ],
-      "extras": [
-       "原廠琴袋",
-       "調音器",
-       "配件包"
-      ],
-      "suggestBack": "aNueNue AC60 夏威夷夢系列 23吋 全單烏克麗麗 原聲款（附原廠琴袋、調音器、配件包）",
-      "backName": "aNueNue AC60 夏威夷夢系列 23吋 全單烏克麗麗 原聲款",
-      "frontName": "aNueNue AC60 夏威夷夢系列 23吋 全單烏克麗麗 原聲款(贈送原廠琴袋、原廠配件包、調音器)",
-      "order": [
-       "要寫「附」不寫贈／送"
-      ],
-      "suggestName": "【aNueNue】AC60 23吋 附琴袋・調音器・配件包 全單 台灣相思木 烏克麗麗",
-      "slogan": {
-       "now": "",
-       "suggest": "附琴袋＋調音器 開箱就能彈"
-      }
-     }
-    },
-    {
-     "pf": "PChome",
-     "id": "DMAFG7-A900HKUR9",
-     "url": "https://24h.pchome.com.tw/prod/DMAFG7-A900HKUR9",
-     "name": "aNueNue AC60E 夏威夷夢系列 23吋 全單烏克麗麗 電聲款(贈送原廠琴袋、原廠配件包、調音器)",
-     "newName": "【aNueNue】AC60E 23吋 附琴袋・調音器・配件包 全單 台灣相思木 烏克麗麗 電聲款",
-     "stock": 10,
-     "first": "aNueNue/AC60/AC60_f_DMAFG7A900HKUR9.jpg",
-     "extra": "aNueNue/AC60/AC60_x_DMAFG7A900HKUR9.jpg",
-     "audit": {
-      "text": [],
-      "cert": "（未填）",
-      "name": [
-       "前台品名有附「原廠琴袋、調音器、配件包」，後台名稱沒寫"
-      ],
-      "extras": [
-       "原廠琴袋",
-       "調音器",
-       "配件包"
-      ],
-      "suggestBack": "aNueNue AC60E 夏威夷夢系列 23吋 全單烏克麗麗 電聲款（附原廠琴袋、調音器、配件包）",
-      "backName": "aNueNue AC60E 夏威夷夢系列 23吋 全單烏克麗麗 電聲款",
-      "frontName": "aNueNue AC60E 夏威夷夢系列 23吋 全單烏克麗麗 電聲款(贈送原廠琴袋、原廠配件包、調音器)",
-      "order": [
-       "要寫「附」不寫贈／送"
-      ],
-      "suggestName": "【aNueNue】AC60E 23吋 附琴袋・調音器・配件包 全單 台灣相思木 烏克麗麗 電聲款",
-      "slogan": {
-       "now": "",
-       "suggest": "附琴袋＋調音器 開箱就能彈"
-      }
-     }
-    },
-    {
-     "pf": "MOMO",
-     "id": "11543698",
-     "url": "https://www.momoshop.com.tw/product/11543698",
-     "name": "【aNueNue】AC60E 全單系列 23吋烏克麗麗 電聲款(原廠保固公司貨 五大配件加贈調音器)",
-     "newName": "【aNueNue】AC60E 23吋 附琴袋・調音器・配件包 全單 台灣相思木 烏克麗麗 電聲款",
-     "stock": 8,
-     "first": "aNueNue/AC60/AC60_f_11543698.jpg",
-     "extra": "aNueNue/AC60/AC60_x_11543698.jpg",
-     "audit": {
-      "text": [],
-      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
-      "name": [
-       "品名用「贈／送」，要改「附」（新品名欄已改好）"
-      ],
-      "extras": [
-       "琴袋",
-       "調音器",
-       "彈片",
-       "束口袋",
-       "擦琴布",
-       "磁鐵",
-       "貼紙"
-      ],
-      "order": [
-       "要寫「附」不寫贈／送"
-      ],
-      "suggestName": "【aNueNue】AC60E 23吋 附琴袋・調音器・配件包 全單 台灣相思木 烏克麗麗 電聲款",
-      "slogan": {
-       "now": "Anuenue 夏威夷全單系列",
-       "suggest": "附琴袋＋調音器 開箱就能彈"
-      }
-     }
-    },
-    {
-     "pf": "MOMO",
-     "id": "11402232",
-     "url": "https://www.momoshop.com.tw/product/11402232",
-     "name": "【aNueNue】AC60 全單系列 23吋烏克麗麗(原廠保固公司貨 五大配件加贈調音器)",
-     "newName": "【aNueNue】AC60 23吋 附琴袋・調音器・配件包 全單 台灣相思木 烏克麗麗",
-     "stock": 12,
-     "first": "aNueNue/AC60/AC60_f_11402232.jpg",
-     "extra": "aNueNue/AC60/AC60_x_11402232.jpg",
-     "audit": {
-      "text": [],
-      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
-      "name": [
-       "品名用「贈／送」，要改「附」（新品名欄已改好）"
-      ],
-      "extras": [
-       "琴袋",
-       "調音器",
-       "彈片",
-       "束口袋",
-       "擦琴布",
-       "磁鐵",
-       "貼紙"
-      ],
-      "order": [
-       "要寫「附」不寫贈／送"
-      ],
-      "suggestName": "【aNueNue】AC60 23吋 附琴袋・調音器・配件包 全單 台灣相思木 烏克麗麗",
-      "slogan": {
-       "now": "Anuenue 夏威夷全單系列",
-       "suggest": "附琴袋＋調音器 開箱就能彈"
-      }
-     }
-    }
-   ],
-   "variants": [],
-   "checks": {
-    "contact": true,
-    "floor": true
-   }
-  },
-  {
    "key": "aNueNue|AMM2",
    "brand": "aNueNue",
    "model": "AMM2",
@@ -22609,182 +22358,6 @@
       "suggestName": "【aNueNue】AMM2E 23吋 附琴袋・調音器・配件包 全單 非洲桃花心木 烏克麗麗 電聲款",
       "slogan": {
        "now": "Anuenue AMM全單系列",
-       "suggest": "附琴袋＋調音器 開箱就能彈"
-      }
-     }
-    }
-   ],
-   "variants": [],
-   "checks": {
-    "contact": true,
-    "floor": true
-   }
-  },
-  {
-   "key": "aNueNue|K3",
-   "brand": "aNueNue",
-   "model": "K3",
-   "style": "夏威夷海島",
-   "file": "K3",
-   "main": 6,
-   "images": [
-    {
-     "src": "aNueNue/K3/K3_m01.jpg",
-     "label": "主圖"
-    },
-    {
-     "src": "aNueNue/K3/K3_m02.jpg",
-     "label": "白底"
-    },
-    {
-     "src": "aNueNue/K3/K3_m03.jpg",
-     "label": "三大重點"
-    },
-    {
-     "src": "aNueNue/K3/K3_m04.jpg",
-     "label": "細節"
-    },
-    {
-     "src": "aNueNue/K3/K3_m05.jpg",
-     "label": "內容物"
-    },
-    {
-     "src": "aNueNue/K3/K3_m06.jpg",
-     "label": "規格"
-    },
-    {
-     "src": "aNueNue/K3/K3_i00a.jpg",
-     "label": "內文 00"
-    },
-    {
-     "src": "aNueNue/K3/K3_i00b.jpg",
-     "label": "內文 00"
-    },
-    {
-     "src": "aNueNue/K3/K3_i00c.jpg",
-     "label": "內文 00"
-    },
-    {
-     "src": "aNueNue/K3/K3_i00d.jpg",
-     "label": "內文 00"
-    },
-    {
-     "src": "aNueNue/K3/K3_i02.jpg",
-     "label": "內文 02"
-    },
-    {
-     "src": "aNueNue/K3/K3_i03.jpg",
-     "label": "內文 03"
-    },
-    {
-     "src": "aNueNue/K3/K3_i04.jpg",
-     "label": "內文 04"
-    },
-    {
-     "src": "aNueNue/K3/K3_i05.jpg",
-     "label": "內文 05"
-    },
-    {
-     "src": "aNueNue/K3/K3_i06.jpg",
-     "label": "內文 06"
-    },
-    {
-     "src": "aNueNue/K3/K3_i07.jpg",
-     "label": "內文 07"
-    },
-    {
-     "src": "aNueNue/K3/K3_i08.jpg",
-     "label": "內文 08"
-    },
-    {
-     "src": "aNueNue/K3/K3_i09.jpg",
-     "label": "內文 09"
-    },
-    {
-     "src": "aNueNue/K3/K3_i10.jpg",
-     "label": "內文 10"
-    },
-    {
-     "src": "aNueNue/K3/K3_i11.jpg",
-     "label": "內文 11"
-    },
-    {
-     "src": "aNueNue/K3/K3_i12.jpg",
-     "label": "內文 12"
-    },
-    {
-     "src": "aNueNue/K3/K3_i13.jpg",
-     "label": "內文 13"
-    },
-    {
-     "src": "aNueNue/K3/K3_i14.jpg",
-     "label": "內文 14"
-    }
-   ],
-   "listings": [
-    {
-     "pf": "PChome",
-     "id": "DMAFG7-A900HLEKU",
-     "url": "https://24h.pchome.com.tw/prod/DMAFG7-A900HLEKU",
-     "name": "aNueNue K3 Rainbow入門系列 26吋 烏克麗麗 原聲款(贈送原廠琴袋、原廠配件包、調音器)",
-     "newName": "【aNueNue】K3 26吋 附琴袋・調音器・配件包 台灣相思木 烏克麗麗",
-     "stock": 7,
-     "first": "aNueNue/K3/K3_f_DMAFG7A900HLEKU.jpg",
-     "extra": "aNueNue/K3/K3_x_DMAFG7A900HLEKU.jpg",
-     "audit": {
-      "text": [],
-      "cert": "（未填）",
-      "name": [
-       "前台品名有附「原廠琴袋、調音器、配件包」，後台名稱沒寫"
-      ],
-      "extras": [
-       "原廠琴袋",
-       "調音器",
-       "配件包"
-      ],
-      "suggestBack": "aNueNue K3 Rainbow入門系列 26吋 烏克麗麗 原聲款（附原廠琴袋、調音器、配件包）",
-      "backName": "aNueNue K3 Rainbow入門系列 26吋 烏克麗麗 原聲款",
-      "frontName": "aNueNue K3 Rainbow入門系列 26吋 烏克麗麗 原聲款(贈送原廠琴袋、原廠配件包、調音器)",
-      "order": [
-       "要寫「附」不寫贈／送"
-      ],
-      "suggestName": "【aNueNue】K3 26吋 附琴袋・調音器・配件包 台灣相思木 烏克麗麗",
-      "slogan": {
-       "now": "",
-       "suggest": "附琴袋＋調音器 開箱就能彈"
-      }
-     }
-    },
-    {
-     "pf": "MOMO",
-     "id": "12701698",
-     "url": "https://www.momoshop.com.tw/product/12701698",
-     "name": "【aNueNue】K3 合板系列 26吋烏克麗麗(原廠保固公司貨 贈送五大配件)",
-     "newName": "【aNueNue】K3 26吋 附琴袋・調音器・配件包 台灣相思木 烏克麗麗",
-     "stock": 3,
-     "first": "aNueNue/K3/K3_f_12701698.jpg",
-     "extra": "aNueNue/K3/K3_x_12701698.jpg",
-     "audit": {
-      "text": [],
-      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
-      "name": [
-       "品名用「贈／送」，要改「附」（新品名欄已改好）"
-      ],
-      "extras": [
-       "琴袋",
-       "調音器",
-       "彈片",
-       "束口袋",
-       "擦琴布",
-       "磁鐵",
-       "貼紙"
-      ],
-      "order": [
-       "要寫「附」不寫贈／送"
-      ],
-      "suggestName": "【aNueNue】K3 26吋 附琴袋・調音器・配件包 台灣相思木 烏克麗麗",
-      "slogan": {
-       "now": "Anuenue U系列烏克麗麗",
        "suggest": "附琴袋＋調音器 開箱就能彈"
       }
      }
@@ -23629,6 +23202,433 @@
       "slogan": {
        "now": "木吉他電吉他貝斯樂器保護貼",
        "suggest": "新手入門首選 好彈好上手"
+      }
+     }
+    }
+   ],
+   "variants": [],
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
+  },
+  {
+   "key": "aNueNue|AC60",
+   "brand": "aNueNue",
+   "model": "AC60",
+   "style": "夏威夷海島",
+   "file": "AC60",
+   "main": 6,
+   "images": [
+    {
+     "src": "aNueNue/AC60/AC60_m01.jpg",
+     "label": "主圖"
+    },
+    {
+     "src": "aNueNue/AC60/AC60_m02.jpg",
+     "label": "白底"
+    },
+    {
+     "src": "aNueNue/AC60/AC60_m03.jpg",
+     "label": "三大重點"
+    },
+    {
+     "src": "aNueNue/AC60/AC60_m04.jpg",
+     "label": "細節"
+    },
+    {
+     "src": "aNueNue/AC60/AC60_m05.jpg",
+     "label": "內容物"
+    },
+    {
+     "src": "aNueNue/AC60/AC60_m06.jpg",
+     "label": "規格"
+    },
+    {
+     "src": "aNueNue/AC60/AC60_i00a.jpg",
+     "label": "內文 00"
+    },
+    {
+     "src": "aNueNue/AC60/AC60_i00b.jpg",
+     "label": "內文 00"
+    },
+    {
+     "src": "aNueNue/AC60/AC60_i00c.jpg",
+     "label": "內文 00"
+    },
+    {
+     "src": "aNueNue/AC60/AC60_i00d.jpg",
+     "label": "內文 00"
+    },
+    {
+     "src": "aNueNue/AC60/AC60_i02.jpg",
+     "label": "內文 02"
+    },
+    {
+     "src": "aNueNue/AC60/AC60_i03.jpg",
+     "label": "內文 03"
+    },
+    {
+     "src": "aNueNue/AC60/AC60_i04.jpg",
+     "label": "內文 04"
+    },
+    {
+     "src": "aNueNue/AC60/AC60_i05.jpg",
+     "label": "內文 05"
+    },
+    {
+     "src": "aNueNue/AC60/AC60_i06.jpg",
+     "label": "內文 06"
+    },
+    {
+     "src": "aNueNue/AC60/AC60_i07.jpg",
+     "label": "內文 07"
+    },
+    {
+     "src": "aNueNue/AC60/AC60_i08.jpg",
+     "label": "內文 08"
+    },
+    {
+     "src": "aNueNue/AC60/AC60_i09.jpg",
+     "label": "內文 09"
+    },
+    {
+     "src": "aNueNue/AC60/AC60_i10.jpg",
+     "label": "內文 10"
+    },
+    {
+     "src": "aNueNue/AC60/AC60_i11.jpg",
+     "label": "內文 11"
+    },
+    {
+     "src": "aNueNue/AC60/AC60_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "aNueNue/AC60/AC60_i13.jpg",
+     "label": "內文 13"
+    },
+    {
+     "src": "aNueNue/AC60/AC60_i14.jpg",
+     "label": "內文 14"
+    },
+    {
+     "src": "aNueNue/AC60/AC60_i15.jpg",
+     "label": "內文 15"
+    },
+    {
+     "src": "aNueNue/AC60/AC60_i16.jpg",
+     "label": "內文 16"
+    }
+   ],
+   "listings": [
+    {
+     "pf": "PChome",
+     "id": "DMAFG7-A900HKUPP",
+     "url": "https://24h.pchome.com.tw/prod/DMAFG7-A900HKUPP",
+     "name": "aNueNue AC60 夏威夷夢系列 23吋 全單烏克麗麗 原聲款(贈送原廠琴袋、原廠配件包、調音器)",
+     "newName": "【aNueNue】AC60 23吋 附琴袋・調音器・配件包 全單 台灣相思木 烏克麗麗",
+     "stock": 10,
+     "first": "aNueNue/AC60/AC60_f_DMAFG7A900HKUPP.jpg",
+     "extra": "aNueNue/AC60/AC60_x_DMAFG7A900HKUPP.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「原廠琴袋、調音器、配件包」，後台名稱沒寫"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包"
+      ],
+      "suggestBack": "aNueNue AC60 夏威夷夢系列 23吋 全單烏克麗麗 原聲款（附原廠琴袋、調音器、配件包）",
+      "backName": "aNueNue AC60 夏威夷夢系列 23吋 全單烏克麗麗 原聲款",
+      "frontName": "aNueNue AC60 夏威夷夢系列 23吋 全單烏克麗麗 原聲款(贈送原廠琴袋、原廠配件包、調音器)",
+      "order": [
+       "要寫「附」不寫贈／送"
+      ],
+      "suggestName": "【aNueNue】AC60 23吋 附琴袋・調音器・配件包 全單 台灣相思木 烏克麗麗",
+      "slogan": {
+       "now": "",
+       "suggest": "附琴袋＋調音器 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "PChome",
+     "id": "DMAFG7-A900HKUR9",
+     "url": "https://24h.pchome.com.tw/prod/DMAFG7-A900HKUR9",
+     "name": "aNueNue AC60E 夏威夷夢系列 23吋 全單烏克麗麗 電聲款(贈送原廠琴袋、原廠配件包、調音器)",
+     "newName": "【aNueNue】AC60E 23吋 附琴袋・調音器・配件包 全單 台灣相思木 烏克麗麗 電聲款",
+     "stock": 10,
+     "first": "aNueNue/AC60/AC60_f_DMAFG7A900HKUR9.jpg",
+     "extra": "aNueNue/AC60/AC60_x_DMAFG7A900HKUR9.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「原廠琴袋、調音器、配件包」，後台名稱沒寫"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包"
+      ],
+      "suggestBack": "aNueNue AC60E 夏威夷夢系列 23吋 全單烏克麗麗 電聲款（附原廠琴袋、調音器、配件包）",
+      "backName": "aNueNue AC60E 夏威夷夢系列 23吋 全單烏克麗麗 電聲款",
+      "frontName": "aNueNue AC60E 夏威夷夢系列 23吋 全單烏克麗麗 電聲款(贈送原廠琴袋、原廠配件包、調音器)",
+      "order": [
+       "要寫「附」不寫贈／送"
+      ],
+      "suggestName": "【aNueNue】AC60E 23吋 附琴袋・調音器・配件包 全單 台灣相思木 烏克麗麗 電聲款",
+      "slogan": {
+       "now": "",
+       "suggest": "附琴袋＋調音器 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "MOMO",
+     "id": "11543698",
+     "url": "https://www.momoshop.com.tw/product/11543698",
+     "name": "【aNueNue】AC60E 全單系列 23吋烏克麗麗 電聲款(原廠保固公司貨 五大配件加贈調音器)",
+     "newName": "【aNueNue】AC60E 23吋 附琴袋・調音器・配件包 全單 台灣相思木 烏克麗麗 電聲款",
+     "stock": 8,
+     "first": "aNueNue/AC60/AC60_f_11543698.jpg",
+     "extra": "aNueNue/AC60/AC60_x_11543698.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ],
+      "order": [
+       "要寫「附」不寫贈／送"
+      ],
+      "suggestName": "【aNueNue】AC60E 23吋 附琴袋・調音器・配件包 全單 台灣相思木 烏克麗麗 電聲款",
+      "slogan": {
+       "now": "Anuenue 夏威夷全單系列",
+       "suggest": "附琴袋＋調音器 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "MOMO",
+     "id": "11402232",
+     "url": "https://www.momoshop.com.tw/product/11402232",
+     "name": "【aNueNue】AC60 全單系列 23吋烏克麗麗(原廠保固公司貨 五大配件加贈調音器)",
+     "newName": "【aNueNue】AC60 23吋 附琴袋・調音器・配件包 全單 台灣相思木 烏克麗麗",
+     "stock": 12,
+     "first": "aNueNue/AC60/AC60_f_11402232.jpg",
+     "extra": "aNueNue/AC60/AC60_x_11402232.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ],
+      "order": [
+       "要寫「附」不寫贈／送"
+      ],
+      "suggestName": "【aNueNue】AC60 23吋 附琴袋・調音器・配件包 全單 台灣相思木 烏克麗麗",
+      "slogan": {
+       "now": "Anuenue 夏威夷全單系列",
+       "suggest": "附琴袋＋調音器 開箱就能彈"
+      }
+     }
+    }
+   ],
+   "variants": [],
+   "checks": {
+    "contact": true,
+    "floor": true
+   }
+  },
+  {
+   "key": "aNueNue|K3",
+   "brand": "aNueNue",
+   "model": "K3",
+   "style": "夏威夷海島",
+   "file": "K3",
+   "main": 6,
+   "images": [
+    {
+     "src": "aNueNue/K3/K3_m01.jpg",
+     "label": "主圖"
+    },
+    {
+     "src": "aNueNue/K3/K3_m02.jpg",
+     "label": "白底"
+    },
+    {
+     "src": "aNueNue/K3/K3_m03.jpg",
+     "label": "三大重點"
+    },
+    {
+     "src": "aNueNue/K3/K3_m04.jpg",
+     "label": "細節"
+    },
+    {
+     "src": "aNueNue/K3/K3_m05.jpg",
+     "label": "內容物"
+    },
+    {
+     "src": "aNueNue/K3/K3_m06.jpg",
+     "label": "規格"
+    },
+    {
+     "src": "aNueNue/K3/K3_i00a.jpg",
+     "label": "內文 00"
+    },
+    {
+     "src": "aNueNue/K3/K3_i00b.jpg",
+     "label": "內文 00"
+    },
+    {
+     "src": "aNueNue/K3/K3_i00c.jpg",
+     "label": "內文 00"
+    },
+    {
+     "src": "aNueNue/K3/K3_i00d.jpg",
+     "label": "內文 00"
+    },
+    {
+     "src": "aNueNue/K3/K3_i02.jpg",
+     "label": "內文 02"
+    },
+    {
+     "src": "aNueNue/K3/K3_i03.jpg",
+     "label": "內文 03"
+    },
+    {
+     "src": "aNueNue/K3/K3_i04.jpg",
+     "label": "內文 04"
+    },
+    {
+     "src": "aNueNue/K3/K3_i05.jpg",
+     "label": "內文 05"
+    },
+    {
+     "src": "aNueNue/K3/K3_i06.jpg",
+     "label": "內文 06"
+    },
+    {
+     "src": "aNueNue/K3/K3_i07.jpg",
+     "label": "內文 07"
+    },
+    {
+     "src": "aNueNue/K3/K3_i08.jpg",
+     "label": "內文 08"
+    },
+    {
+     "src": "aNueNue/K3/K3_i09.jpg",
+     "label": "內文 09"
+    },
+    {
+     "src": "aNueNue/K3/K3_i10.jpg",
+     "label": "內文 10"
+    },
+    {
+     "src": "aNueNue/K3/K3_i11.jpg",
+     "label": "內文 11"
+    },
+    {
+     "src": "aNueNue/K3/K3_i12.jpg",
+     "label": "內文 12"
+    },
+    {
+     "src": "aNueNue/K3/K3_i13.jpg",
+     "label": "內文 13"
+    },
+    {
+     "src": "aNueNue/K3/K3_i14.jpg",
+     "label": "內文 14"
+    }
+   ],
+   "listings": [
+    {
+     "pf": "PChome",
+     "id": "DMAFG7-A900HLEKU",
+     "url": "https://24h.pchome.com.tw/prod/DMAFG7-A900HLEKU",
+     "name": "aNueNue K3 Rainbow入門系列 26吋 烏克麗麗 原聲款(贈送原廠琴袋、原廠配件包、調音器)",
+     "newName": "【aNueNue】K3 26吋 附琴袋・調音器・配件包 台灣相思木 烏克麗麗",
+     "stock": 7,
+     "first": "aNueNue/K3/K3_f_DMAFG7A900HLEKU.jpg",
+     "extra": "aNueNue/K3/K3_x_DMAFG7A900HLEKU.jpg",
+     "audit": {
+      "text": [],
+      "cert": "（未填）",
+      "name": [
+       "前台品名有附「原廠琴袋、調音器、配件包」，後台名稱沒寫"
+      ],
+      "extras": [
+       "原廠琴袋",
+       "調音器",
+       "配件包"
+      ],
+      "suggestBack": "aNueNue K3 Rainbow入門系列 26吋 烏克麗麗 原聲款（附原廠琴袋、調音器、配件包）",
+      "backName": "aNueNue K3 Rainbow入門系列 26吋 烏克麗麗 原聲款",
+      "frontName": "aNueNue K3 Rainbow入門系列 26吋 烏克麗麗 原聲款(贈送原廠琴袋、原廠配件包、調音器)",
+      "order": [
+       "要寫「附」不寫贈／送"
+      ],
+      "suggestName": "【aNueNue】K3 26吋 附琴袋・調音器・配件包 台灣相思木 烏克麗麗",
+      "slogan": {
+       "now": "",
+       "suggest": "附琴袋＋調音器 開箱就能彈"
+      }
+     }
+    },
+    {
+     "pf": "MOMO",
+     "id": "12701698",
+     "url": "https://www.momoshop.com.tw/product/12701698",
+     "name": "【aNueNue】K3 合板系列 26吋烏克麗麗(原廠保固公司貨 贈送五大配件)",
+     "newName": "【aNueNue】K3 26吋 附琴袋・調音器・配件包 台灣相思木 烏克麗麗",
+     "stock": 3,
+     "first": "aNueNue/K3/K3_f_12701698.jpg",
+     "extra": "aNueNue/K3/K3_x_12701698.jpg",
+     "audit": {
+      "text": [],
+      "cert": "MOMO 待人工確認（SCM 商品資料「檢驗字號」）",
+      "name": [
+       "品名用「贈／送」，要改「附」（新品名欄已改好）"
+      ],
+      "extras": [
+       "琴袋",
+       "調音器",
+       "彈片",
+       "束口袋",
+       "擦琴布",
+       "磁鐵",
+       "貼紙"
+      ],
+      "order": [
+       "要寫「附」不寫贈／送"
+      ],
+      "suggestName": "【aNueNue】K3 26吋 附琴袋・調音器・配件包 台灣相思木 烏克麗麗",
+      "slogan": {
+       "now": "Anuenue U系列烏克麗麗",
+       "suggest": "附琴袋＋調音器 開箱就能彈"
       }
      }
     }
