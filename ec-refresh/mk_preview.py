@@ -44,11 +44,11 @@ for s in sets:
         if cp:
             if pf=='MOMO':
                 cur=mo.get(str(l['id'])) or {}; oh=cur.get('headline',''); oc=(cur.get('content') or '').replace('\n',' / ')
-                nh=cp['headline']; nc=' / '.join(cp['content'])
+                pr=float(cur.get('salePrice') or 0); nh=cp['headline'] if pr>=290 else cp['headline_nofree']; nc=' / '.join(cp['content'])
                 red=f"<div class=red><div class=o>紅字現在：{E(oh) or '（空白）'}</div><div class=nr>紅字改成：{E(nh)}</div><div class=o>三行重點現在：{E(oc) or '（空白）'}</div><div class=n>三行重點改成：{E(nc)}</div></div>"
             else:
                 cur=pc.get(str(l['id'])[:16]) or {}; oh=cur.get('tagLine','')
-                nh=pcsafe(cp['headline']); nc=' / '.join(pcsafe(x) for x in cp['content'])
+                nh=pcsafe(cp['headline_nofree']); nc=' / '.join(pcsafe(x) for x in cp['content'])
                 red=f"<div class=red><div class=o>紅字現在：{E(oh) or '（空白）'}</div><div class=nr>紅字改成：{E(nh)}</div><div class=n>三行賣點改成：{E(nc)}</div></div>"
         else: red="<div class=warn>這組還沒寫紅字</div>"
         h.append(f"<div class='row {pf}'><div class=hd><b>{pf}</b> <a href='{E(l['url'])}' target=_blank>{E(l['id'])}</a> <span class=what>{what}</span></div>{pic}<div class=nm><div class=o>現在：{E(l['name'])}</div><div class=n>改成：{E(nn)}</div>{w}{red}</div></div>")
@@ -60,5 +60,5 @@ main{{max-width:980px;margin:auto;padding:10px}}section{{background:#fff;border-
 .pics{{display:flex;align-items:center;gap:10px;margin:8px 0}}.pics img{{width:150px;height:150px;object-fit:contain;background:#fafafa;border:1px solid #ddd;border-radius:6px}}figure{{margin:0;text-align:center;font-size:12px;color:#666}}.pics span{{font-size:22px;color:#999}}
 .nm{{font-size:13.5px;line-height:1.5}}.o{{color:#888}}.n{{color:#0b6b2f;font-weight:600}}.red{{margin-top:6px;border-left:3px solid #d0021b;padding-left:8px}}.nr{{color:#d0021b;font-weight:700}}.warn{{background:#fff3cd;color:#8a5a00;border-radius:6px;padding:3px 8px;margin-top:4px;font-size:12.5px}}
 @media(max-width:600px){{.pics img{{width:120px;height:120px}}}}</style>
-<header><h1>程式要改的內容預覽（還沒送出）</h1><p>PChome {n['PChome']} 個：換圖＋前台品名＋紅字＋三行賣點｜MOMO {n['MOMO']} 個：品名＋紅字＋三行重點（不寫折扣）｜黃色＝新品名寫的附件跟內容物圖對不上，要確認（{warn} 個）｜杰哥說 OK 才送</p></header><main>{''.join(rows)}</main></html>"""
+<header><h1>程式要改的內容預覽（還沒送出）</h1><p>PChome {n['PChome']} 個：換圖＋前台品名＋紅字＋三行賣點｜MOMO {n['MOMO']} 個：品名＋紅字＋三行重點（紅字＝免運＋附件＋賣點，不寫折扣；290元以下小東西不寫免運；PChome 運費未確認先不寫免運）｜黃色＝新品名寫的附件跟內容物圖對不上，要確認（{warn} 個）｜杰哥說 OK 才送</p></header><main>{''.join(rows)}</main></html>"""
 open('preview.html','w',encoding='utf8').write(page); print(n,warn,len(rows))
