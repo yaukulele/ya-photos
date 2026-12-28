@@ -7,8 +7,21 @@ sets=json.load(open('sets.json',encoding='utf8'))['sets']
 fk=lambda k:k.replace('.','_').replace('#','_').replace('$','_').replace('/','_').replace('[','_').replace(']','_')
 ACC=['琴袋','琴盒','琴椅','耳機','踏板','調音器','配件包','背帶','譜架','保護貼','琴架','腳架','導線','變壓器','移調夾','鼓椅','鼓毯','鼓棒','Pick','pick','彈片','擦琴布','教材','譜']
 E=html.escape
-def acc_diff(old,new):
-    return [a for a in ACC if a in new and a not in old]
+B='https://momo-integration-production.up.railway.app'
+TOK=re.search(r'token=([A-Za-z0-9_-]+)',open('D:/Coding/yu-toolbox/app.py',encoding='utf-8').read()).group(1)
+pc={};mo={}
+for st in ('live','paused'):
+    for x in requests.get(f'{B}/api/pchome/listings?status={st}&token={TOK}',timeout=600).json().get('items') or []: pc[str(x.get('groupId'))[:16]]=x
+    for x in requests.get(f'{B}/api/momo/listings?status={st}&token={TOK}',timeout=600).json().get('items') or []: mo[str(x['goodsCode'])]=x
+CP=json.load(open('D:/Coding/_營業文件/電商紅字標語_20261228/copy.json',encoding='utf8'))
+def pcsafe(t): return t.replace('＋','+').replace('×','x').replace('、',' ').replace('／','/').replace('：',':').replace('，',' ').replace('！','!')
+
+MD=json.load(open('D:/Coding/_營業文件/電商紅字標語_20261228/models.json',encoding='utf8'))
+SYN={'琴袋':['琴袋','琴包','琴盒','軟袋','硬盒','水桶包'],'琴盒':['琴盒','硬盒'],'配件包':['配件包','撥片','彈片','五大配件','小配件'],'彈片':['彈片','撥片'],'Pick':['撥片','彈片'],'pick':['撥片','彈片']}
+def acc_diff(key,new):
+    box=' '.join((MD.get(key) or {}).get('box') or [])
+    if not box or '依賣場' in box: return []
+    return [a for a in ACC if a in new and not any(x in box for x in SYN.get(a,[a]))]
 rows=[];n={'PChome':0,'MOMO':0};warn=0
 for s in sets:
     if s['key'].startswith('範例') or (rv.get(fk(s['key'])) or {}).get('review')!='ok': continue
@@ -18,23 +31,34 @@ for s in sets:
     for l in s['listings']:
         pf=l['pf']; n[pf]+=1
         nn=l['newName'] if pf=='PChome' else re.sub(r'^【[^】]*】','',l['newName'])
-        d=acc_diff(l['name'],l['newName']); warn+=bool(d)
-        w=f"<div class=warn>新品名有寫、舊品名沒寫：{E('、'.join(d))}（舊的可能只寫「五大配件」，請確認真的有附）</div>" if d else ""
+        d=acc_diff(s['key'],l['newName']); warn+=bool(d)
+        w=f"<div class=warn>新品名寫有附：{E('、'.join(d))}，但主人審過的內容物圖沒有，要確認</div>" if d else ""
         if pf=='PChome':
             f1=l.get('first') or (mains[0] if mains else '')
             old=l.get('firstOld') or ''
-            what=f"換主圖 {1+max(0,len(mains)-1)} 張（第 1 張用這個賣場專屬的）＋描述圖 {len(intro)} 張＋前台品名"
+            what=f"換主圖 {1+max(0,len(mains)-1)} 張（第 1 張用這個賣場專屬的）＋描述圖 {len(intro)} 張＋前台品名＋紅字＋三行賣點"
             pic=f"<div class=pics><figure><img loading=lazy src='{E(old)}'><figcaption>現在</figcaption></figure><span>→</span><figure><img loading=lazy src='{E(f1)}'><figcaption>改成</figcaption></figure></div>"
         else:
-            what="只改品名（MOMO 換圖沒有 API，雨停手動換）"; pic=""
-        h.append(f"<div class='row {pf}'><div class=hd><b>{pf}</b> <a href='{E(l['url'])}' target=_blank>{E(l['id'])}</a> <span class=what>{what}</span></div>{pic}<div class=nm><div class=o>現在：{E(l['name'])}</div><div class=n>改成：{E(nn)}</div>{w}</div></div>")
+            what="改品名＋紅字＋三行重點（換圖沒有 API，雨停手動換）"; pic=""
+        cp=CP.get(s['key'])
+        if cp:
+            if pf=='MOMO':
+                cur=mo.get(str(l['id'])) or {}; oh=cur.get('headline',''); oc=(cur.get('content') or '').replace('\n',' / ')
+                nh=cp['headline']; nc=' / '.join(cp['content'])
+                red=f"<div class=red><div class=o>紅字現在：{E(oh) or '（空白）'}</div><div class=nr>紅字改成：{E(nh)}</div><div class=o>三行重點現在：{E(oc) or '（空白）'}</div><div class=n>三行重點改成：{E(nc)}</div></div>"
+            else:
+                cur=pc.get(str(l['id'])[:16]) or {}; oh=cur.get('tagLine','')
+                nh=pcsafe(cp['headline']); nc=' / '.join(pcsafe(x) for x in cp['content'])
+                red=f"<div class=red><div class=o>紅字現在：{E(oh) or '（空白）'}</div><div class=nr>紅字改成：{E(nh)}</div><div class=n>三行賣點改成：{E(nc)}</div></div>"
+        else: red="<div class=warn>這組還沒寫紅字</div>"
+        h.append(f"<div class='row {pf}'><div class=hd><b>{pf}</b> <a href='{E(l['url'])}' target=_blank>{E(l['id'])}</a> <span class=what>{what}</span></div>{pic}<div class=nm><div class=o>現在：{E(l['name'])}</div><div class=n>改成：{E(nn)}</div>{w}{red}</div></div>")
     h.append("</section>"); rows.append("".join(h))
 page=f"""<!doctype html><html lang=zh-Hant><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><meta name=robots content=noindex><title>程式改圖改名預覽</title>
 <style>body{{font-family:-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;margin:0;background:#f4f2ee;color:#222}}header{{position:sticky;top:0;background:#1d2b44;color:#fff;padding:12px 16px;z-index:2}}header h1{{font-size:17px;margin:0 0 4px}}header p{{margin:0;font-size:13px;opacity:.85}}
 main{{max-width:980px;margin:auto;padding:10px}}section{{background:#fff;border-radius:12px;margin:12px 0;padding:12px 14px;box-shadow:0 1px 3px #0001}}h2{{font-size:16px;margin:2px 0 8px}}h2 small{{color:#888;font-weight:400}}
 .row{{border-top:1px solid #eee;padding:10px 0}}.hd{{font-size:13px}}.hd b{{display:inline-block;padding:1px 8px;border-radius:9px;color:#fff;background:#c0392b}}.MOMO .hd b{{background:#d6336c}}.PChome .hd b{{background:#e8590c}}.what{{color:#555;margin-left:6px}}
 .pics{{display:flex;align-items:center;gap:10px;margin:8px 0}}.pics img{{width:150px;height:150px;object-fit:contain;background:#fafafa;border:1px solid #ddd;border-radius:6px}}figure{{margin:0;text-align:center;font-size:12px;color:#666}}.pics span{{font-size:22px;color:#999}}
-.nm{{font-size:13.5px;line-height:1.5}}.o{{color:#888}}.n{{color:#0b6b2f;font-weight:600}}.warn{{background:#fff3cd;color:#8a5a00;border-radius:6px;padding:3px 8px;margin-top:4px;font-size:12.5px}}
+.nm{{font-size:13.5px;line-height:1.5}}.o{{color:#888}}.n{{color:#0b6b2f;font-weight:600}}.red{{margin-top:6px;border-left:3px solid #d0021b;padding-left:8px}}.nr{{color:#d0021b;font-weight:700}}.warn{{background:#fff3cd;color:#8a5a00;border-radius:6px;padding:3px 8px;margin-top:4px;font-size:12.5px}}
 @media(max-width:600px){{.pics img{{width:120px;height:120px}}}}</style>
-<header><h1>程式要改的內容預覽（還沒送出）</h1><p>PChome {n['PChome']} 個：換圖＋前台品名｜MOMO {n['MOMO']} 個：只改品名｜黃色＝新品名多寫了附件，要確認（{warn} 個）｜杰哥說 OK 才送</p></header><main>{''.join(rows)}</main></html>"""
+<header><h1>程式要改的內容預覽（還沒送出）</h1><p>PChome {n['PChome']} 個：換圖＋前台品名＋紅字＋三行賣點｜MOMO {n['MOMO']} 個：品名＋紅字＋三行重點（不寫折扣）｜黃色＝新品名寫的附件跟內容物圖對不上，要確認（{warn} 個）｜杰哥說 OK 才送</p></header><main>{''.join(rows)}</main></html>"""
 open('preview.html','w',encoding='utf8').write(page); print(n,warn,len(rows))
