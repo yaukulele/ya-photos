@@ -21,7 +21,9 @@ SYN={'琴袋':['琴袋','琴包','琴盒','軟袋','硬盒','水桶包'],'琴盒
 def acc_diff(key,new):
     box=' '.join((MD.get(key) or {}).get('box') or [])
     if not box or '依賣場' in box: return []
-    return [a for a in ACC if a in new and not any(x in box for x in SYN.get(a,[a]))]
+    cat=(MD.get(key) or {}).get('cat')
+    # 12/28 杰哥：吉他都會送保護貼（MC10 系列除外），烏克麗麗沒送
+    return [a for a in ACC if a in new and not any(x in box for x in SYN.get(a,[a])) and not (a=='保護貼' and cat=='木吉他' and not key.endswith('MC10'))]
 rows=[];n={'PChome':0,'MOMO':0};warn=0
 for s in sets:
     if s['key'].startswith('範例') or (rv.get(fk(s['key'])) or {}).get('review')!='ok': continue
