@@ -29,7 +29,7 @@ for s in sets:
     if s['key'].startswith('範例') or (rv.get(fk(s['key'])) or {}).get('review')!='ok': continue
     imgs=[i['src'] for i in s['images']]
     mains=[i for i in imgs if '_m0' in i]; intro=[i for i in imgs if '_i' in i]
-    h=[f"<section><h2>{E(s['brand'])} {E(s['model'])} <small>{len(s['listings'])} 個賣場</small></h2>"]
+    h=[f"<section data-k='{E(fk(s['key']))}'><h2>{E(s['brand'])} {E(s['model'])} <small>{len(s['listings'])} 個賣場</small></h2>"]
     for l in s['listings']:
         pf=l['pf']; n[pf]+=1
         nn=l['newName'] if pf=='PChome' else re.sub(r'^【[^】]*】','',l['newName'])
@@ -53,14 +53,34 @@ for s in sets:
                 nh=pcsafe(cp['headline_nofree']); nc=' / '.join(pcsafe(x) for x in cp['content'])
                 red=f"<div class=red><div class=o>紅字現在：{E(oh) or '（空白）'}</div><div class=nr>紅字改成：{E(nh)}</div><div class=n>三行賣點改成：{E(nc)}</div></div>"
         else: red="<div class=warn>這組還沒寫紅字</div>"
-        h.append(f"<div class='row {pf}'><div class=hd><b>{pf}</b> <a href='{E(l['url'])}' target=_blank>{E(l['id'])}</a> <span class=what>{what}</span></div>{pic}<div class=nm><div class=o>現在：{E(l['name'])}</div><div class=n>改成：{E(nn)}</div>{w}{red}</div></div>")
-    h.append("</section>"); rows.append("".join(h))
+        h.append(f"<div class='row {pf}'><div class=hd><b>{pf}</b> <a href='{E(l['url'])}' target=_blank>{E(l['id'])}</a> <span class=what>{what}</span></div>{pic}<div class=nm><div class=o>現在：{E(l['name'])}</div><div class=n>改成：{E(nn)}</div>{w}{red}</div><textarea class=bn data-k='{E(fk(s['key']))}' data-l='{E(fk(pf+'_'+str(l['id'])))}' placeholder='這個賣場要調整什麼（打完自動存）'></textarea></div>")
+    h.append(f"<div class=setnote><b>這一組要調整的（全部賣場一起）</b><textarea class=bn data-k='{E(fk(s['key']))}' data-l='_set' placeholder='例：紅字改成…／這組先不要送'></textarea></div></section>"); rows.append("".join(h))
 page=f"""<!doctype html><html lang=zh-Hant><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><meta name=robots content=noindex><title>程式改圖改名預覽</title>
 <style>body{{font-family:-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;margin:0;background:#f4f2ee;color:#222}}header{{position:sticky;top:0;background:#1d2b44;color:#fff;padding:12px 16px;z-index:2}}header h1{{font-size:17px;margin:0 0 4px}}header p{{margin:0;font-size:13px;opacity:.85}}
 main{{max-width:980px;margin:auto;padding:10px}}section{{background:#fff;border-radius:12px;margin:12px 0;padding:12px 14px;box-shadow:0 1px 3px #0001}}h2{{font-size:16px;margin:2px 0 8px}}h2 small{{color:#888;font-weight:400}}
 .row{{border-top:1px solid #eee;padding:10px 0}}.hd{{font-size:13px}}.hd b{{display:inline-block;padding:1px 8px;border-radius:9px;color:#fff;background:#c0392b}}.MOMO .hd b{{background:#d6336c}}.PChome .hd b{{background:#e8590c}}.what{{color:#555;margin-left:6px}}
 .pics{{display:flex;align-items:center;gap:10px;margin:8px 0}}.pics img{{width:150px;height:150px;object-fit:contain;background:#fafafa;border:1px solid #ddd;border-radius:6px}}figure{{margin:0;text-align:center;font-size:12px;color:#666}}.pics span{{font-size:22px;color:#999}}
 .nm{{font-size:13.5px;line-height:1.5}}.o{{color:#888}}.n{{color:#0b6b2f;font-weight:600}}.red{{margin-top:6px;border-left:3px solid #d0021b;padding-left:8px}}.nr{{color:#d0021b;font-weight:700}}.warn{{background:#fff3cd;color:#8a5a00;border-radius:6px;padding:3px 8px;margin-top:4px;font-size:12.5px}}
+textarea.bn{{width:100%;box-sizing:border-box;min-height:38px;margin-top:6px;border:1px dashed #bbb;border-radius:6px;padding:6px 8px;font:inherit;font-size:13.5px;background:#fffef6}}textarea.bn.has{{border:2px solid #d97706;background:#fff7e6}}.setnote{{margin-top:10px;padding-top:8px;border-top:2px solid #1d2b44;font-size:13px}}.sv{{font-size:12px;color:#0b6b2f;margin-left:6px}}#bar{{margin-top:6px;font-size:13px}}#bar label{{cursor:pointer}}section.hide{{display:none}}
 @media(max-width:600px){{.pics img{{width:120px;height:120px}}}}</style>
-<header><h1>程式要改的內容預覽（還沒送出）</h1><p>PChome {n['PChome']} 個：換圖＋前台品名＋紅字＋三行賣點｜MOMO {n['MOMO']} 個：品名＋紅字＋三行重點（紅字＝免運＋附件＋賣點，不寫折扣；290元以下小東西不寫免運；PChome 運費未確認先不寫免運）｜黃色＝新品名寫的附件跟內容物圖對不上，要確認（{warn} 個）｜杰哥說 OK 才送</p></header><main>{''.join(rows)}</main></html>"""
+<header><h1>程式要改的內容預覽（還沒送出）</h1><p>PChome {n['PChome']} 個：換圖＋前台品名＋紅字＋三行賣點｜MOMO {n['MOMO']} 個：品名＋紅字＋三行重點（紅字＝免運＋附件＋賣點，不寫折扣；290元以下小東西不寫免運；PChome 運費未確認先不寫免運）｜黃色＝新品名寫的附件跟內容物圖對不上，要確認（{warn} 個）｜杰哥說 OK 才送</p><div id=bar>每個賣場和每一組下面都可以打備註，打完自動存，Amy 會一次看 <span id=cnt></span> <label><input type=checkbox id=only> 只看有備註的</label></div></header><main>{''.join(rows)}</main>
+<script>
+const K='{K}',DB='{DB}',ROOT='ecImgReview';let T=null;
+async function tok(){{if(T&&T.exp>Date.now())return T.t;let d=null;try{{d=JSON.parse(localStorage.getItem('pvTok')||'null')}}catch(e){{}}
+ if(d&&d.exp>Date.now()){{T=d;return d.t}}
+ if(d&&d.rt){{const r=await fetch('https://securetoken.googleapis.com/v1/token?key='+K,{{method:'POST',headers:{{'Content-Type':'application/x-www-form-urlencoded'}},body:'grant_type=refresh_token&refresh_token='+encodeURIComponent(d.rt)}});if(r.ok){{const j=await r.json();d={{t:j.id_token,rt:j.refresh_token,exp:Date.now()+3000e3}}}}else d=null}}else d=null;
+ if(!d){{const r=await fetch('https://identitytoolkit.googleapis.com/v1/accounts:signUp?key='+K,{{method:'POST',headers:{{'Content-Type':'application/json'}},body:'{{"returnSecureToken":true}}'}});const j=await r.json();d={{t:j.idToken,rt:j.refreshToken,exp:Date.now()+3000e3}}}}
+ localStorage.setItem('pvTok',JSON.stringify(d));T=d;return d.t}}
+const tas=[...document.querySelectorAll('textarea.bn')];
+function count(){{const n=tas.filter(t=>t.value.trim()).length;document.getElementById('cnt').textContent=n?('（目前 '+n+' 則）'):'';tas.forEach(t=>t.classList.toggle('has',!!t.value.trim()));filt()}}
+function filt(){{const on=document.getElementById('only').checked;document.querySelectorAll('section').forEach(s=>s.classList.toggle('hide',on&&![...s.querySelectorAll('textarea.bn')].some(t=>t.value.trim())))}}
+document.getElementById('only').onchange=filt;
+async function load(){{const d=await (await fetch(DB+'/'+ROOT+'.json?auth='+await tok())).json()||{{}};tas.forEach(t=>{{const v=((d[t.dataset.k]||{{}}).bossNotes||{{}})[t.dataset.l];if(v&&v.t)t.value=v.t}});count()}}
+let tm={{}};
+tas.forEach(t=>t.addEventListener('input',()=>{{clearTimeout(tm[t.dataset.k+t.dataset.l]);tm[t.dataset.k+t.dataset.l]=setTimeout(async()=>{{
+ const v=t.value.trim();const u=DB+'/'+ROOT+'/'+t.dataset.k+'/bossNotes/'+t.dataset.l+'.json?auth='+await tok();
+ const r=await fetch(u,{{method:'PUT',body:JSON.stringify(v?{{t:v,at:new Date().toISOString()}}:null)}});
+ let s=t.nextElementSibling;if(!s||!s.classList.contains('sv')){{s=document.createElement('span');s.className='sv';t.after(s)}}s.textContent=r.ok?'已存':'沒存到，請再打一次';s.style.color=r.ok?'#0b6b2f':'#c0392b';count()}},800)}}));
+load();
+</script></html>"""
 open('preview.html','w',encoding='utf8').write(page); print(n,warn,len(rows))
