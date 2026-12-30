@@ -62,8 +62,8 @@ main{{max-width:980px;margin:auto;padding:10px}}section{{background:#fff;border-
 .pics{{display:flex;align-items:center;gap:10px;margin:8px 0}}.pics img{{width:150px;height:150px;object-fit:contain;background:#fafafa;border:1px solid #ddd;border-radius:6px}}figure{{margin:0;text-align:center;font-size:12px;color:#666}}.pics span{{font-size:22px;color:#999}}
 .nm{{font-size:13.5px;line-height:1.5}}.o{{color:#888}}.n{{color:#0b6b2f;font-weight:600}}.red{{margin-top:6px;border-left:3px solid #d0021b;padding-left:8px}}.nr{{color:#d0021b;font-weight:700}}.warn{{background:#fff3cd;color:#8a5a00;border-radius:6px;padding:3px 8px;margin-top:4px;font-size:12.5px}}
 textarea.bn{{width:100%;box-sizing:border-box;min-height:38px;margin-top:6px;border:1px dashed #bbb;border-radius:6px;padding:6px 8px;font:inherit;font-size:13.5px;background:#fffef6}}textarea.bn.has{{border:2px solid #d97706;background:#fff7e6}}.setnote{{margin-top:10px;padding-top:8px;border-top:2px solid #1d2b44;font-size:13px}}.sv{{font-size:12px;color:#0b6b2f;margin-left:6px}}#bar{{margin-top:6px;font-size:13px}}#bar label{{cursor:pointer}}section.hide{{display:none}}
-@media(max-width:600px){{.pics img{{width:120px;height:120px}}}}</style>
-<header><h1>程式要改的內容預覽（還沒送出）</h1><p>PChome {n['PChome']} 個：換圖＋前台品名＋紅字＋三行賣點｜MOMO {n['MOMO']} 個：品名＋紅字＋三行重點（紅字＝免運＋附件＋賣點，不寫折扣；290元以下小東西不寫免運；PChome 運費未確認先不寫免運）｜黃色＝新品名寫的附件跟內容物圖對不上，要確認（{warn} 個）｜杰哥說 OK 才送</p><div id=bar>每個賣場和每一組下面都可以打備註，打完自動存，Amy 會一次看 <span id=cnt></span> <label><input type=checkbox id=only> 只看有備註的</label></div></header><main>{''.join(rows)}</main>
+@media(max-width:600px){{.pics img{{width:120px;height:120px}}}}.amy{{background:#e8f1fd;border-left:3px solid #1c64d1;color:#123a72;border-radius:6px;padding:5px 9px;margin-top:6px;font-size:13px;white-space:pre-line}}.amy b{{color:#1c64d1}}</style>
+<header><h1>程式要改的內容預覽（還沒送出）</h1><p>PChome {n['PChome']} 個：換圖＋前台品名＋紅字＋三行賣點｜MOMO {n['MOMO']} 個：品名＋紅字＋三行重點（紅字＝免運＋附件＋賣點，不寫折扣；290元以下小東西不寫免運；PChome 運費未確認先不寫免運）｜黃色＝新品名寫的附件跟內容物圖對不上，要確認（{warn} 個）｜杰哥說 OK 才送</p><div id=bar>每個賣場和每一組下面都可以打備註，打完自動存，Amy 會一次看 <span id=cnt></span> <label><input type=checkbox id=only> 只看有備註的</label> <label><input type=checkbox id=onlyamy> 只看有 Amy 建議的</label> <span id=acnt></span></div></header><main>{''.join(rows)}</main>
 <script>
 const K='{K}',DB='{DB}',ROOT='ecImgReview';let T=null;
 async function tok(){{if(T&&T.exp>Date.now())return T.t;let d=null;try{{d=JSON.parse(localStorage.getItem('pvTok')||'null')}}catch(e){{}}
@@ -73,9 +73,10 @@ async function tok(){{if(T&&T.exp>Date.now())return T.t;let d=null;try{{d=JSON.p
  localStorage.setItem('pvTok',JSON.stringify(d));T=d;return d.t}}
 const tas=[...document.querySelectorAll('textarea.bn')];
 function count(){{const n=tas.filter(t=>t.value.trim()).length;document.getElementById('cnt').textContent=n?('（目前 '+n+' 則）'):'';tas.forEach(t=>t.classList.toggle('has',!!t.value.trim()));filt()}}
-function filt(){{const on=document.getElementById('only').checked;document.querySelectorAll('section').forEach(s=>s.classList.toggle('hide',on&&![...s.querySelectorAll('textarea.bn')].some(t=>t.value.trim())))}}
+function filt(){{const on=document.getElementById('only').checked,oa=document.getElementById('onlyamy').checked;document.querySelectorAll('section').forEach(s=>s.classList.toggle('hide',(on&&![...s.querySelectorAll('textarea.bn')].some(t=>t.value.trim()))||(oa&&!s.querySelector('.amy'))))}}
+document.getElementById('onlyamy').onchange=filt;
 document.getElementById('only').onchange=filt;
-async function load(){{const d=await (await fetch(DB+'/'+ROOT+'.json?auth='+await tok())).json()||{{}};tas.forEach(t=>{{const v=((d[t.dataset.k]||{{}}).bossNotes||{{}})[t.dataset.l];if(v&&v.t)t.value=v.t}});count()}}
+async function load(){{const d=await (await fetch(DB+'/'+ROOT+'.json?auth='+await tok())).json()||{{}};let na=0;tas.forEach(t=>{{const v=((d[t.dataset.k]||{{}}).bossNotes||{{}})[t.dataset.l];if(v&&v.t)t.value=v.t;const a=((d[t.dataset.k]||{{}}).amyNotes||{{}})[t.dataset.l];if(a&&a.t){{const e=document.createElement('div');e.className='amy';e.innerHTML='<b>Amy 建議：</b>';e.appendChild(document.createTextNode(a.t));t.before(e);na++}}}});document.getElementById('acnt').textContent=na?('（Amy 建議 '+na+' 則）'):'';count()}}
 let tm={{}};
 tas.forEach(t=>t.addEventListener('input',()=>{{clearTimeout(tm[t.dataset.k+t.dataset.l]);tm[t.dataset.k+t.dataset.l]=setTimeout(async()=>{{
  const v=t.value.trim();const u=DB+'/'+ROOT+'/'+t.dataset.k+'/bossNotes/'+t.dataset.l+'.json?auth='+await tok();
